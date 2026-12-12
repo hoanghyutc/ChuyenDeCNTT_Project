@@ -1,0 +1,32 @@
+[
+  {
+    "encoder": "clip",
+    "template": "P1 - Direct",
+    "threshold": 0.2931371331214905
+  },
+  {
+    "encoder": "clip",
+    "template": "P2 - Photo of",
+    "threshold": 0.303942546248436
+  },
+  {
+    "encoder": "clip",
+    "template": "P3 - Image depicting",
+    "threshold": 0.28979142010211945
+  },
+  {
+    "encoder": "multilingual",
+    "template": "P1 - Direct",
+    "threshold": 0.28226837515830994
+  },
+  {
+    "encoder": "multilingual",
+    "template": "P2 - Photo of",
+    "threshold": 0.2999366819858551
+  },
+  {
+    "encoder": "multilingual",
+    "template": "P3 - Image depicting",
+    "threshold": 0.3022175580263138
+  }
+]

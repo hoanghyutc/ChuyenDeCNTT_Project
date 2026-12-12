@@ -1,0 +1,911 @@
+﻿query_id,query_text,language,method,rank,image_id,category,clip_score,blip_score,final_score,file_path,is_relevant
+food_en,prepared food and dishes served for eating,en,CLIP-only | P1,1,food_f86ff7ed6198722b,Food,0.2704448103904724,,0.2704448103904724,Food/73.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP-only | P1,2,food_ce7169ce87d47983,Food,0.2684958279132843,,0.2684958279132843,Food/125.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP-only | P1,3,food_646ccfcaddc83392,Food,0.26661497354507446,,0.26661497354507446,Food/120.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP-only | P1,4,food_1dbc755e5dff1791,Food,0.2629894018173218,,0.2629894018173218,Food/223.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP-only | P1,5,food_db4742355e01b92c,Food,0.2620340585708618,,0.2620340585708618,Food/174.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_ce7169ce87d47983,Food,0.2684958279132843,0.7579735517501831,0.9857863783836365,Food/125.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_52b75b949ba88368,Food,0.2564844489097595,0.46515971422195435,0.5889539122581482,Food/114.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_b095130103139888,Food,0.25047212839126587,0.4619572162628174,0.5417249202728271,Food/258.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_c6a04bbc3cbcc89d,Food,0.2519383728504181,0.43254271149635315,0.5213539004325867,Food/119.jpg,True
+food_en,prepared food and dishes served for eating,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_2d2bc8860da0ee77,Food,0.24657437205314636,0.4509184658527374,0.5016413927078247,Food/112.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP-only | P1,1,food_bbbac5fee465b2ff,Food,0.2765270173549652,,0.2765270173549652,Food/128.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP-only | P1,2,food_368fe7f21b160a94,Food,0.2689400017261505,,0.2689400017261505,Food/117.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP-only | P1,3,food_425016f870c16fc1,Food,0.2676968574523926,,0.2676968574523926,Food/55.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP-only | P1,4,food_d78f1cebf306aeae,Food,0.26739007234573364,,0.26739007234573364,Food/138.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP-only | P1,5,food_fd3789849fa30961,Food,0.26484203338623047,,0.26484203338623047,Food/222.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_828b828b7e70461c,Food,0.257224440574646,0.4523393511772156,0.8374305963516235,Food/189.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_11560af66c0b6490,Food,0.2602784037590027,0.3637598752975464,0.7063258290290833,Food/165.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_5fff64397abfe2e8,Food,0.25484606623649597,0.3799821436405182,0.6892945170402527,Food/178.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_368fe7f21b160a94,Food,0.2689400017261505,0.28952232003211975,0.6478410959243774,Food/117.jpg,True
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_ff1d35e58d3b40a7,Food,0.25995689630508423,0.33128196001052856,0.6461174488067627,Food/205.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP-only | P1,1,fruit_4eb02383dab82d1d,Fruit,0.28313976526260376,,0.28313976526260376,Fruit/74.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP-only | P1,2,fruit_7cc12b5cfd96486d,Fruit,0.2775138020515442,,0.2775138020515442,Fruit/113.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP-only | P1,3,fruit_2a56f40f1200bac1,Fruit,0.27611687779426575,,0.27611687779426575,Fruit/38.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP-only | P1,4,fruit_db2e2003619402e3,Fruit,0.2742558419704437,,0.2742558419704437,Fruit/162.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP-only | P1,5,fruit_ec18ce6749b7a570,Fruit,0.27300918102264404,,0.27300918102264404,Fruit/59.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_293915fb5b9fe27b,Fruit,0.25741106271743774,0.26626187562942505,0.8220107555389404,Fruit/67.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_4eb02383dab82d1d,Fruit,0.28313976526260376,0.005609131883829832,0.21674896776676178,Fruit/74.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_7cc12b5cfd96486d,Fruit,0.2775138020515442,0.00821969285607338,0.18567360937595367,Fruit/113.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_2a56f40f1200bac1,Fruit,0.27611687779426575,0.008429286070168018,0.1766396015882492,Fruit/38.jpg,True
+fruit_en,fresh fruits such as apples bananas and oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_db2e2003619402e3,Fruit,0.2742558419704437,0.0003275842755101621,0.139419823884964,Fruit/162.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP-only | P1,1,fruit_4eb02383dab82d1d,Fruit,0.28880050778388977,,0.28880050778388977,Fruit/74.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP-only | P1,2,fruit_7cc12b5cfd96486d,Fruit,0.2866702675819397,,0.2866702675819397,Fruit/113.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP-only | P1,3,fruit_88410caf17d6b4a4,Fruit,0.27755028009414673,,0.27755028009414673,Fruit/105.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP-only | P1,4,fruit_fddd0bfe20d316ef,Fruit,0.27588891983032227,,0.27588891983032227,Fruit/120.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP-only | P1,5,fruit_0ffe93e9de109f58,Fruit,0.2755628824234009,,0.2755628824234009,Fruit/90.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_7cc12b5cfd96486d,Fruit,0.2866702675819397,0.1201288029551506,0.9878987073898315,Fruit/113.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_4eb02383dab82d1d,Fruit,0.28880050778388977,0.08961381763219833,0.7966350317001343,Fruit/74.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_9cdfb827aa27aa0c,Fruit,0.26691168546676636,0.029731908813118935,0.2732114791870117,Fruit/98.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_fddd0bfe20d316ef,Fruit,0.27588891983032227,0.018142107874155045,0.24696940183639526,Fruit/120.jpg,True
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_d461ce7b852b244d,Fruit,0.2689881920814514,0.015543648041784763,0.19045090675354004,Fruit/85.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP-only | P1,1,landscape_c33a5fc9db5ee0e2,Landscape,0.297591894865036,,0.297591894865036,Landscape/19.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP-only | P1,2,landscape_da4dc541dcfe2cf3,Landscape,0.29597288370132446,,0.29597288370132446,Landscape/248.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP-only | P1,3,landscape_461fc17464c610d3,Landscape,0.2957322895526886,,0.2957322895526886,Landscape/21.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP-only | P1,4,landscape_36cb4ba5dbba08b4,Landscape,0.2951198220252991,,0.2951198220252991,Landscape/244.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP-only | P1,5,landscape_2c6984dbf3eb98c7,Landscape,0.2945020794868469,,0.2945020794868469,Landscape/59.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_c33a5fc9db5ee0e2,Landscape,0.297591894865036,0.8329852819442749,0.9734779000282288,Landscape/19.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_45c605c8aab36eae,Landscape,0.2831537127494812,0.8388778567314148,0.8828580379486084,Landscape/28.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_5b51180c23cebd11,Landscape,0.27436596155166626,0.8615382313728333,0.8454198241233826,Landscape/41.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_461fc17464c610d3,Landscape,0.2957322895526886,0.6784335374832153,0.8175420165061951,Landscape/21.jpg,True
+landscape_en,natural landscapes with mountains rivers forests or fields,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_479f7da449ce666c,Landscape,0.28342410922050476,0.7624240517616272,0.8136416673660278,Landscape/15.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP-only | P1,1,landscape_461fc17464c610d3,Landscape,0.30002906918525696,,0.30002906918525696,Landscape/21.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP-only | P1,2,landscape_795d1ae17ad5d696,Landscape,0.29926276206970215,,0.29926276206970215,Landscape/94.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP-only | P1,3,landscape_afc2be28d893fdee,Landscape,0.29919469356536865,,0.29919469356536865,Landscape/230.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP-only | P1,4,landscape_da4dc541dcfe2cf3,Landscape,0.2949465215206146,,0.2949465215206146,Landscape/248.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP-only | P1,5,landscape_e8a9f7b78cf3dbfc,Landscape,0.29458463191986084,,0.29458463191986084,Landscape/101.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_461fc17464c610d3,Landscape,0.30002906918525696,0.7263770699501038,0.8972681760787964,Landscape/21.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_c33a5fc9db5ee0e2,Landscape,0.2833264470100403,0.8329172730445862,0.8558202385902405,Landscape/19.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_652b3345e7658525,Landscape,0.2895515561103821,0.7424216866493225,0.8222956657409668,Landscape/39.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_795d1ae17ad5d696,Landscape,0.29926276206970215,0.63238924741745,0.8000251650810242,Landscape/94.jpg,True
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_2c6984dbf3eb98c7,Landscape,0.28842341899871826,0.7294234037399292,0.8000237345695496,Landscape/59.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP-only | P1,1,sport_4426803daa2a1775,Sport,0.2681196630001068,,0.2681196630001068,Sports/7.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP-only | P1,2,furniture_60bb63b233bcb3dc,Furniture,0.26624009013175964,,0.26624009013175964,Furniture/175.jpg,False
+sport_en,sports activities and sporting equipment,en,CLIP-only | P1,3,sport_777d4d3813166562,Sport,0.2641819715499878,,0.2641819715499878,Sports/15.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP-only | P1,4,furniture_aeebd31e6562d500,Furniture,0.2603372633457184,,0.2603372633457184,Furniture/88.jpg,False
+sport_en,sports activities and sporting equipment,en,CLIP-only | P1,5,sport_83242e9f9e293f3a,Sport,0.2570652961730957,,0.2570652961730957,Sports/30.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_c11a35a6c7c04bf7,Sport,0.25691914558410645,0.6449521780014038,0.9206857681274414,Sports/63.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_4426803daa2a1775,Sport,0.2681196630001068,0.20481865108013153,0.45401889085769653,Sports/7.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_97b1e87dea93c876,Sport,0.24768951535224915,0.32098090648651123,0.4534449577331543,Sports/79.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_777d4d3813166562,Sport,0.2641819715499878,0.2030746340751648,0.4239714741706848,Sports/15.jpg,True
+sport_en,sports activities and sporting equipment,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_679a9eff28158a92,Sport,0.2458800971508026,0.2667391002178192,0.3733455240726471,Sports/91.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP-only | P1,1,sport_777d4d3813166562,Sport,0.2696492373943329,,0.2696492373943329,Sports/15.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP-only | P1,2,sport_4426803daa2a1775,Sport,0.261466920375824,,0.261466920375824,Sports/7.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP-only | P1,3,sport_83242e9f9e293f3a,Sport,0.2567735016345978,,0.2567735016345978,Sports/30.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP-only | P1,4,sport_7a67b18e7674cf9b,Sport,0.2565855383872986,,0.2565855383872986,Sports/74.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP-only | P1,5,sport_43cd655826892467,Sport,0.2558642029762268,,0.2558642029762268,Sports/66.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_c11a35a6c7c04bf7,Sport,0.2550501823425293,0.6728155612945557,0.9026591181755066,Sports/63.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_777d4d3813166562,Sport,0.2696492373943329,0.12268078327178955,0.3456338047981262,Sports/15.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_4426803daa2a1775,Sport,0.261466920375824,0.11606086790561676,0.2832030951976776,Sports/7.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_4838e91f1e575227,Sport,0.24952103197574615,0.18046747148036957,0.28016191720962524,Sports/58.jpg,True
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_97b1e87dea93c876,Sport,0.25397175550460815,0.14360755681991577,0.26599404215812683,Sports/79.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP-only | P1,1,techdevice_df74db5c1347bca8,TechDevice,0.2945013642311096,,0.2945013642311096,Techdevices/143.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP-only | P1,2,techdevice_f9c9c2a0fde535e0,TechDevice,0.293106347322464,,0.293106347322464,Techdevices/25.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP-only | P1,3,techdevice_ed4e27f74ceda263,TechDevice,0.28917181491851807,,0.28917181491851807,Techdevices/105.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP-only | P1,4,techdevice_27e0abc053e167d4,TechDevice,0.27997344732284546,,0.27997344732284546,Techdevices/76.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP-only | P1,5,techdevice_f538e7b2b6188ac8,TechDevice,0.27791130542755127,,0.27791130542755127,Techdevices/123.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_f538e7b2b6188ac8,TechDevice,0.27791130542755127,0.6296038031578064,0.9191340208053589,Techdevices/123.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_27e0abc053e167d4,TechDevice,0.27997344732284546,0.5653887391090393,0.8475040793418884,Techdevices/76.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_df74db5c1347bca8,TechDevice,0.2945013642311096,0.27869829535484314,0.553648054599762,Techdevices/143.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_ed4e27f74ceda263,TechDevice,0.28917181491851807,0.17681370675563812,0.39807260036468506,Techdevices/105.jpg,True
+techdevice_en,electronic technology devices and gadgets,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_f9c9c2a0fde535e0,TechDevice,0.293106347322464,0.11269772052764893,0.33569538593292236,Techdevices/25.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP-only | P1,1,techdevice_ed4e27f74ceda263,TechDevice,0.28908801078796387,,0.28908801078796387,Techdevices/105.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP-only | P1,2,techdevice_df74db5c1347bca8,TechDevice,0.28860756754875183,,0.28860756754875183,Techdevices/143.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP-only | P1,3,techdevice_f9c9c2a0fde535e0,TechDevice,0.2816481590270996,,0.2816481590270996,Techdevices/25.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP-only | P1,4,techdevice_27e0abc053e167d4,TechDevice,0.2697925865650177,,0.2697925865650177,Techdevices/76.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP-only | P1,5,techdevice_f538e7b2b6188ac8,TechDevice,0.2695356607437134,,0.2695356607437134,Techdevices/123.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_f538e7b2b6188ac8,TechDevice,0.2695356607437134,0.6086231470108032,0.911937952041626,Techdevices/123.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_27e0abc053e167d4,TechDevice,0.2697925865650177,0.52056485414505,0.7973233461380005,Techdevices/76.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_ed4e27f74ceda263,TechDevice,0.28908801078796387,0.358465313911438,0.6711131930351257,Techdevices/105.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_df74db5c1347bca8,TechDevice,0.28860756754875183,0.2914848327636719,0.5808889269828796,Techdevices/143.jpg,True
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_f9c9c2a0fde535e0,TechDevice,0.2816481590270996,0.1108555942773819,0.31206798553466797,Techdevices/25.jpg,True
+seed_clothing_06_en,long black trousers,en,CLIP-only | P1,1,clothing_3ee0d13518e61085,Clothing,0.30645886063575745,,0.30645886063575745,Clothing/25.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP-only | P1,2,clothing_f32b3695f1b000c3,Clothing,0.30155694484710693,,0.30155694484710693,Clothing/130.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP-only | P1,3,clothing_835ec8ccd95b1987,Clothing,0.3003668785095215,,0.3003668785095215,Clothing/8.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP-only | P1,4,clothing_8baeee213e26cdd8,Clothing,0.299500972032547,,0.299500972032547,Clothing/158.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP-only | P1,5,clothing_7b6e6cc03626b262,Clothing,0.29651039838790894,,0.29651039838790894,Clothing/115.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_3ee0d13518e61085,Clothing,0.30645886063575745,0.7789857983589172,1.0,Clothing/25.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_835ec8ccd95b1987,Clothing,0.3003668785095215,0.700894832611084,0.8974827527999878,Clothing/8.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_f32b3695f1b000c3,Clothing,0.30155694484710693,0.478049099445343,0.6729791164398193,Clothing/130.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_8baeee213e26cdd8,Clothing,0.299500972032547,0.3669866621494293,0.5513856410980225,Clothing/158.jpg,False
+seed_clothing_06_en,long black trousers,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_e5bd82b898ff7214,Clothing,0.2689564824104309,0.3291221559047699,0.40060099959373474,Clothing/26.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP-only | P1,1,clothing_f32b3695f1b000c3,Clothing,0.2965635359287262,,0.2965635359287262,Clothing/130.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP-only | P1,2,clothing_7b6e6cc03626b262,Clothing,0.29647013545036316,,0.29647013545036316,Clothing/115.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP-only | P1,3,clothing_9a6c6535767146f5,Clothing,0.290527880191803,,0.290527880191803,Clothing/72.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP-only | P1,4,clothing_8baeee213e26cdd8,Clothing,0.288235068321228,,0.288235068321228,Clothing/158.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP-only | P1,5,clothing_f0f94c07eda9763c,Clothing,0.28314870595932007,,0.28314870595932007,Clothing/47.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_8baeee213e26cdd8,Clothing,0.288235068321228,0.41043129563331604,0.9727192521095276,Clothing/158.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_f32b3695f1b000c3,Clothing,0.2965635359287262,0.3570629358291626,0.8959711790084839,Clothing/130.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_3ee0d13518e61085,Clothing,0.2816755175590515,0.35616669058799744,0.8454569578170776,Clothing/25.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_f0f94c07eda9763c,Clothing,0.28314870595932007,0.2614251971244812,0.6656067371368408,Clothing/47.jpg,False
+seed_clothing_06_vi,quần dài màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_835ec8ccd95b1987,Clothing,0.28088200092315674,0.18624302744865417,0.5116323232650757,Clothing/8.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP-only | P1,1,clothing_e57eaa9d22ce61e4,Clothing,0.32186031341552734,,0.32186031341552734,Clothing/103.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP-only | P1,2,clothing_0e190d705ef77c36,Clothing,0.32063478231430054,,0.32063478231430054,Clothing/90.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP-only | P1,3,clothing_bc1e691677a2dfab,Clothing,0.3154943883419037,,0.3154943883419037,Clothing/40.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP-only | P1,4,clothing_dc41ec029c7e726f,Clothing,0.31405195593833923,,0.31405195593833923,Clothing/162.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP-only | P1,5,clothing_de48de6fd2e33043,Clothing,0.3126841187477112,,0.3126841187477112,Clothing/21.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_e57eaa9d22ce61e4,Clothing,0.32186031341552734,0.9512782096862793,0.9693430662155151,Clothing/103.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_0e190d705ef77c36,Clothing,0.32063478231430054,0.9394705891609192,0.9546269178390503,Clothing/90.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_de48de6fd2e33043,Clothing,0.3126841187477112,0.9745803475379944,0.9495102167129517,Clothing/21.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_dc41ec029c7e726f,Clothing,0.31405195593833923,0.9402433633804321,0.9275035858154297,Clothing/162.jpg,False
+seed_clothing_07_en,dark shorts with drawstring,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_bc1e691677a2dfab,Clothing,0.3154943883419037,0.9291837811470032,0.9246386289596558,Clothing/40.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP-only | P1,1,clothing_e57eaa9d22ce61e4,Clothing,0.32748591899871826,,0.32748591899871826,Clothing/103.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP-only | P1,2,clothing_0e190d705ef77c36,Clothing,0.32230934500694275,,0.32230934500694275,Clothing/90.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP-only | P1,3,clothing_dc41ec029c7e726f,Clothing,0.3206748366355896,,0.3206748366355896,Clothing/162.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP-only | P1,4,clothing_3e04f1474637a132,Clothing,0.3165440261363983,,0.3165440261363983,Clothing/164.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP-only | P1,5,clothing_a8b984f6cc999029,Clothing,0.3137471377849579,,0.3137471377849579,Clothing/61.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_e57eaa9d22ce61e4,Clothing,0.32748591899871826,0.9084556102752686,0.9343578219413757,Clothing/103.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_d94796554696a7bb,Clothing,0.31023168563842773,0.9841545820236206,0.9319798350334167,Clothing/96.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_3e04f1474637a132,Clothing,0.3165440261363983,0.9463988542556763,0.924715518951416,Clothing/164.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_77c23b8b9c24927e,Clothing,0.31163591146469116,0.9609150886535645,0.9183663129806519,Clothing/11.jpg,False
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_a0758fa6f941d8d3,Clothing,0.3056199550628662,0.979393482208252,0.9111381769180298,Clothing/22.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP-only | P1,1,clothing_336968984155dd39,Clothing,0.33663997054100037,,0.33663997054100037,Clothing/28.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP-only | P1,2,clothing_881e567e86fdab79,Clothing,0.3296801745891571,,0.3296801745891571,Clothing/106.jpg,True
+seed_clothing_08_en,black short sleeve shirt,en,CLIP-only | P1,3,clothing_8cf7c8de42578e91,Clothing,0.32913631200790405,,0.32913631200790405,Clothing/124.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP-only | P1,4,clothing_1e4dfa8a18f9e2fb,Clothing,0.3287377953529358,,0.3287377953529358,Clothing/133.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP-only | P1,5,clothing_07de18ef8a8c860a,Clothing,0.3101131021976471,,0.3101131021976471,Clothing/31.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_336968984155dd39,Clothing,0.33663997054100037,0.9898499250411987,1.0,Clothing/28.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_881e567e86fdab79,Clothing,0.3296801745891571,0.9087799787521362,0.9183611869812012,Clothing/106.jpg,True
+seed_clothing_08_en,black short sleeve shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_07de18ef8a8c860a,Clothing,0.3101131021976471,0.8966140151023865,0.863219141960144,Clothing/31.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_b7e834a9d06ff065,Clothing,0.2994781732559204,0.5343239903450012,0.5457807779312134,Clothing/58.jpg,False
+seed_clothing_08_en,black short sleeve shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_8cf7c8de42578e91,Clothing,0.32913631200790405,0.1243724524974823,0.28312331438064575,Clothing/124.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP-only | P1,1,clothing_1e4dfa8a18f9e2fb,Clothing,0.3220619857311249,,0.3220619857311249,Clothing/133.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP-only | P1,2,clothing_8cf7c8de42578e91,Clothing,0.29858720302581787,,0.29858720302581787,Clothing/124.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP-only | P1,3,clothing_336968984155dd39,Clothing,0.29841846227645874,,0.29841846227645874,Clothing/28.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP-only | P1,4,clothing_881e567e86fdab79,Clothing,0.28585493564605713,,0.28585493564605713,Clothing/106.jpg,True
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP-only | P1,5,clothing_d0d0a579af7f3fb1,Clothing,0.28530797362327576,,0.28530797362327576,Clothing/126.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_336968984155dd39,Clothing,0.29841846227645874,0.9268352389335632,0.9416212439537048,Clothing/28.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_8cf7c8de42578e91,Clothing,0.29858720302581787,0.8080672025680542,0.8395206332206726,Clothing/124.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,clothing_1e4dfa8a18f9e2fb,Clothing,0.3220619857311249,0.667635440826416,0.7762659192085266,Clothing/133.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_07de18ef8a8c860a,Clothing,0.28234362602233887,0.5231538414955139,0.5534839034080505,Clothing/31.jpg,False
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_d0d0a579af7f3fb1,Clothing,0.28530797362327576,0.4624578654766083,0.5084121227264404,Clothing/126.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP-only | P1,1,clothing_1e4dfa8a18f9e2fb,Clothing,0.3089435398578644,,0.3089435398578644,Clothing/133.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP-only | P1,2,clothing_483be45b121812af,Clothing,0.2781079411506653,,0.2781079411506653,Clothing/107.jpg,True
+seed_clothing_09_en,black long sleeve sweater,en,CLIP-only | P1,3,clothing_8cf7c8de42578e91,Clothing,0.26700925827026367,,0.26700925827026367,Clothing/124.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP-only | P1,4,clothing_d0d0a579af7f3fb1,Clothing,0.2667527198791504,,0.2667527198791504,Clothing/126.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP-only | P1,5,clothing_2ce5ed6ed84f309f,Clothing,0.2614230513572693,,0.2614230513572693,Clothing/127.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_1e4dfa8a18f9e2fb,Clothing,0.3089435398578644,0.0032794431317597628,0.8855304718017578,Clothing/133.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_30ce63747123d18b,Material,0.20787131786346436,0.003824483836069703,0.8053946495056152,Meterial/7.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_7a30b0f64783b45b,Material,0.250896692276001,0.002683439524844289,0.6485937833786011,Meterial/4.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,clothing_d0d0a579af7f3fb1,Clothing,0.2667527198791504,0.0023642629384994507,0.6120895147323608,Clothing/126.jpg,False
+seed_clothing_09_en,black long sleeve sweater,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_483be45b121812af,Clothing,0.2781079411506653,0.0018208295805379748,0.519821047782898,Clothing/107.jpg,True
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP-only | P1,1,clothing_1e4dfa8a18f9e2fb,Clothing,0.28619107604026794,,0.28619107604026794,Clothing/133.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP-only | P1,2,clothing_483be45b121812af,Clothing,0.2710852324962616,,0.2710852324962616,Clothing/107.jpg,True
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP-only | P1,3,material_7a30b0f64783b45b,Material,0.2679559886455536,,0.2679559886455536,Meterial/4.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP-only | P1,4,clothing_d0d0a579af7f3fb1,Clothing,0.25104793906211853,,0.25104793906211853,Clothing/126.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP-only | P1,5,clothing_9a6c6535767146f5,Clothing,0.24951179325580597,,0.24951179325580597,Clothing/72.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,clothing_d0d0a579af7f3fb1,Clothing,0.25104793906211853,0.03871983289718628,0.9091047644615173,Clothing/126.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,clothing_483be45b121812af,Clothing,0.2710852324962616,0.03374836966395378,0.858115553855896,Clothing/107.jpg,True
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_5338537f14dc940c,Sport,0.21667134761810303,0.023065226152539253,0.4964410066604614,Sports/23.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_7a30b0f64783b45b,Material,0.2679559886455536,0.014364656992256641,0.4491496682167053,Meterial/4.jpg,False
+seed_clothing_09_vi,áo len đen tay dài,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,clothing_1e4dfa8a18f9e2fb,Clothing,0.28619107604026794,0.008251599036157131,0.369890034198761,Clothing/133.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP-only | P1,1,flower_37a254fe8d85246d,Flower,0.3088568150997162,,0.3088568150997162,Flower/104.jpg,True
+seed_flower_06_en,red roses in a garden,en,CLIP-only | P1,2,flower_471fb5d97f7cec82,Flower,0.3068951964378357,,0.3068951964378357,Flower/2.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP-only | P1,3,flower_bbee8a4536c1a8da,Flower,0.30228734016418457,,0.30228734016418457,Flower/106.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP-only | P1,4,flower_cfad393ec2d2bac6,Flower,0.30112960934638977,,0.30112960934638977,Flower/194.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP-only | P1,5,flower_b64129fb26740901,Flower,0.3006052076816559,,0.3006052076816559,Flower/35.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_37a254fe8d85246d,Flower,0.3088568150997162,0.9907855987548828,1.0,Flower/104.jpg,True
+seed_flower_06_en,red roses in a garden,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_471fb5d97f7cec82,Flower,0.3068951964378357,0.9542653560638428,0.9639769196510315,Flower/2.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_cfad393ec2d2bac6,Flower,0.30112960934638977,0.9319595694541931,0.9267587661743164,Flower/194.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_bbee8a4536c1a8da,Flower,0.30228734016418457,0.9211450219154358,0.9218834042549133,Flower/106.jpg,False
+seed_flower_06_en,red roses in a garden,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_d644cc31e0aa5661,Flower,0.2822991609573364,0.915280282497406,0.8505595922470093,Flower/61.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP-only | P1,1,flower_b64129fb26740901,Flower,0.30171042680740356,,0.30171042680740356,Flower/35.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP-only | P1,2,flower_bbee8a4536c1a8da,Flower,0.29890531301498413,,0.29890531301498413,Flower/106.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP-only | P1,3,flower_cfad393ec2d2bac6,Flower,0.2983745038509369,,0.2983745038509369,Flower/194.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP-only | P1,4,flower_471fb5d97f7cec82,Flower,0.2978358864784241,,0.2978358864784241,Flower/2.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP-only | P1,5,fruit_1f9032408539a90e,Fruit,0.2976587414741516,,0.2976587414741516,Fruit/151.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_37a254fe8d85246d,Flower,0.29758328199386597,0.9872281551361084,0.9864993691444397,Flower/104.jpg,True
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_cfad393ec2d2bac6,Flower,0.2983745038509369,0.9542653560638428,0.962375819683075,Flower/194.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_bbee8a4536c1a8da,Flower,0.29890531301498413,0.9290551543235779,0.9436829090118408,Flower/106.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_471fb5d97f7cec82,Flower,0.2978358864784241,0.9193534255027771,0.9323226809501648,Flower/2.jpg,False
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_b64129fb26740901,Flower,0.30171042680740356,0.837619960308075,0.8787635564804077,Flower/35.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP-only | P1,1,flower_eeaa2a3f9bc9b2f1,Flower,0.2872892916202545,,0.2872892916202545,Flower/105.jpg,True
+seed_flower_07_en,yellow flowers beside a path,en,CLIP-only | P1,2,flower_e8493fee5c6c5092,Flower,0.27169495820999146,,0.27169495820999146,Flower/107.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP-only | P1,3,flower_a7ff1379b25da1a2,Flower,0.26578521728515625,,0.26578521728515625,Flower/126.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP-only | P1,4,flower_e08e81828872c482,Flower,0.26492491364479065,,0.26492491364479065,Flower/167.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP-only | P1,5,flower_597740c6257fbd06,Flower,0.26286375522613525,,0.26286375522613525,Flower/7.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_eeaa2a3f9bc9b2f1,Flower,0.2872892916202545,0.5525698661804199,1.0,Flower/105.jpg,True
+seed_flower_07_en,yellow flowers beside a path,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_1fec919af0b4ebd6,Vehicles,0.24161580204963684,0.4201534688472748,0.6384056806564331,Vehicles/181.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_e8493fee5c6c5092,Flower,0.27169495820999146,0.008677717298269272,0.15453407168388367,Flower/107.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_a7ff1379b25da1a2,Flower,0.26578521728515625,0.014842418022453785,0.14147888123989105,Flower/126.jpg,False
+seed_flower_07_en,yellow flowers beside a path,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_91f10146148ebd5a,Flower,0.2624070644378662,0.011485951952636242,0.12405461072921753,Flower/52.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP-only | P1,1,flower_e08e81828872c482,Flower,0.29523640871047974,,0.29523640871047974,Flower/167.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP-only | P1,2,flower_91f10146148ebd5a,Flower,0.2828579843044281,,0.2828579843044281,Flower/52.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP-only | P1,3,flower_62f53eedaf6799cc,Flower,0.2780854105949402,,0.2780854105949402,Flower/187.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP-only | P1,4,flower_28d257fbd032a8fe,Flower,0.27794045209884644,,0.27794045209884644,Flower/168.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP-only | P1,5,flower_eeaa2a3f9bc9b2f1,Flower,0.2744824290275574,,0.2744824290275574,Flower/105.jpg,True
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_e08e81828872c482,Flower,0.29523640871047974,0.733738124370575,1.0,Flower/167.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_0d8e7ae5edaa9fd9,Flower,0.2577044367790222,0.17518502473831177,0.2598162293434143,Flower/160.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_62f53eedaf6799cc,Flower,0.2780854105949402,0.09543372690677643,0.24409200251102448,Flower/187.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_91f10146148ebd5a,Flower,0.2828579843044281,0.06626642495393753,0.2289699912071228,Flower/52.jpg,False
+seed_flower_07_vi,hoa vàng bên lối đi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_21c63912f675b8f8,Flower,0.2641667127609253,0.11747086048126221,0.21947410702705383,Flower/174.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP-only | P1,1,flower_bbee8a4536c1a8da,Flower,0.32437199354171753,,0.32437199354171753,Flower/106.jpg,True
+seed_flower_08_en,single red rose against green foliage,en,CLIP-only | P1,2,flower_7ae6f5416508c71c,Flower,0.3106677532196045,,0.3106677532196045,Flower/3.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP-only | P1,3,flower_9e9a7293c2dcbd17,Flower,0.30903762578964233,,0.30903762578964233,Flower/71.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP-only | P1,4,flower_8dab0de27e53b5a8,Flower,0.3088177442550659,,0.3088177442550659,Flower/154.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP-only | P1,5,flower_cfad393ec2d2bac6,Flower,0.3001973330974579,,0.3001973330974579,Flower/194.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_bbee8a4536c1a8da,Flower,0.32437199354171753,0.9943690896034241,0.9976778626441956,Flower/106.jpg,True
+seed_flower_08_en,single red rose against green foliage,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_7ae6f5416508c71c,Flower,0.3106677532196045,0.9963712692260742,0.9665440320968628,Flower/3.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_8dab0de27e53b5a8,Flower,0.3088177442550659,0.996563732624054,0.9622786641120911,Flower/154.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_9e9a7293c2dcbd17,Flower,0.30903762578964233,0.9916681051254272,0.9588766694068909,Flower/71.jpg,False
+seed_flower_08_en,single red rose against green foliage,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_9de02b91617f9e16,Flower,0.29595673084259033,0.9972637891769409,0.9321147203445435,Flower/82.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP-only | P1,1,flower_7ae6f5416508c71c,Flower,0.30139467120170593,,0.30139467120170593,Flower/3.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP-only | P1,2,flower_8dab0de27e53b5a8,Flower,0.30016276240348816,,0.30016276240348816,Flower/154.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP-only | P1,3,flower_bbee8a4536c1a8da,Flower,0.29017290472984314,,0.29017290472984314,Flower/106.jpg,True
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP-only | P1,4,flower_9e9a7293c2dcbd17,Flower,0.28702735900878906,,0.28702735900878906,Flower/71.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP-only | P1,5,flower_cfad393ec2d2bac6,Flower,0.2836935520172119,,0.2836935520172119,Flower/194.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_7ae6f5416508c71c,Flower,0.30139467120170593,0.9754135012626648,0.9968453645706177,Flower/3.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_8dab0de27e53b5a8,Flower,0.30016276240348816,0.9792749285697937,0.9962568879127502,Flower/154.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_9de02b91617f9e16,Flower,0.2803795039653778,0.9438672661781311,0.9072195291519165,Flower/82.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_14446f60e9a468be,Flower,0.2790779769420624,0.879767894744873,0.8508987426757812,Flower/132.jpg,False
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_bbee8a4536c1a8da,Flower,0.29017290472984314,0.6794446110725403,0.7209558486938477,Flower/106.jpg,True
+seed_flower_09_en,sunflower field under blue sky,en,CLIP-only | P1,1,flower_e8493fee5c6c5092,Flower,0.3338639736175537,,0.3338639736175537,Flower/107.jpg,True
+seed_flower_09_en,sunflower field under blue sky,en,CLIP-only | P1,2,flower_bedd7df207943f22,Flower,0.32708948850631714,,0.32708948850631714,Flower/163.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP-only | P1,3,flower_fa1434e3d375004d,Flower,0.3264545202255249,,0.3264545202255249,Flower/23.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP-only | P1,4,flower_ec835eb3383703ad,Flower,0.3074808418750763,,0.3074808418750763,Flower/73.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP-only | P1,5,flower_9f4b849f5496827f,Flower,0.30646562576293945,,0.30646562576293945,Flower/176.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_bedd7df207943f22,Flower,0.32708948850631714,0.9920312166213989,0.987828254699707,Flower/163.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_e8493fee5c6c5092,Flower,0.3338639736175537,0.9762200117111206,0.9872492551803589,Flower/107.jpg,True
+seed_flower_09_en,sunflower field under blue sky,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_fa1434e3d375004d,Flower,0.3264545202255249,0.9917961359024048,0.9864978194236755,Flower/23.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_9f4b849f5496827f,Flower,0.30646562576293945,0.9791157841682434,0.9403579235076904,Flower/176.jpg,False
+seed_flower_09_en,sunflower field under blue sky,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_ec835eb3383703ad,Flower,0.3074808418750763,0.9758545756340027,0.9395519495010376,Flower/73.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP-only | P1,1,flower_e8493fee5c6c5092,Flower,0.30409687757492065,,0.30409687757492065,Flower/107.jpg,True
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP-only | P1,2,flower_bedd7df207943f22,Flower,0.28304556012153625,,0.28304556012153625,Flower/163.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP-only | P1,3,flower_ec835eb3383703ad,Flower,0.28233593702316284,,0.28233593702316284,Flower/73.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP-only | P1,4,flower_fa1434e3d375004d,Flower,0.2811391055583954,,0.2811391055583954,Flower/23.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP-only | P1,5,flower_be0e14895f53f07c,Flower,0.27736783027648926,,0.27736783027648926,Flower/123.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,flower_e8493fee5c6c5092,Flower,0.30409687757492065,0.9863104820251465,0.9966038465499878,Flower/107.jpg,True
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,flower_bedd7df207943f22,Flower,0.28304556012153625,0.9901019334793091,0.9266624450683594,Flower/163.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,flower_fa1434e3d375004d,Flower,0.2811391055583954,0.9905142784118652,0.9203841686248779,Flower/23.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,flower_0090eecbd420fe74,Flower,0.27385562658309937,0.9445360898971558,0.8579803109169006,Flower/148.jpg,False
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,flower_ec835eb3383703ad,Flower,0.28233593702316284,0.895339846611023,0.8476443290710449,Flower/73.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP-only | P1,1,food_cda5bde2e66206a1,Food,0.34699222445487976,,0.34699222445487976,Food/104.jpg,True
+seed_food_06_en,single bread roll on white background,en,CLIP-only | P1,2,food_5cc902b9e20cc8dc,Food,0.32598596811294556,,0.32598596811294556,Food/105.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP-only | P1,3,food_b795d70916d4e9f7,Food,0.3080969750881195,,0.3080969750881195,Food/80.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP-only | P1,4,food_033d8d68f3999001,Food,0.3036862015724182,,0.3036862015724182,Food/66.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP-only | P1,5,food_f5020a84f7c16e27,Food,0.29237911105155945,,0.29237911105155945,Food/72.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_cda5bde2e66206a1,Food,0.34699222445487976,0.9986087679862976,1.0,Food/104.jpg,True
+seed_food_06_en,single bread roll on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_5cc902b9e20cc8dc,Food,0.32598596811294556,0.9953272342681885,0.9571570754051208,Food/105.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_b795d70916d4e9f7,Food,0.3080969750881195,0.7412996292114258,0.7194020748138428,Food/80.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_3dd5e0dcd57e13f3,Food,0.2777314782142639,0.485462486743927,0.45631274580955505,Food/133.jpg,False
+seed_food_06_en,single bread roll on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_f5020a84f7c16e27,Food,0.29237911105155945,0.33524203300476074,0.36400818824768066,Food/72.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP-only | P1,1,food_cda5bde2e66206a1,Food,0.29296985268592834,,0.29296985268592834,Food/104.jpg,True
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP-only | P1,2,food_033d8d68f3999001,Food,0.2770940065383911,,0.2770940065383911,Food/66.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP-only | P1,3,food_564391b89ce3c9cf,Food,0.27229371666908264,,0.27229371666908264,Food/103.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP-only | P1,4,food_5cc902b9e20cc8dc,Food,0.2635761499404907,,0.2635761499404907,Food/105.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP-only | P1,5,food_5207c854500f4a43,Food,0.25987768173217773,,0.25987768173217773,Food/87.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_cda5bde2e66206a1,Food,0.29296985268592834,0.998221218585968,1.0,Food/104.jpg,True
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_5cc902b9e20cc8dc,Food,0.2635761499404907,0.9576358199119568,0.8873788118362427,Food/105.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_5207c854500f4a43,Food,0.25987768173217773,0.5498974323272705,0.550524115562439,Food/87.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_f5020a84f7c16e27,Food,0.25504636764526367,0.2685096561908722,0.3118446171283722,Food/72.jpg,False
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_3dd5e0dcd57e13f3,Food,0.24294525384902954,0.2881182134151459,0.2945854067802429,Food/133.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP-only | P1,1,food_5cc902b9e20cc8dc,Food,0.3515298068523407,,0.3515298068523407,Food/105.jpg,True
+seed_food_07_en,long thin baguette,en,CLIP-only | P1,2,food_b795d70916d4e9f7,Food,0.3067358732223511,,0.3067358732223511,Food/80.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP-only | P1,3,food_033d8d68f3999001,Food,0.27921149134635925,,0.27921149134635925,Food/66.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP-only | P1,4,food_0169db916bf42f07,Food,0.27706870436668396,,0.27706870436668396,Food/75.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP-only | P1,5,food_52a12955566a12df,Food,0.2765336334705353,,0.2765336334705353,Food/107.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_5cc902b9e20cc8dc,Food,0.3515298068523407,0.9424007534980774,1.0,Food/105.jpg,True
+seed_food_07_en,long thin baguette,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_97b6f26d562ee693,Food,0.24603624641895294,0.8501578569412231,0.7430933713912964,Food/89.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_033d8d68f3999001,Food,0.27921149134635925,0.7084647417068481,0.6789747476577759,Food/66.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_564391b89ce3c9cf,Food,0.2666444182395935,0.6766732931137085,0.6307106018066406,Food/103.jpg,False
+seed_food_07_en,long thin baguette,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_014790dc97f01a52,Food,0.2742074131965637,0.6550050973892212,0.6251205205917358,Food/97.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP-only | P1,1,food_5cc902b9e20cc8dc,Food,0.29190072417259216,,0.29190072417259216,Food/105.jpg,True
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP-only | P1,2,food_cda5bde2e66206a1,Food,0.2702154815196991,,0.2702154815196991,Food/104.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP-only | P1,3,food_3dd5e0dcd57e13f3,Food,0.2664206624031067,,0.2664206624031067,Food/133.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP-only | P1,4,food_564391b89ce3c9cf,Food,0.2662839889526367,,0.2662839889526367,Food/103.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP-only | P1,5,food_033d8d68f3999001,Food,0.26563066244125366,,0.26563066244125366,Food/66.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_5cc902b9e20cc8dc,Food,0.29190072417259216,0.6059156656265259,0.9019937515258789,Food/105.jpg,True
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_f5020a84f7c16e27,Food,0.2507414221763611,0.6905069351196289,0.8772937655448914,Food/72.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_97b6f26d562ee693,Food,0.24104422330856323,0.6900894045829773,0.8479002118110657,Food/89.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_3dd5e0dcd57e13f3,Food,0.2664206624031067,0.532880961894989,0.7414143085479736,Food/133.jpg,False
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_033d8d68f3999001,Food,0.26563066244125366,0.42763572931289673,0.6171234250068665,Food/66.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP-only | P1,1,food_94fbff53e3138b74,Food,0.30580317974090576,,0.30580317974090576,Food/61.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP-only | P1,2,food_c4b0320284b44967,Food,0.3002827763557434,,0.3002827763557434,Food/106.jpg,True
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP-only | P1,3,food_991dd66af3e35502,Food,0.29993128776550293,,0.29993128776550293,Food/100.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP-only | P1,4,food_a6f1a1059f0dc383,Food,0.29741042852401733,,0.29741042852401733,Food/81.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP-only | P1,5,food_52a12955566a12df,Food,0.2944369316101074,,0.2944369316101074,Food/107.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_4c28f3a0ea25acaa,Food,0.2864442765712738,0.8634491562843323,0.933003842830658,Food/71.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_a6f1a1059f0dc383,Food,0.29741042852401733,0.815011739730835,0.9260737895965576,Food/81.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_52a12955566a12df,Food,0.2944369316101074,0.7845667600631714,0.8875735998153687,Food/107.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_775b76d6f4a6a9df,Food,0.2831971049308777,0.8231862783432007,0.8844594955444336,Food/63.jpg,False
+seed_food_08_en,sandwich with vegetables and meat,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_991dd66af3e35502,Food,0.29993128776550293,0.7384804487228394,0.8638855218887329,Food/100.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP-only | P1,1,food_11272cf8488952ef,Food,0.27662402391433716,,0.27662402391433716,Food/102.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP-only | P1,2,food_c673daad0691c501,Food,0.2601757049560547,,0.2601757049560547,Food/69.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP-only | P1,3,food_a6f1a1059f0dc383,Food,0.25394338369369507,,0.25394338369369507,Food/81.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP-only | P1,4,food_bbbac5fee465b2ff,Food,0.24265041947364807,,0.24265041947364807,Food/128.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP-only | P1,5,food_22ef037eaabd05e2,Food,0.2398872971534729,,0.2398872971534729,Food/88.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_c673daad0691c501,Food,0.2601757049560547,0.09301680326461792,0.9493167400360107,Food/69.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_11272cf8488952ef,Food,0.27662402391433716,0.018475593999028206,0.3585599660873413,Food/102.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_bbbac5fee465b2ff,Food,0.24265041947364807,0.01727590709924698,0.24355141818523407,Food/128.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_8d097ef6942df57b,Food,0.23825547099113464,0.012217681854963303,0.18648207187652588,Food/74.jpg,False
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_a6f1a1059f0dc383,Food,0.25394338369369507,0.0032730645034462214,0.15785226225852966,Food/81.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP-only | P1,1,food_cda5bde2e66206a1,Food,0.2969062626361847,,0.2969062626361847,Food/104.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP-only | P1,2,food_5cc902b9e20cc8dc,Food,0.28870025277137756,,0.28870025277137756,Food/105.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP-only | P1,3,food_b05b0d23109b3017,Food,0.2868161201477051,,0.2868161201477051,Food/84.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP-only | P1,4,food_565a845380570737,Food,0.286527156829834,,0.286527156829834,Food/147.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP-only | P1,5,food_f0661ea5ead8b21c,Food,0.2845406234264374,,0.2845406234264374,Food/96.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_22b0a69927213feb,Food,0.27879220247268677,0.982624351978302,0.9172705411911011,Food/78.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_52a12955566a12df,Food,0.2797958254814148,0.9685898423194885,0.9104279279708862,Food/107.jpg,True
+seed_food_09_en,filled sandwich on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_cda5bde2e66206a1,Food,0.2969062626361847,0.5432116389274597,0.6422474980354309,Food/104.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,food_6361e085887b5eb3,Food,0.28305667638778687,0.48092055320739746,0.5282795429229736,Food/85.jpg,False
+seed_food_09_en,filled sandwich on white background,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_775b76d6f4a6a9df,Food,0.28443148732185364,0.37845906615257263,0.4511384069919586,Food/63.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP-only | P1,1,food_52a12955566a12df,Food,0.2755259871482849,,0.2755259871482849,Food/107.jpg,True
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP-only | P1,2,food_94fbff53e3138b74,Food,0.26468873023986816,,0.26468873023986816,Food/61.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP-only | P1,3,food_4c28f3a0ea25acaa,Food,0.2638125419616699,,0.2638125419616699,Food/71.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP-only | P1,4,food_775b76d6f4a6a9df,Food,0.2636222243309021,,0.2636222243309021,Food/63.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP-only | P1,5,food_f0661ea5ead8b21c,Food,0.2635204792022705,,0.2635204792022705,Food/96.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,food_cda5bde2e66206a1,Food,0.24419565498828888,0.9046505093574524,0.8486525416374207,Food/104.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,food_22b0a69927213feb,Food,0.2576536536216736,0.8037906289100647,0.8244687914848328,Food/78.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,food_52a12955566a12df,Food,0.2755259871482849,0.6469064354896545,0.7720643281936646,Food/107.jpg,True
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_4397ef3b1fd642a4,Furniture,0.23910114169120789,0.25580817461013794,0.2502394914627075,Furniture/113.jpg,False
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,food_6ef44760a0d22f53,Food,0.24028858542442322,0.2351084053516388,0.23766987025737762,Food/83.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP-only | P1,1,food_ec9deec80adcb4dc,Food,0.27984994649887085,,0.27984994649887085,Food/145.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP-only | P1,2,fruit_52d44d1a2b726065,Fruit,0.27927953004837036,,0.27927953004837036,Fruit/79.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP-only | P1,3,fruit_3792c7b25dc93419,Fruit,0.26306796073913574,,0.26306796073913574,Fruit/95.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP-only | P1,4,material_6b87dedb2e6e54fe,Material,0.26204150915145874,,0.26204150915145874,Meterial/59.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP-only | P1,5,material_92b31dcae4968fb9,Material,0.2598092257976532,,0.2598092257976532,Meterial/11.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_3792c7b25dc93419,Fruit,0.26306796073913574,0.9989266991615295,0.9207634925842285,Fruit/95.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_52d44d1a2b726065,Fruit,0.27927953004837036,0.8838388919830322,0.9045751690864563,Fruit/79.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_9c12553102cbdfcd,Fruit,0.2576404809951782,0.9997507929801941,0.8960102796554565,Fruit/104.jpg,True
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_2010dfd502d36843,Fruit,0.24142053723335266,0.9995487332344055,0.8199030756950378,Fruit/86.jpg,False
+seed_fruit_06_en,orange wedge on transparent pattern,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_ed76a4b8d8513ccc,Fruit,0.2511858344078064,0.9154317378997803,0.7983150482177734,Fruit/122.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP-only | P1,1,fruit_adb79ff1ff8de48a,Fruit,0.30561181902885437,,0.30561181902885437,Fruit/117.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP-only | P1,2,fruit_52d44d1a2b726065,Fruit,0.30070990324020386,,0.30070990324020386,Fruit/79.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP-only | P1,3,fruit_9c8c6a02971d66ab,Fruit,0.29116758704185486,,0.29116758704185486,Fruit/121.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP-only | P1,4,fruit_3207dde47a1fb4a6,Fruit,0.2822387218475342,,0.2822387218475342,Fruit/97.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP-only | P1,5,fruit_ab20375fe32dfc3d,Fruit,0.2797018885612488,,0.2797018885612488,Fruit/112.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_dba05ecbeb089b65,Fruit,0.26693087816238403,0.34163740277290344,0.8683655858039856,Fruit/94.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_59bce2e4eac8018a,Fruit,0.2473694384098053,0.3435068726539612,0.8083524107933044,Fruit/73.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_f02944bb17865125,Fruit,0.24853739142417908,0.31615808606147766,0.7484983801841736,Fruit/88.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_cf77429c5048beb0,Fruit,0.26638269424438477,0.2366926372051239,0.622138261795044,Fruit/101.jpg,False
+seed_fruit_06_vi,miếng cam trên nền caro,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_10cd4bcc68949d00,Fruit,0.26217061281204224,0.1830088496208191,0.4832450747489929,Fruit/87.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP-only | P1,1,fruit_88410caf17d6b4a4,Fruit,0.3401855230331421,,0.3401855230331421,Fruit/105.jpg,True
+seed_fruit_07_en,orange juice beside oranges,en,CLIP-only | P1,2,fruit_10c34004341bb13c,Fruit,0.3304126262664795,,0.3304126262664795,Fruit/125.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP-only | P1,3,fruit_4aed870ac045fcfa,Fruit,0.3214839696884155,,0.3214839696884155,Fruit/114.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP-only | P1,4,fruit_7f7c3cf047e8c78c,Fruit,0.31584644317626953,,0.31584644317626953,Fruit/75.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP-only | P1,5,fruit_4aa69c6e2e14423e,Fruit,0.30747389793395996,,0.30747389793395996,Fruit/102.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_88410caf17d6b4a4,Fruit,0.3401855230331421,0.9928370118141174,0.9975153803825378,Fruit/105.jpg,True
+seed_fruit_07_en,orange juice beside oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_10c34004341bb13c,Fruit,0.3304126262664795,0.9959298968315125,0.9768485426902771,Fruit/125.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_4aed870ac045fcfa,Fruit,0.3214839696884155,0.9927532076835632,0.9531451463699341,Fruit/114.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_7f7c3cf047e8c78c,Fruit,0.31584644317626953,0.9931095838546753,0.9400764107704163,Fruit/75.jpg,False
+seed_fruit_07_en,orange juice beside oranges,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_f02944bb17865125,Fruit,0.2881162762641907,0.21659092605113983,0.2505788803100586,Fruit/88.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP-only | P1,1,fruit_88410caf17d6b4a4,Fruit,0.32086050510406494,,0.32086050510406494,Fruit/105.jpg,True
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP-only | P1,2,fruit_10c34004341bb13c,Fruit,0.3082830309867859,,0.3082830309867859,Fruit/125.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP-only | P1,3,fruit_4aa69c6e2e14423e,Fruit,0.3046092391014099,,0.3046092391014099,Fruit/102.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP-only | P1,4,fruit_4aed870ac045fcfa,Fruit,0.29960107803344727,,0.29960107803344727,Fruit/114.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP-only | P1,5,fruit_7f7c3cf047e8c78c,Fruit,0.29654303193092346,,0.29654303193092346,Fruit/75.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_10c34004341bb13c,Fruit,0.3082830309867859,0.9721779823303223,0.9688160419464111,Fruit/125.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_88410caf17d6b4a4,Fruit,0.32086050510406494,0.9286680221557617,0.9639545679092407,Fruit/105.jpg,True
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_4aed870ac045fcfa,Fruit,0.29960107803344727,0.9636433720588684,0.9404309391975403,Fruit/114.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_7f7c3cf047e8c78c,Fruit,0.29654303193092346,0.9724670648574829,0.9401684403419495,Fruit/75.jpg,False
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_cf77429c5048beb0,Fruit,0.25105300545692444,0.48187288641929626,0.424497127532959,Fruit/101.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP-only | P1,1,fruit_501a2e5a2b486da3,Fruit,0.3377588987350464,,0.3377588987350464,Fruit/78.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP-only | P1,2,fruit_288285af65c100d6,Fruit,0.33227336406707764,,0.33227336406707764,Fruit/116.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP-only | P1,3,fruit_10b55620ec74761b,Fruit,0.3227512836456299,,0.3227512836456299,Fruit/123.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP-only | P1,4,fruit_5a902e9553cfc6bd,Fruit,0.31905773282051086,,0.31905773282051086,Fruit/76.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP-only | P1,5,fruit_59bce2e4eac8018a,Fruit,0.3176288306713104,,0.3176288306713104,Fruit/73.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_501a2e5a2b486da3,Fruit,0.3377588987350464,0.9921689629554749,0.9950303435325623,Fruit/78.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_288285af65c100d6,Fruit,0.33227336406707764,0.9809125065803528,0.9697177410125732,Fruit/116.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_85fcab7f78dbe23d,Fruit,0.3129344582557678,0.9983707070350647,0.92626953125,Fruit/106.jpg,True
+seed_fruit_08_en,green oranges with cut halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_59bce2e4eac8018a,Fruit,0.3176288306713104,0.9636091589927673,0.9123566150665283,Fruit/73.jpg,False
+seed_fruit_08_en,green oranges with cut halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_6fea1735cdb8d3d7,Fruit,0.3126664161682129,0.9748690724372864,0.9066408276557922,Fruit/119.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP-only | P1,1,fruit_10cd4bcc68949d00,Fruit,0.298885703086853,,0.298885703086853,Fruit/87.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP-only | P1,2,fruit_adb79ff1ff8de48a,Fruit,0.297318696975708,,0.297318696975708,Fruit/117.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP-only | P1,3,fruit_52d44d1a2b726065,Fruit,0.2970830798149109,,0.2970830798149109,Fruit/79.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP-only | P1,4,fruit_ab20375fe32dfc3d,Fruit,0.29485538601875305,,0.29485538601875305,Fruit/112.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP-only | P1,5,fruit_9c8c6a02971d66ab,Fruit,0.29164308309555054,,0.29164308309555054,Fruit/121.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_10cd4bcc68949d00,Fruit,0.298885703086853,0.12803372740745544,1.0,Fruit/87.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_d461ce7b852b244d,Fruit,0.2599807381629944,0.04004979506134987,0.28928643465042114,Fruit/85.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_3207dde47a1fb4a6,Fruit,0.28905177116394043,0.015101651661098003,0.2536267340183258,Fruit/97.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_f02944bb17865125,Fruit,0.2845783531665802,0.012821214273571968,0.2208743691444397,Fruit/88.jpg,False
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_52d44d1a2b726065,Fruit,0.2970830798149109,0.0037654137704521418,0.21600551903247833,Fruit/79.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP-only | P1,1,fruit_2c814a9755e2c9de,Fruit,0.3082145154476166,,0.3082145154476166,Fruit/212.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP-only | P1,2,fruit_0a385695d4b99769,Fruit,0.30214765667915344,,0.30214765667915344,Fruit/107.jpg,True
+seed_fruit_09_en,two grapefruit halves,en,CLIP-only | P1,3,fruit_e627474d7d2c5a16,Fruit,0.30139705538749695,,0.30139705538749695,Fruit/189.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP-only | P1,4,fruit_963b69e37ae94ab3,Fruit,0.29530999064445496,,0.29530999064445496,Fruit/164.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP-only | P1,5,fruit_9c8c6a02971d66ab,Fruit,0.29457104206085205,,0.29457104206085205,Fruit/121.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_0a385695d4b99769,Fruit,0.30214765667915344,0.9862841367721558,0.9718542098999023,Fruit/107.jpg,True
+seed_fruit_09_en,two grapefruit halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_10b55620ec74761b,Fruit,0.2778858542442322,0.9497627019882202,0.8296721577644348,Fruit/123.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_d461ce7b852b244d,Fruit,0.2720266878604889,0.9628131985664368,0.8130760192871094,Fruit/85.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_2c814a9755e2c9de,Fruit,0.3082145154476166,0.7512834072113037,0.8093751072883606,Fruit/212.jpg,False
+seed_fruit_09_en,two grapefruit halves,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_10cd4bcc68949d00,Fruit,0.27948087453842163,0.9120452404022217,0.8064767122268677,Fruit/87.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP-only | P1,1,fruit_34ce24c0c3397d11,Fruit,0.24806073307991028,,0.24806073307991028,Fruit/48.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP-only | P1,2,fruit_6cc57196dd93bfdb,Fruit,0.24545854330062866,,0.24545854330062866,Fruit/7.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP-only | P1,3,fruit_35c9fcb9bf5eb739,Fruit,0.24468278884887695,,0.24468278884887695,Fruit/33.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP-only | P1,4,fruit_9c8c6a02971d66ab,Fruit,0.2446311116218567,,0.2446311116218567,Fruit/121.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP-only | P1,5,fruit_530c0228c1b3da3b,Fruit,0.2446117103099823,,0.2446117103099823,Fruit/57.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,fruit_81f235c312e3e9a9,Fruit,0.23130781948566437,0.002429643413051963,0.8270334005355835,Fruit/11.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_60d4b69f58de62bc,Fruit,0.24001646041870117,0.001999432221055031,0.7745147347450256,Fruit/234.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,fruit_1f9032408539a90e,Fruit,0.23433777689933777,0.0012718428624793887,0.47499898076057434,Fruit/151.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_ca59c191175f1fe8,Sport,0.23871111869812012,0.0010024583898484707,0.43096575140953064,Sports/24.jpg,False
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_a34d0eb1219b22b7,Fruit,0.2418312132358551,0.00034599160426296294,0.2458404153585434,Fruit/34.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP-only | P1,1,furniture_8bb7a0ce917437a4,Furniture,0.3429073095321655,,0.3429073095321655,Furniture/104.jpg,True
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP-only | P1,2,furniture_e93b572f7af16ac3,Furniture,0.3400370478630066,,0.3400370478630066,Furniture/137.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP-only | P1,3,furniture_141700d499d35970,Furniture,0.32353442907333374,,0.32353442907333374,Furniture/99.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP-only | P1,4,furniture_8e435c3170a087c0,Furniture,0.32250723242759705,,0.32250723242759705,Furniture/86.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP-only | P1,5,furniture_f918e240913e3642,Furniture,0.3125606179237366,,0.3125606179237366,Furniture/22.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_8bb7a0ce917437a4,Furniture,0.3429073095321655,0.9990072846412659,1.0,Furniture/104.jpg,True
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_e93b572f7af16ac3,Furniture,0.3400370478630066,0.9960775971412659,0.9920242428779602,Furniture/137.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_141700d499d35970,Furniture,0.32353442907333374,0.974531888961792,0.9424028396606445,Furniture/99.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_3d2cef62dbf048b8,Furniture,0.3077796697616577,0.0413459949195385,0.16420121490955353,Furniture/21.jpg,False
+seed_furniture_06_en,rows of wooden classroom desks,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_8e435c3170a087c0,Furniture,0.32250723242759705,0.0001398220774717629,0.16008906066417694,Furniture/86.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP-only | P1,1,furniture_916b5b2b9851c8e6,Furniture,0.2863031029701233,,0.2863031029701233,Furniture/87.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP-only | P1,2,furniture_8e435c3170a087c0,Furniture,0.2825615108013153,,0.2825615108013153,Furniture/86.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP-only | P1,3,furniture_675c31f1d6d67ae2,Furniture,0.27832746505737305,,0.27832746505737305,Furniture/28.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP-only | P1,4,material_5e65a38a47a7ecb6,Material,0.2780643701553345,,0.2780643701553345,Meterial/117.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP-only | P1,5,furniture_a5634b16b63d0cda,Furniture,0.27302953600883484,,0.27302953600883484,Furniture/103.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_3d2cef62dbf048b8,Furniture,0.2694843113422394,0.8563323616981506,0.9178701639175415,Furniture/21.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_d5e67357dba51f58,Furniture,0.2729538679122925,0.28214675188064575,0.3983544111251831,Furniture/26.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_916b5b2b9851c8e6,Furniture,0.2863031029701233,0.1550145000219345,0.3447627127170563,Furniture/87.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_5670d296e39255a3,Furniture,0.26977384090423584,0.21841919422149658,0.3232853412628174,Furniture/98.jpg,False
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_a292617ff5ab4257,Furniture,0.2599817216396332,0.21742059290409088,0.27453529834747314,Furniture/97.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP-only | P1,1,furniture_620738c48c5ea619,Furniture,0.3170115351676941,,0.3170115351676941,Furniture/159.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP-only | P1,2,furniture_1bd8b5fea7638b87,Furniture,0.31644493341445923,,0.31644493341445923,Furniture/24.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP-only | P1,3,furniture_9a08b6c5d2205ce7,Furniture,0.3058500587940216,,0.3058500587940216,Furniture/23.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP-only | P1,4,furniture_7e02a22f887e8bb4,Furniture,0.30337971448898315,,0.30337971448898315,Furniture/90.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP-only | P1,5,furniture_92d05b183b9b5583,Furniture,0.3010392487049103,,0.3010392487049103,Furniture/198.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_8e435c3170a087c0,Furniture,0.29761672019958496,0.9950370192527771,0.93260657787323,Furniture/86.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_92b380bb26ff7ebc,Furniture,0.29300636053085327,0.989591658115387,0.9122081995010376,Furniture/105.jpg,True
+seed_furniture_07_en,small table with folding chairs,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_620738c48c5ea619,Furniture,0.3170115351676941,0.26980629563331604,0.4168985188007355,Furniture/159.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_9a08b6c5d2205ce7,Furniture,0.3058500587940216,0.24698713421821594,0.35976728796958923,Furniture/23.jpg,False
+seed_furniture_07_en,small table with folding chairs,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_b8fbaf485bea8310,Furniture,0.28291645646095276,0.23997217416763306,0.27443698048591614,Furniture/92.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP-only | P1,1,furniture_d5e67357dba51f58,Furniture,0.30854398012161255,,0.30854398012161255,Furniture/26.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP-only | P1,2,furniture_620738c48c5ea619,Furniture,0.3059576749801636,,0.3059576749801636,Furniture/159.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP-only | P1,3,furniture_827e8b03d9787604,Furniture,0.30373212695121765,,0.30373212695121765,Furniture/84.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP-only | P1,4,furniture_7e02a22f887e8bb4,Furniture,0.30310288071632385,,0.30310288071632385,Furniture/90.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP-only | P1,5,furniture_1bd8b5fea7638b87,Furniture,0.30119162797927856,,0.30119162797927856,Furniture/24.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_92b380bb26ff7ebc,Furniture,0.2937767803668976,0.9668201208114624,0.9345420002937317,Furniture/105.jpg,True
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_9a08b6c5d2205ce7,Furniture,0.30073773860931396,0.8725103735923767,0.8840311765670776,Furniture/23.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_8e435c3170a087c0,Furniture,0.2776748239994049,0.9776925444602966,0.8817650675773621,Furniture/86.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_d5e67357dba51f58,Furniture,0.30854398012161255,0.8255194425582886,0.8754784464836121,Furniture/26.jpg,False
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_75f3ce41bf56fcb1,Furniture,0.291972815990448,0.7630425691604614,0.7608835697174072,Furniture/101.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP-only | P1,1,furniture_7b5fc8e68361b3d6,Furniture,0.3470001816749573,,0.3470001816749573,Furniture/106.jpg,True
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP-only | P1,2,furniture_90807c2d94eba639,Furniture,0.3399800956249237,,0.3399800956249237,Furniture/134.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP-only | P1,3,furniture_51b65873745c9208,Furniture,0.33114713430404663,,0.33114713430404663,Furniture/121.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP-only | P1,4,furniture_7fda7e576f0c8385,Furniture,0.3305456042289734,,0.3305456042289734,Furniture/170.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP-only | P1,5,furniture_d33f7668689d15a8,Furniture,0.3305456042289734,,0.3305456042289734,Furniture/108.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_f719a37531cc14de,Furniture,0.32840439677238464,0.9672560095787048,0.9547709822654724,Furniture/109.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_7b5fc8e68361b3d6,Furniture,0.3470001816749573,0.8848377466201782,0.9318320155143738,Furniture/106.jpg,True
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_b646bb52e8e45319,Furniture,0.31423190236091614,0.9471859931945801,0.9037004709243774,Furniture/117.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_6a6a6db311e714e0,Furniture,0.3174193203449249,0.8225457668304443,0.8083633184432983,Furniture/122.jpg,False
+seed_furniture_08_en,gray sofa with coffee table,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_500f87eeaeead29e,Furniture,0.3166900873184204,0.7569869160652161,0.7523660659790039,Furniture/10.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP-only | P1,1,furniture_7fda7e576f0c8385,Furniture,0.33325284719467163,,0.33325284719467163,Furniture/170.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP-only | P1,2,furniture_d33f7668689d15a8,Furniture,0.33325284719467163,,0.33325284719467163,Furniture/108.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP-only | P1,3,furniture_037e10f3cf35f0d4,Furniture,0.3287978172302246,,0.3287978172302246,Furniture/125.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP-only | P1,4,furniture_90807c2d94eba639,Furniture,0.3263564109802246,,0.3263564109802246,Furniture/134.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP-only | P1,5,furniture_7b5fc8e68361b3d6,Furniture,0.3226712644100189,,0.3226712644100189,Furniture/106.jpg,True
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_6a6a6db311e714e0,Furniture,0.3167746365070343,0.9971103668212891,0.9539915919303894,Furniture/122.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_f719a37531cc14de,Furniture,0.31510066986083984,0.9751545190811157,0.9317018985748291,Furniture/109.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_7b5fc8e68361b3d6,Furniture,0.3226712644100189,0.9166334867477417,0.9058863520622253,Furniture/106.jpg,True
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_b646bb52e8e45319,Furniture,0.28767383098602295,0.9297599792480469,0.8187026381492615,Furniture/117.jpg,False
+seed_furniture_08_vi,sofa xám với bàn trà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_d33f7668689d15a8,Furniture,0.33325284719467163,0.689619243144989,0.753290593624115,Furniture/108.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP-only | P1,1,furniture_51b65873745c9208,Furniture,0.35371315479278564,,0.35371315479278564,Furniture/121.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP-only | P1,2,furniture_3f5782667821e20e,Furniture,0.34149008989334106,,0.34149008989334106,Furniture/6.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP-only | P1,3,furniture_4397ef3b1fd642a4,Furniture,0.3381972312927246,,0.3381972312927246,Furniture/113.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP-only | P1,4,furniture_fdef49151384c56e,Furniture,0.3316495418548584,,0.3316495418548584,Furniture/128.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP-only | P1,5,furniture_89757642202960a1,Furniture,0.32898586988449097,,0.32898586988449097,Furniture/107.jpg,True
+seed_furniture_09_en,beige sectional sofa,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_037e10f3cf35f0d4,Furniture,0.32035213708877563,0.9007918834686279,0.9291159510612488,Furniture/125.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_51b65873745c9208,Furniture,0.35371315479278564,0.7058864235877991,0.8268892765045166,Furniture/121.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_e93c84b3f5a89370,Furniture,0.3054535984992981,0.7404559850692749,0.7550533413887024,Furniture/111.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_7bb615ab0663ce8c,Furniture,0.3238520920276642,0.6670392155647278,0.7289385199546814,Furniture/114.jpg,False
+seed_furniture_09_en,beige sectional sofa,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_4397ef3b1fd642a4,Furniture,0.3381972312927246,0.5749318599700928,0.6776107549667358,Furniture/113.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP-only | P1,1,furniture_51b65873745c9208,Furniture,0.333999365568161,,0.333999365568161,Furniture/121.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP-only | P1,2,furniture_1e3f47e5f152ed41,Furniture,0.33149927854537964,,0.33149927854537964,Furniture/129.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP-only | P1,3,furniture_34a7428365c92851,Furniture,0.3285605311393738,,0.3285605311393738,Furniture/133.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP-only | P1,4,furniture_3f5782667821e20e,Furniture,0.3282579779624939,,0.3282579779624939,Furniture/6.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP-only | P1,5,furniture_551b401607acbfe7,Furniture,0.32059919834136963,,0.32059919834136963,Furniture/9.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,furniture_1e3f47e5f152ed41,Furniture,0.33149927854537964,0.8288003206253052,0.9927849769592285,Furniture/129.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,furniture_e93c84b3f5a89370,Furniture,0.28940349817276,0.8285229802131653,0.8710328340530396,Furniture/111.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,furniture_5b499be31bc5f9aa,Furniture,0.3066882789134979,0.743447482585907,0.8387883305549622,Furniture/13.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,furniture_037e10f3cf35f0d4,Furniture,0.2849738299846649,0.7411122918128967,0.7738682627677917,Furniture/125.jpg,False
+seed_furniture_09_vi,sofa góc màu be,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,furniture_1273f6d00dcfceda,Furniture,0.31529057025909424,0.5966975688934326,0.7219502329826355,Furniture/118.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP-only | P1,1,landscape_97851f4ca671ac08,Landscape,0.31690481305122375,,0.31690481305122375,Landscape/228.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP-only | P1,2,landscape_7491b1fbee7679b5,Landscape,0.30010509490966797,,0.30010509490966797,Landscape/73.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP-only | P1,3,landscape_9f9ea1e01c995757,Landscape,0.29693037271499634,,0.29693037271499634,Landscape/104.jpg,True
+seed_landscape_06_en,sunlit road through trees,en,CLIP-only | P1,4,landscape_ecf6eeae2f9f20b8,Landscape,0.2936742901802063,,0.2936742901802063,Landscape/235.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP-only | P1,5,landscape_f9800aeea552d096,Landscape,0.2829854488372803,,0.2829854488372803,Landscape/83.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_97851f4ca671ac08,Landscape,0.31690481305122375,0.9878761768341064,0.9976938962936401,Landscape/228.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_9f9ea1e01c995757,Landscape,0.29693037271499634,0.9907320141792297,0.963422954082489,Landscape/104.jpg,True
+seed_landscape_06_en,sunlit road through trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_7491b1fbee7679b5,Landscape,0.30010509490966797,0.961243748664856,0.9454246759414673,Landscape/73.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_ecf6eeae2f9f20b8,Landscape,0.2936742901802063,0.8888552784919739,0.8751947283744812,Landscape/235.jpg,False
+seed_landscape_06_en,sunlit road through trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_7ee030d93b9fbaa5,Landscape,0.25724533200263977,0.9712384939193726,0.8750109672546387,Landscape/78.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP-only | P1,1,landscape_ecf6eeae2f9f20b8,Landscape,0.2874697148799896,,0.2874697148799896,Landscape/235.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP-only | P1,2,landscape_fd1cb2f7ae56f2ff,Landscape,0.2862222194671631,,0.2862222194671631,Landscape/88.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP-only | P1,3,landscape_46858636c2e47a24,Landscape,0.28476011753082275,,0.28476011753082275,Landscape/229.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP-only | P1,4,landscape_7491b1fbee7679b5,Landscape,0.283583402633667,,0.283583402633667,Landscape/73.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP-only | P1,5,landscape_a165a1b942622db3,Landscape,0.27657896280288696,,0.27657896280288696,Landscape/234.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_7491b1fbee7679b5,Landscape,0.283583402633667,0.896251380443573,0.9881184101104736,Landscape/73.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_ecf6eeae2f9f20b8,Landscape,0.2874697148799896,0.8427337408065796,0.9522258639335632,Landscape/235.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_a165a1b942622db3,Landscape,0.27657896280288696,0.855790913105011,0.930585503578186,Landscape/234.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_46858636c2e47a24,Landscape,0.28476011753082275,0.8201815485954285,0.9238099455833435,Landscape/229.jpg,False
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_13438b8e8fd0a134,Landscape,0.26606032252311707,0.8728901743888855,0.9136910438537598,Landscape/100.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP-only | P1,1,landscape_461fc17464c610d3,Landscape,0.32856518030166626,,0.32856518030166626,Landscape/21.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP-only | P1,2,landscape_2c6984dbf3eb98c7,Landscape,0.31309977173805237,,0.31309977173805237,Landscape/59.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP-only | P1,3,landscape_795d1ae17ad5d696,Landscape,0.3080441951751709,,0.3080441951751709,Landscape/94.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP-only | P1,4,landscape_eb0903dee11771fe,Landscape,0.2946237325668335,,0.2946237325668335,Landscape/231.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP-only | P1,5,landscape_da4dc541dcfe2cf3,Landscape,0.2908450961112976,,0.2908450961112976,Landscape/248.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_c33a5fc9db5ee0e2,Landscape,0.2550342082977295,0.793105959892273,0.8129268884658813,Landscape/19.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_461fc17464c610d3,Landscape,0.32856518030166626,0.6031139492988586,0.8083297610282898,Landscape/21.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_2c6984dbf3eb98c7,Landscape,0.31309977173805237,0.4843533933162689,0.6491739749908447,Landscape/59.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_7f2ebc477ff80e88,Landscape,0.27578550577163696,0.5178756713867188,0.588059663772583,Landscape/246.jpg,False
+seed_landscape_07_en,misty green hills,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_795d1ae17ad5d696,Landscape,0.3080441951751709,0.4222961664199829,0.5737065076828003,Landscape/94.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP-only | P1,1,landscape_795d1ae17ad5d696,Landscape,0.3036794662475586,,0.3036794662475586,Landscape/94.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP-only | P1,2,landscape_eb0903dee11771fe,Landscape,0.29349347949028015,,0.29349347949028015,Landscape/231.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP-only | P1,3,landscape_36cb4ba5dbba08b4,Landscape,0.2909594178199768,,0.2909594178199768,Landscape/244.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP-only | P1,4,landscape_5b0d7c1e3f0993ea,Landscape,0.28586816787719727,,0.28586816787719727,Landscape/34.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP-only | P1,5,landscape_461fc17464c610d3,Landscape,0.2837070822715759,,0.2837070822715759,Landscape/21.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_795d1ae17ad5d696,Landscape,0.3036794662475586,0.9409527778625488,0.9771968722343445,Landscape/94.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_36cb4ba5dbba08b4,Landscape,0.2909594178199768,0.9613890647888184,0.9559313058853149,Landscape/244.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_da4dc541dcfe2cf3,Landscape,0.2775520980358124,0.9685600996017456,0.9216477870941162,Landscape/248.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_461fc17464c610d3,Landscape,0.2837070822715759,0.9075583219528198,0.8897194266319275,Landscape/21.jpg,False
+seed_landscape_07_vi,đồi xanh trong sương,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_758e6d86bda94ec8,Landscape,0.26280441880226135,0.9512782096862793,0.8631471395492554,Landscape/20.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP-only | P1,1,landscape_9f9ea1e01c995757,Landscape,0.308717280626297,,0.308717280626297,Landscape/104.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP-only | P1,2,landscape_97851f4ca671ac08,Landscape,0.3055051267147064,,0.3055051267147064,Landscape/228.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP-only | P1,3,landscape_9caca688d010a938,Landscape,0.3034757673740387,,0.3034757673740387,Landscape/106.jpg,True
+seed_landscape_08_en,road under arching trees,en,CLIP-only | P1,4,landscape_32d758fc2614438e,Landscape,0.28763240575790405,,0.28763240575790405,Landscape/97.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP-only | P1,5,landscape_f2b514800c1e4657,Landscape,0.28637996315956116,,0.28637996315956116,Landscape/103.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_9f9ea1e01c995757,Landscape,0.308717280626297,0.9881079792976379,0.9921952486038208,Landscape/104.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_9caca688d010a938,Landscape,0.3034757673740387,0.9978426694869995,0.987618625164032,Landscape/106.jpg,True
+seed_landscape_08_en,road under arching trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_32d758fc2614438e,Landscape,0.28763240575790405,0.9695268273353577,0.9274916648864746,Landscape/97.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_3521deb134f373d5,Landscape,0.22957080602645874,0.87103670835495,0.7113755345344543,Landscape/236.jpg,False
+seed_landscape_08_en,road under arching trees,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_97851f4ca671ac08,Landscape,0.3055051267147064,0.6078086495399475,0.6797032952308655,Landscape/228.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP-only | P1,1,landscape_ecf6eeae2f9f20b8,Landscape,0.2695515751838684,,0.2695515751838684,Landscape/235.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP-only | P1,2,landscape_f9800aeea552d096,Landscape,0.26892489194869995,,0.26892489194869995,Landscape/83.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP-only | P1,3,landscape_e01a72599dcc7013,Landscape,0.26500260829925537,,0.26500260829925537,Landscape/89.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP-only | P1,4,flower_61ab3ef09f8b7a32,Flower,0.2644014358520508,,0.2644014358520508,Flower/49.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP-only | P1,5,landscape_9f9ea1e01c995757,Landscape,0.2627263069152832,,0.2627263069152832,Landscape/104.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_ab7b177bbe8be749,Landscape,0.23588420450687408,0.7914988994598389,0.8128803372383118,Landscape/50.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_65481319f65e6ac6,Landscape,0.25442802906036377,0.6453434824943542,0.7681896686553955,Landscape/91.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_c7900a3fb18283b0,Landscape,0.251630038022995,0.61390221118927,0.720853328704834,Landscape/76.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_0be96a74e866245b,Landscape,0.24715198576450348,0.6157812476158142,0.6978644728660583,Landscape/72.jpg,False
+seed_landscape_08_vi,đường dưới vòm cây,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_9caca688d010a938,Landscape,0.26271721720695496,0.4384395182132721,0.6050913333892822,Landscape/106.jpg,True
+seed_landscape_09_en,green forest tunnel,en,CLIP-only | P1,1,landscape_b04312947e8966ed,Landscape,0.34322768449783325,,0.34322768449783325,Landscape/107.jpg,True
+seed_landscape_09_en,green forest tunnel,en,CLIP-only | P1,2,landscape_9caca688d010a938,Landscape,0.29372283816337585,,0.29372283816337585,Landscape/106.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP-only | P1,3,landscape_9f9ea1e01c995757,Landscape,0.28777673840522766,,0.28777673840522766,Landscape/104.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP-only | P1,4,landscape_f2b514800c1e4657,Landscape,0.28619539737701416,,0.28619539737701416,Landscape/103.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP-only | P1,5,landscape_97851f4ca671ac08,Landscape,0.28277868032455444,,0.28277868032455444,Landscape/228.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_b04312947e8966ed,Landscape,0.34322768449783325,0.9988553524017334,1.0,Landscape/107.jpg,True
+seed_landscape_09_en,green forest tunnel,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_21a86afcbdce922c,Landscape,0.2819720506668091,0.9971439242362976,0.889583945274353,Landscape/66.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_afc2be28d893fdee,Landscape,0.2762306034564972,0.991859495639801,0.8751304745674133,Landscape/230.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_9caca688d010a938,Landscape,0.29372283816337585,0.8880811929702759,0.82314532995224,Landscape/106.jpg,False
+seed_landscape_09_en,green forest tunnel,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_6a03bd27f149b2eb,Landscape,0.24235299229621887,0.9064049124717712,0.7463753819465637,Landscape/233.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP-only | P1,1,landscape_b04312947e8966ed,Landscape,0.34413254261016846,,0.34413254261016846,Landscape/107.jpg,True
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP-only | P1,2,landscape_9f9ea1e01c995757,Landscape,0.291525661945343,,0.291525661945343,Landscape/104.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP-only | P1,3,landscape_9caca688d010a938,Landscape,0.2877626121044159,,0.2877626121044159,Landscape/106.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP-only | P1,4,landscape_507dc436391f6d21,Landscape,0.2855374813079834,,0.2855374813079834,Landscape/114.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP-only | P1,5,landscape_21a86afcbdce922c,Landscape,0.2827187776565552,,0.2827187776565552,Landscape/66.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,landscape_b04312947e8966ed,Landscape,0.34413254261016846,0.9644221067428589,1.0,Landscape/107.jpg,True
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,landscape_21a86afcbdce922c,Landscape,0.2827187776565552,0.5410451292991638,0.5372679233551025,Landscape/66.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_507dc436391f6d21,Landscape,0.2855374813079834,0.11951085925102234,0.19258639216423035,Landscape/114.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,landscape_afc2be28d893fdee,Landscape,0.25783684849739075,0.1548866331577301,0.17169111967086792,Landscape/230.jpg,False
+seed_landscape_09_vi,đường hầm cây xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_f2b514800c1e4657,Landscape,0.2770352065563202,0.10079008340835571,0.16162802278995514,Landscape/103.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP-only | P1,1,material_9f42771e2970021b,Material,0.3072565197944641,,0.3072565197944641,Meterial/102.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP-only | P1,2,material_64b5bc71e9ee75c3,Material,0.3071761727333069,,0.3071761727333069,Meterial/101.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP-only | P1,3,material_2b2dc5e61b9f60b9,Material,0.29790598154067993,,0.29790598154067993,Meterial/108.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP-only | P1,4,material_af41633da94d959c,Material,0.29485636949539185,,0.29485636949539185,Meterial/104.jpg,True
+seed_material_06_en,rounded gray pebbles,en,CLIP-only | P1,5,material_684f45eaf72bffb8,Material,0.2826334238052368,,0.2826334238052368,Meterial/110.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_af41633da94d959c,Material,0.29485636949539185,0.8467044830322266,0.9329893589019775,Meterial/104.jpg,True
+seed_material_06_en,rounded gray pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_a16351b3b18d0c52,Material,0.27848923206329346,0.8839391469955444,0.9227210283279419,Meterial/107.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_afaf985ef1d9ddf4,Landscape,0.23707744479179382,0.7603838443756104,0.6996498703956604,Landscape/153.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_684f45eaf72bffb8,Material,0.2826334238052368,0.6172819137573242,0.6925137639045715,Meterial/110.jpg,False
+seed_material_06_en,rounded gray pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_9404d9f11239a4d2,Material,0.2801107168197632,0.46856260299682617,0.5511374473571777,Meterial/94.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP-only | P1,1,material_64b5bc71e9ee75c3,Material,0.30767399072647095,,0.30767399072647095,Meterial/101.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP-only | P1,2,material_af41633da94d959c,Material,0.2911587357521057,,0.2911587357521057,Meterial/104.jpg,True
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP-only | P1,3,material_99759392d0bf8d35,Material,0.29011261463165283,,0.29011261463165283,Meterial/112.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP-only | P1,4,material_9f42771e2970021b,Material,0.2881331443786621,,0.2881331443786621,Meterial/102.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP-only | P1,5,material_eb0a1c812ede7d5e,Material,0.2825770080089569,,0.2825770080089569,Meterial/91.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_af41633da94d959c,Material,0.2911587357521057,0.5464507341384888,0.9574413299560547,Meterial/104.jpg,True
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_9404d9f11239a4d2,Material,0.26239287853240967,0.4355713427066803,0.7209821343421936,Meterial/94.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_684f45eaf72bffb8,Material,0.2659536898136139,0.4197966158390045,0.7070633172988892,Meterial/110.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_9f42771e2970021b,Material,0.2881331443786621,0.3697132468223572,0.6908943057060242,Meterial/102.jpg,False
+seed_material_06_vi,sỏi tròn màu xám,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_a829d4c4ceba3b3f,Landscape,0.24981676042079926,0.4366220533847809,0.6901126503944397,Landscape/145.jpg,False
+seed_material_07_en,small angular stones,en,CLIP-only | P1,1,material_9f42771e2970021b,Material,0.30594953894615173,,0.30594953894615173,Meterial/102.jpg,False
+seed_material_07_en,small angular stones,en,CLIP-only | P1,2,material_2b2dc5e61b9f60b9,Material,0.29718804359436035,,0.29718804359436035,Meterial/108.jpg,False
+seed_material_07_en,small angular stones,en,CLIP-only | P1,3,material_95ab39c6126427fe,Material,0.2916591465473175,,0.2916591465473175,Meterial/111.jpg,False
+seed_material_07_en,small angular stones,en,CLIP-only | P1,4,material_64b5bc71e9ee75c3,Material,0.2907308340072632,,0.2907308340072632,Meterial/101.jpg,False
+seed_material_07_en,small angular stones,en,CLIP-only | P1,5,material_af41633da94d959c,Material,0.29064059257507324,,0.29064059257507324,Meterial/104.jpg,False
+seed_material_07_en,small angular stones,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_b61949fe5abaf498,Material,0.23405033349990845,0.5311561822891235,0.8117334246635437,Meterial/33.jpg,False
+seed_material_07_en,small angular stones,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_9f42771e2970021b,Material,0.30594953894615173,0.3798958659172058,0.772163987159729,Meterial/102.jpg,False
+seed_material_07_en,small angular stones,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_2b2dc5e61b9f60b9,Material,0.29718804359436035,0.3678378164768219,0.7310597896575928,Meterial/108.jpg,False
+seed_material_07_en,small angular stones,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_9404d9f11239a4d2,Material,0.28688135743141174,0.37946462631225586,0.7215848565101624,Meterial/94.jpg,False
+seed_material_07_en,small angular stones,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_95ab39c6126427fe,Material,0.2916591465473175,0.28135624527931213,0.5863195657730103,Meterial/111.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP-only | P1,1,material_64b5bc71e9ee75c3,Material,0.29657304286956787,,0.29657304286956787,Meterial/101.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP-only | P1,2,material_551cc863caffce52,Material,0.29436779022216797,,0.29436779022216797,Meterial/90.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP-only | P1,3,material_99759392d0bf8d35,Material,0.2922845184803009,,0.2922845184803009,Meterial/112.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP-only | P1,4,material_40b133821a1b5067,Material,0.29134732484817505,,0.29134732484817505,Meterial/98.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP-only | P1,5,material_0dcb1a2ab891ccb6,Material,0.2854589521884918,,0.2854589521884918,Meterial/93.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_551cc863caffce52,Material,0.29436779022216797,0.8725647330284119,0.9934034943580627,Meterial/90.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_99759392d0bf8d35,Material,0.2922845184803009,0.42638131976127625,0.5780826807022095,Meterial/112.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_1fa89bcb18c32119,Material,0.27516475319862366,0.45756086707115173,0.5554600954055786,Meterial/95.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_069d7b6498e0fee8,Material,0.23149800300598145,0.5618008971214294,0.5204145312309265,Meterial/39.jpg,False
+seed_material_07_vi,đá nhỏ góc cạnh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_0dcb1a2ab891ccb6,Material,0.2854589521884918,0.36534345149993896,0.5017021298408508,Meterial/93.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP-only | P1,1,material_0fabba302a1ea7e3,Material,0.3620164692401886,,0.3620164692401886,Meterial/106.jpg,True
+seed_material_08_en,turquoise decorative pebbles,en,CLIP-only | P1,2,material_2b2dc5e61b9f60b9,Material,0.2958434522151947,,0.2958434522151947,Meterial/108.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP-only | P1,3,material_95ab39c6126427fe,Material,0.290127694606781,,0.290127694606781,Meterial/111.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP-only | P1,4,material_48968f952ec598f0,Material,0.280725359916687,,0.280725359916687,Meterial/52.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP-only | P1,5,material_e4f2dddafba3d760,Material,0.2805124521255493,,0.2805124521255493,Meterial/28.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_0fabba302a1ea7e3,Material,0.3620164692401886,0.9981288313865662,1.0,Meterial/106.jpg,True
+seed_material_08_en,turquoise decorative pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_2b2dc5e61b9f60b9,Material,0.2958434522151947,0.0027846090961247683,0.10516643524169922,Meterial/108.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_95ab39c6126427fe,Material,0.290127694606781,0.0012644219677895308,0.09556528925895691,Meterial/111.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_e4f2dddafba3d760,Material,0.2805124521255493,0.014587568119168282,0.09214237332344055,Meterial/28.jpg,False
+seed_material_08_en,turquoise decorative pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_48968f952ec598f0,Material,0.280725359916687,0.00013446628872770816,0.08087021857500076,Meterial/52.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP-only | P1,1,material_d61ac9af508d13eb,Material,0.27064865827560425,,0.27064865827560425,Meterial/58.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP-only | P1,2,material_bd33cf2d4bed7dde,Material,0.2660749852657318,,0.2660749852657318,Meterial/78.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP-only | P1,3,flower_1c788f2eda3ee15f,Flower,0.2624082863330841,,0.2624082863330841,Flower/114.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP-only | P1,4,material_d0eac72ce785c358,Material,0.2546132206916809,,0.2546132206916809,Meterial/38.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP-only | P1,5,fruit_2844f81a939f9de3,Fruit,0.25329291820526123,,0.25329291820526123,Fruit/129.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_ee9de7c46bde769e,Material,0.24756856262683868,0.19605544209480286,0.8863376379013062,Meterial/16.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_db3a19fe17fded53,Material,0.24393241107463837,0.19698062539100647,0.8727806210517883,Meterial/22.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_d61ac9af508d13eb,Material,0.27064865827560425,0.13892842829227448,0.7642050981521606,Meterial/58.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_80a26dab05ffadae,Material,0.24587668478488922,0.11686475574970245,0.5566263794898987,Meterial/51.jpg,False
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_2a9ccf096401fdde,Material,0.2341960072517395,0.12080135196447372,0.516994059085846,Meterial/37.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP-only | P1,1,material_a16351b3b18d0c52,Material,0.30752718448638916,,0.30752718448638916,Meterial/107.jpg,True
+seed_material_09_en,pale yellow pebbles,en,CLIP-only | P1,2,material_95ab39c6126427fe,Material,0.297921359539032,,0.297921359539032,Meterial/111.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP-only | P1,3,material_9f42771e2970021b,Material,0.29399174451828003,,0.29399174451828003,Meterial/102.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP-only | P1,4,material_2b2dc5e61b9f60b9,Material,0.29272758960723877,,0.29272758960723877,Meterial/108.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP-only | P1,5,material_af41633da94d959c,Material,0.2917688190937042,,0.2917688190937042,Meterial/104.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_a16351b3b18d0c52,Material,0.30752718448638916,0.9732661247253418,1.0,Meterial/107.jpg,True
+seed_material_09_en,pale yellow pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,fruit_7c7040a43b43d583,Fruit,0.2563866972923279,0.4352112412452698,0.43008309602737427,Fruit/26.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,material_95ab39c6126427fe,Material,0.297921359539032,0.30331891775131226,0.42529305815696716,Meterial/111.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,material_af41633da94d959c,Material,0.2917688190937042,0.03785684332251549,0.19171500205993652,Meterial/104.jpg,False
+seed_material_09_en,pale yellow pebbles,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,material_2b2dc5e61b9f60b9,Material,0.29272758960723877,0.03102618083357811,0.18849201500415802,Meterial/108.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP-only | P1,1,material_95ab39c6126427fe,Material,0.29627546668052673,,0.29627546668052673,Meterial/111.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP-only | P1,2,material_0fabba302a1ea7e3,Material,0.28487831354141235,,0.28487831354141235,Meterial/106.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP-only | P1,3,material_9f42771e2970021b,Material,0.2785932421684265,,0.2785932421684265,Meterial/102.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP-only | P1,4,material_2b2dc5e61b9f60b9,Material,0.2768746018409729,,0.2768746018409729,Meterial/108.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP-only | P1,5,material_af41633da94d959c,Material,0.2729639410972595,,0.2729639410972595,Meterial/104.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,material_95ab39c6126427fe,Material,0.29627546668052673,0.8021684288978577,0.9527606964111328,Meterial/111.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,material_a16351b3b18d0c52,Material,0.26782292127609253,0.852506160736084,0.9126635193824768,Meterial/107.jpg,True
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,landscape_c89d87c2419bd29d,Landscape,0.2698999047279358,0.8213309049606323,0.8897825479507446,Landscape/198.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_7c7040a43b43d583,Fruit,0.24465802311897278,0.5272480845451355,0.5363202095031738,Fruit/26.jpg,False
+seed_material_09_vi,sỏi màu vàng nhạt,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,landscape_b8f5179c3b4b11fe,Landscape,0.23392102122306824,0.4986000061035156,0.4764776825904846,Landscape/46.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP-only | P1,1,sport_d08c4b3817c46637,Sport,0.34448182582855225,,0.34448182582855225,Sports/101.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP-only | P1,2,sport_c680f51331d44ae9,Sport,0.34445658326148987,,0.34445658326148987,Sports/113.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP-only | P1,3,sport_632c97d8f6789d58,Sport,0.3427421450614929,,0.3427421450614929,Sports/105.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP-only | P1,4,sport_4bb7bc62974b08f6,Sport,0.33767279982566833,,0.33767279982566833,Sports/104.jpg,True
+seed_sport_06_en,volleyball players near net,en,CLIP-only | P1,5,sport_30ce14fc292196b8,Sport,0.3365657925605774,,0.3365657925605774,Sports/88.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_7c168c0f100c8ccc,Sport,0.3365657925605774,0.9590010046958923,0.9873224496841431,Sports/39.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_30ce14fc292196b8,Sport,0.3365657925605774,0.9590010046958923,0.9873224496841431,Sports/88.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_d08c4b3817c46637,Sport,0.34448182582855225,0.9291195869445801,0.9750725030899048,Sports/101.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_98d2a25ab26877bf,Sport,0.33077502250671387,0.9439190030097961,0.9654668569564819,Sports/110.jpg,False
+seed_sport_06_en,volleyball players near net,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_4bb7bc62974b08f6,Sport,0.33767279982566833,0.9091032147407532,0.94746994972229,Sports/104.jpg,True
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP-only | P1,1,sport_2f20d7643991bb2d,Sport,0.31236007809638977,,0.31236007809638977,Sports/14.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP-only | P1,2,sport_08fc107983be9f0b,Sport,0.30569809675216675,,0.30569809675216675,Sports/53.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP-only | P1,3,sport_2399770ffb3f6e2c,Sport,0.3047555685043335,,0.3047555685043335,Sports/25.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP-only | P1,4,sport_27362147a694bde4,Sport,0.3004835247993469,,0.3004835247993469,Sports/18.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP-only | P1,5,sport_777d4d3813166562,Sport,0.296415239572525,,0.296415239572525,Sports/15.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_2399770ffb3f6e2c,Sport,0.3047555685043335,0.04603390023112297,0.9796392917633057,Sports/25.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_27362147a694bde4,Sport,0.3004835247993469,0.044059764593839645,0.9338708519935608,Sports/18.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_2f20d7643991bb2d,Sport,0.31236007809638977,0.03683870658278465,0.840095043182373,Sports/14.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_05b77ff76eb7fc1e,Sport,0.2872195243835449,0.03659692034125328,0.7685778737068176,Sports/44.jpg,False
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_08fc107983be9f0b,Sport,0.30569809675216675,0.026531336829066277,0.6430122256278992,Sports/53.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP-only | P1,1,sport_4bb7bc62974b08f6,Sport,0.30542823672294617,,0.30542823672294617,Sports/104.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP-only | P1,2,sport_c680f51331d44ae9,Sport,0.3008211851119995,,0.3008211851119995,Sports/113.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP-only | P1,3,sport_d08c4b3817c46637,Sport,0.2994319200515747,,0.2994319200515747,Sports/101.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP-only | P1,4,sport_30ce14fc292196b8,Sport,0.2921856939792633,,0.2921856939792633,Sports/88.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP-only | P1,5,sport_7c168c0f100c8ccc,Sport,0.2921856939792633,,0.2921856939792633,Sports/39.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_d08c4b3817c46637,Sport,0.2994319200515747,0.9696420431137085,0.9872095584869385,Sports/101.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_98d2a25ab26877bf,Sport,0.2919469475746155,0.9554024338722229,0.9594952464103699,Sports/110.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_c726e4f93c1c8453,Sport,0.27700555324554443,0.9492005109786987,0.9225075244903564,Sports/93.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_e49554034e360eb8,Sport,0.28162822127342224,0.9302051067352295,0.9166955947875977,Sports/97.jpg,False
+seed_sport_07_en,volleyball match with blue court,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_65cdac127728356a,Sport,0.27382490038871765,0.9442797303199768,0.9116630554199219,Sports/111.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP-only | P1,1,sport_72c1d57eb219434d,Sport,0.25498223304748535,,0.25498223304748535,Sports/6.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP-only | P1,2,sport_7a67b18e7674cf9b,Sport,0.25342655181884766,,0.25342655181884766,Sports/74.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP-only | P1,3,sport_0e987a5032333fb7,Sport,0.2487739473581314,,0.2487739473581314,Sports/54.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP-only | P1,4,sport_2f20d7643991bb2d,Sport,0.24862459301948547,,0.24862459301948547,Sports/14.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP-only | P1,5,sport_e7f855f44f6f38a3,Sport,0.24837322533130646,,0.24837322533130646,Sports/11.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_7a67b18e7674cf9b,Sport,0.25342655181884766,0.30306100845336914,0.9677160978317261,Sports/74.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_8497e9c5f39e2fea,Sport,0.23145420849323273,0.31315717101097107,0.9018560647964478,Sports/51.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_e7f855f44f6f38a3,Sport,0.24837322533130646,0.2769349217414856,0.879887580871582,Sports/11.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_0e987a5032333fb7,Sport,0.2487739473581314,0.26274728775024414,0.8453112840652466,Sports/54.jpg,False
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_435ac21895b5c48a,Sport,0.2352522909641266,0.2799268960952759,0.8327995538711548,Sports/12.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP-only | P1,1,sport_30ce14fc292196b8,Sport,0.3399145007133484,,0.3399145007133484,Sports/88.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP-only | P1,2,sport_7c168c0f100c8ccc,Sport,0.3399145007133484,,0.3399145007133484,Sports/39.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP-only | P1,3,sport_c680f51331d44ae9,Sport,0.3264039158821106,,0.3264039158821106,Sports/113.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP-only | P1,4,sport_632c97d8f6789d58,Sport,0.32534483075141907,,0.32534483075141907,Sports/105.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP-only | P1,5,sport_98d2a25ab26877bf,Sport,0.319256454706192,,0.319256454706192,Sports/110.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_30ce14fc292196b8,Sport,0.3399145007133484,0.994541347026825,1.0,Sports/88.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_7c168c0f100c8ccc,Sport,0.3399145007133484,0.994541347026825,1.0,Sports/39.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_d08c4b3817c46637,Sport,0.3190382719039917,0.9349913001060486,0.9197897911071777,Sports/101.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_8c75e1c76d2f88ff,Sport,0.3102002739906311,0.8349459171295166,0.8256357908248901,Sports/109.jpg,False
+seed_sport_08_en,volleyball team in yellow uniforms,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_632c97d8f6789d58,Sport,0.32534483075141907,0.7923036217689514,0.8147722482681274,Sports/105.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP-only | P1,1,sport_b92a6f10ea5e43ff,Sport,0.2535915672779083,,0.2535915672779083,Sports/32.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP-only | P1,2,sport_777d4d3813166562,Sport,0.24867409467697144,,0.24867409467697144,Sports/15.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP-only | P1,3,sport_8497e9c5f39e2fea,Sport,0.24142339825630188,,0.24142339825630188,Sports/51.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP-only | P1,4,sport_644649553bb6c99b,Sport,0.2396177351474762,,0.2396177351474762,Sports/26.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP-only | P1,5,sport_7a67b18e7674cf9b,Sport,0.23483645915985107,,0.23483645915985107,Sports/74.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_2399770ffb3f6e2c,Sport,0.22716867923736572,0.028409063816070557,0.8932035565376282,Sports/25.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_b92a6f10ea5e43ff,Sport,0.2535915672779083,0.007331598084419966,0.4062378406524658,Sports/32.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_27362147a694bde4,Sport,0.22590017318725586,0.009840806014835835,0.3649998903274536,Sports/18.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_8497e9c5f39e2fea,Sport,0.24142339825630188,0.006157031748443842,0.32396823167800903,Sports/51.jpg,False
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_08fc107983be9f0b,Sport,0.20643272995948792,0.010818447917699814,0.31385672092437744,Sports/53.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP-only | P1,1,sport_de6a109362d5b8f8,Sport,0.2737515866756439,,0.2737515866756439,Sports/92.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP-only | P1,2,sport_9de340ba462bb3bf,Sport,0.2737515866756439,,0.2737515866756439,Sports/43.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP-only | P1,3,sport_98d2a25ab26877bf,Sport,0.2621917128562927,,0.2621917128562927,Sports/110.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP-only | P1,4,sport_6eadfdceeeea13b6,Sport,0.2613724172115326,,0.2613724172115326,Sports/95.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP-only | P1,5,sport_65cdac127728356a,Sport,0.26109838485717773,,0.26109838485717773,Sports/111.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_ee007c99c4b2aa20,Sport,0.2588571310043335,0.03577948734164238,0.9482560753822327,Sports/107.jpg,True
+seed_sport_09_en,table tennis player in red shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_de6a109362d5b8f8,Sport,0.2737515866756439,0.009615035727620125,0.4148334562778473,Sports/92.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_9de340ba462bb3bf,Sport,0.2737515866756439,0.009615035727620125,0.4148334562778473,Sports/43.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_c4e577ab6f98286a,Sport,0.2433818131685257,0.006903838366270065,0.24869182705879211,Sports/35.jpg,False
+seed_sport_09_en,table tennis player in red shirt,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_3bdfd27559e707b1,Sport,0.2433818131685257,0.006903838366270065,0.24869182705879211,Sports/84.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP-only | P1,1,sport_de6a109362d5b8f8,Sport,0.2477702498435974,,0.2477702498435974,Sports/92.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP-only | P1,2,sport_9de340ba462bb3bf,Sport,0.2477702498435974,,0.2477702498435974,Sports/43.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP-only | P1,3,sport_98d2a25ab26877bf,Sport,0.24738162755966187,,0.24738162755966187,Sports/110.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP-only | P1,4,sport_6eadfdceeeea13b6,Sport,0.24716833233833313,,0.24716833233833313,Sports/95.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP-only | P1,5,sport_c680f51331d44ae9,Sport,0.24680860340595245,,0.24680860340595245,Sports/113.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,sport_ee007c99c4b2aa20,Sport,0.22153466939926147,0.0028560124337673187,0.8786272406578064,Sports/107.jpg,True
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,sport_de6a109362d5b8f8,Sport,0.2477702498435974,0.0012693643802776933,0.5540053248405457,Sports/92.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,sport_9de340ba462bb3bf,Sport,0.2477702498435974,0.0012693643802776933,0.5540053248405457,Sports/43.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,sport_c4e577ab6f98286a,Sport,0.21076133847236633,0.0011581579456105828,0.3515329957008362,Sports/35.jpg,False
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,sport_3bdfd27559e707b1,Sport,0.21076133847236633,0.0011581579456105828,0.3515329957008362,Sports/84.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP-only | P1,1,techdevice_8c27eca816b4570f,TechDevice,0.32156866788864136,,0.32156866788864136,Techdevices/116.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP-only | P1,2,techdevice_41559493a01e5dbf,TechDevice,0.31871211528778076,,0.31871211528778076,Techdevices/75.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP-only | P1,3,techdevice_2897ff2e30eb2afb,TechDevice,0.3136386275291443,,0.3136386275291443,Techdevices/111.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP-only | P1,4,techdevice_27e0abc053e167d4,TechDevice,0.30687686800956726,,0.30687686800956726,Techdevices/76.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP-only | P1,5,techdevice_f538e7b2b6188ac8,TechDevice,0.3046600818634033,,0.3046600818634033,Techdevices/123.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_ed4e27f74ceda263,TechDevice,0.277129590511322,0.8920933604240417,0.8308202028274536,Techdevices/105.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_27e0abc053e167d4,TechDevice,0.30687686800956726,0.6659538745880127,0.7412380576133728,Techdevices/76.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_f538e7b2b6188ac8,TechDevice,0.3046600818634033,0.6612122654914856,0.7285458445549011,Techdevices/123.jpg,False
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_51642b87186d1f5b,TechDevice,0.2985609471797943,0.3664763569831848,0.44097036123275757,Techdevices/104.jpg,True
+seed_techdevice_06_en,silver laptop beside monitor,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_2722357c10c6048e,TechDevice,0.2791220247745514,0.2477143555879593,0.26044562458992004,Techdevices/80.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP-only | P1,1,techdevice_5424a19f9058bd18,TechDevice,0.3098685145378113,,0.3098685145378113,Techdevices/141.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP-only | P1,2,techdevice_8c27eca816b4570f,TechDevice,0.30882906913757324,,0.30882906913757324,Techdevices/116.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP-only | P1,3,techdevice_41559493a01e5dbf,TechDevice,0.3061660826206207,,0.3061660826206207,Techdevices/75.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP-only | P1,4,techdevice_432dfbbe72758462,TechDevice,0.30582061409950256,,0.30582061409950256,Techdevices/135.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP-only | P1,5,techdevice_d173e9841ce25a38,TechDevice,0.30580610036849976,,0.30580610036849976,Techdevices/87.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_4d8b95c145a491f3,TechDevice,0.28018108010292053,0.6097565293312073,0.8377842903137207,Techdevices/118.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_5424a19f9058bd18,TechDevice,0.3098685145378113,0.358465313911438,0.670211672782898,Techdevices/141.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_51642b87186d1f5b,TechDevice,0.30357179045677185,0.3569508492946625,0.6338180899620056,Techdevices/104.jpg,True
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_efc56d41aa794a5f,TechDevice,0.2871052026748657,0.4211946427822113,0.6281545758247375,Techdevices/90.jpg,False
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_d173e9841ce25a38,TechDevice,0.30580610036849976,0.33323195576667786,0.6148985028266907,Techdevices/87.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP-only | P1,1,techdevice_ed4e27f74ceda263,TechDevice,0.30825018882751465,,0.30825018882751465,Techdevices/105.jpg,True
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP-only | P1,2,techdevice_5424a19f9058bd18,TechDevice,0.29524803161621094,,0.29524803161621094,Techdevices/141.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP-only | P1,3,techdevice_d173e9841ce25a38,TechDevice,0.2931918501853943,,0.2931918501853943,Techdevices/87.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP-only | P1,4,techdevice_2897ff2e30eb2afb,TechDevice,0.2931388020515442,,0.2931388020515442,Techdevices/111.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP-only | P1,5,techdevice_5474ec468601e061,TechDevice,0.29258644580841064,,0.29258644580841064,Techdevices/98.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_ed4e27f74ceda263,TechDevice,0.30825018882751465,0.9954879879951477,1.0,Techdevices/105.jpg,True
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_28493c36e1053957,TechDevice,0.28836244344711304,0.22910372912883759,0.32196033000946045,Techdevices/110.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_5424a19f9058bd18,TechDevice,0.29524803161621094,0.18698419630527496,0.30952438712120056,Techdevices/141.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_d173e9841ce25a38,TechDevice,0.2931918501853943,0.18997152149677277,0.30552756786346436,Techdevices/87.jpg,False
+seed_techdevice_07_en,laptop and monitor with blue screens,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_13623cfc0176e6d4,TechDevice,0.2894003987312317,0.156491219997406,0.2668118476867676,Techdevices/113.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP-only | P1,1,techdevice_ed4e27f74ceda263,TechDevice,0.3336372673511505,,0.3336372673511505,Techdevices/105.jpg,True
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP-only | P1,2,techdevice_0e4239758d317e34,TechDevice,0.3044736683368683,,0.3044736683368683,Techdevices/137.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP-only | P1,3,techdevice_5424a19f9058bd18,TechDevice,0.30340325832366943,,0.30340325832366943,Techdevices/141.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP-only | P1,4,techdevice_063913f2c487c5c7,TechDevice,0.3026488125324249,,0.3026488125324249,Techdevices/139.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP-only | P1,5,techdevice_2897ff2e30eb2afb,TechDevice,0.30057278275489807,,0.30057278275489807,Techdevices/111.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_ed4e27f74ceda263,TechDevice,0.3336372673511505,0.9200026392936707,1.0,Techdevices/105.jpg,True
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_b7e7b9ebf26ad460,TechDevice,0.28179270029067993,0.702734112739563,0.6506503820419312,Techdevices/122.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_df74db5c1347bca8,TechDevice,0.2972791790962219,0.5811247825622559,0.5926792621612549,Techdevices/143.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_5d49c05a36034186,TechDevice,0.2807636559009552,0.32885265350341797,0.322068452835083,Techdevices/144.jpg,False
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_063913f2c487c5c7,TechDevice,0.3026488125324249,0.19814175367355347,0.2759544551372528,Techdevices/139.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP-only | P1,1,techdevice_05cf3df9dad3604d,TechDevice,0.3300520181655884,,0.3300520181655884,Techdevices/106.jpg,True
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP-only | P1,2,techdevice_3955f7badc64856b,TechDevice,0.32083234190940857,,0.32083234190940857,Techdevices/140.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP-only | P1,3,techdevice_063913f2c487c5c7,TechDevice,0.31743600964546204,,0.31743600964546204,Techdevices/139.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP-only | P1,4,techdevice_28493c36e1053957,TechDevice,0.30625998973846436,,0.30625998973846436,Techdevices/110.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP-only | P1,5,techdevice_2722357c10c6048e,TechDevice,0.30040791630744934,,0.30040791630744934,Techdevices/80.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_05cf3df9dad3604d,TechDevice,0.3300520181655884,0.9436599016189575,1.0,Techdevices/106.jpg,True
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_3955f7badc64856b,TechDevice,0.32083234190940857,0.9075583219528198,0.941096305847168,Techdevices/140.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_2722357c10c6048e,TechDevice,0.30040791630744934,0.37416163086891174,0.4261804223060608,Techdevices/80.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_52743cfc5ae1cb90,TechDevice,0.296001672744751,0.38217028975486755,0.41944757103919983,Techdevices/129.jpg,False
+seed_techdevice_08_en,Acer laptop with green screen,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_063913f2c487c5c7,TechDevice,0.31743600964546204,0.002683439524844289,0.16348759829998016,Techdevices/139.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP-only | P1,1,techdevice_3955f7badc64856b,TechDevice,0.30708083510398865,,0.30708083510398865,Techdevices/140.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP-only | P1,2,techdevice_28493c36e1053957,TechDevice,0.30678027868270874,,0.30678027868270874,Techdevices/110.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP-only | P1,3,techdevice_05cf3df9dad3604d,TechDevice,0.30672985315322876,,0.30672985315322876,Techdevices/106.jpg,True
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP-only | P1,4,techdevice_2722357c10c6048e,TechDevice,0.30359122157096863,,0.30359122157096863,Techdevices/80.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP-only | P1,5,techdevice_6d23c2dc08e5ca96,TechDevice,0.30105626583099365,,0.30105626583099365,Techdevices/91.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_3955f7badc64856b,TechDevice,0.30708083510398865,0.917672336101532,1.0,Techdevices/140.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_05cf3df9dad3604d,TechDevice,0.30672985315322876,0.8790429830551147,0.9648640155792236,Techdevices/106.jpg,True
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_2722357c10c6048e,TechDevice,0.30359122157096863,0.505573034286499,0.6262215971946716,Techdevices/80.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_52743cfc5ae1cb90,TechDevice,0.2883737087249756,0.534339189529419,0.5883276462554932,Techdevices/129.jpg,False
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_28493c36e1053957,TechDevice,0.30678027868270874,0.0333683118224144,0.2276727259159088,Techdevices/110.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP-only | P1,1,techdevice_e47dbc3146c6d1e0,TechDevice,0.33219119906425476,,0.33219119906425476,Techdevices/134.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP-only | P1,2,techdevice_063913f2c487c5c7,TechDevice,0.32913652062416077,,0.32913652062416077,Techdevices/139.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP-only | P1,3,techdevice_28493c36e1053957,TechDevice,0.3255513310432434,,0.3255513310432434,Techdevices/110.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP-only | P1,4,techdevice_5d49c05a36034186,TechDevice,0.3224555253982544,,0.3224555253982544,Techdevices/144.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP-only | P1,5,techdevice_c5f8df043eb49ba7,TechDevice,0.31956708431243896,,0.31956708431243896,Techdevices/107.jpg,True
+seed_techdevice_09_en,black gaming laptop,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_c5f8df043eb49ba7,TechDevice,0.31956708431243896,0.8400622606277466,0.9616009593009949,Techdevices/107.jpg,True
+seed_techdevice_09_en,black gaming laptop,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_e47dbc3146c6d1e0,TechDevice,0.33219119906425476,0.717902660369873,0.883660614490509,Techdevices/134.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_28493c36e1053957,TechDevice,0.3255513310432434,0.7314903736114502,0.876404345035553,Techdevices/110.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_5d49c05a36034186,TechDevice,0.3224555253982544,0.6527949571609497,0.7920417189598083,Techdevices/144.jpg,False
+seed_techdevice_09_en,black gaming laptop,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_063913f2c487c5c7,TechDevice,0.32913652062416077,0.46807634830474854,0.6364456415176392,Techdevices/139.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP-only | P1,1,techdevice_28493c36e1053957,TechDevice,0.32833003997802734,,0.32833003997802734,Techdevices/110.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP-only | P1,2,techdevice_e47dbc3146c6d1e0,TechDevice,0.3270409107208252,,0.3270409107208252,Techdevices/134.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP-only | P1,3,techdevice_063913f2c487c5c7,TechDevice,0.3267197012901306,,0.3267197012901306,Techdevices/139.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP-only | P1,4,techdevice_c5f8df043eb49ba7,TechDevice,0.3200438618659973,,0.3200438618659973,Techdevices/107.jpg,True
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP-only | P1,5,techdevice_5d49c05a36034186,TechDevice,0.3162584900856018,,0.3162584900856018,Techdevices/144.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,techdevice_c5f8df043eb49ba7,TechDevice,0.3200438618659973,0.8281758427619934,0.9677904844284058,Techdevices/107.jpg,True
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,techdevice_28493c36e1053957,TechDevice,0.32833003997802734,0.6687721014022827,0.8460060954093933,Techdevices/110.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,techdevice_e47dbc3146c6d1e0,TechDevice,0.3270409107208252,0.5468137860298157,0.7231757640838623,Techdevices/134.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,techdevice_5d49c05a36034186,TechDevice,0.3162584900856018,0.542075514793396,0.6766855716705322,Techdevices/144.jpg,False
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,techdevice_063913f2c487c5c7,TechDevice,0.3267197012901306,0.3233267068862915,0.5060248374938965,Techdevices/139.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP-only | P1,1,vehicles_5366a51f80f292f7,Vehicles,0.27047228813171387,,0.27047228813171387,Vehicles/123.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP-only | P1,2,vehicles_4fdac597d5b48bc2,Vehicles,0.2689107656478882,,0.2689107656478882,Vehicles/107.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP-only | P1,3,vehicles_638599b15d1c19ec,Vehicles,0.2595682144165039,,0.2595682144165039,Vehicles/86.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP-only | P1,4,vehicles_886a50f411de7b34,Vehicles,0.25220295786857605,,0.25220295786857605,Vehicles/88.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP-only | P1,5,vehicles_1b6527841bbca45a,Vehicles,0.25092193484306335,,0.25092193484306335,Vehicles/77.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_18151e29b99f4e9f,Vehicles,0.2310381680727005,0.6153768301010132,0.8592442870140076,Vehicles/104.jpg,True
+seed_vehicles_06_en,black SUV,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_4fdac597d5b48bc2,Vehicles,0.2689107656478882,0.3926861584186554,0.7049175500869751,Vehicles/107.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_2c428705aa80ccdc,Vehicles,0.24301542341709137,0.35142236948013306,0.5588420033454895,Vehicles/110.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_5366a51f80f292f7,Vehicles,0.27047228813171387,0.25450897216796875,0.5308541059494019,Vehicles/123.jpg,False
+seed_vehicles_06_en,black SUV,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_886a50f411de7b34,Vehicles,0.25220295786857605,0.25432372093200684,0.46540290117263794,Vehicles/88.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP-only | P1,1,vehicles_638599b15d1c19ec,Vehicles,0.2717899680137634,,0.2717899680137634,Vehicles/86.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP-only | P1,2,vehicles_4fdac597d5b48bc2,Vehicles,0.2715643644332886,,0.2715643644332886,Vehicles/107.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP-only | P1,3,vehicles_5366a51f80f292f7,Vehicles,0.26848483085632324,,0.26848483085632324,Vehicles/123.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP-only | P1,4,vehicles_1b6527841bbca45a,Vehicles,0.2501099109649658,,0.2501099109649658,Vehicles/77.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP-only | P1,5,vehicles_a254cfa8fcfb70fb,Vehicles,0.24905617535114288,,0.24905617535114288,Vehicles/115.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_18151e29b99f4e9f,Vehicles,0.22887706756591797,0.90183424949646,0.866644024848938,Vehicles/104.jpg,True
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_4fdac597d5b48bc2,Vehicles,0.2715643644332886,0.5337468385696411,0.6727715730667114,Vehicles/107.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_5366a51f80f292f7,Vehicles,0.26848483085632324,0.47420504689216614,0.610382616519928,Vehicles/123.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_886a50f411de7b34,Vehicles,0.24516227841377258,0.44391679763793945,0.5110369920730591,Vehicles/88.jpg,False
+seed_vehicles_06_vi,ô tô SUV đen,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_638599b15d1c19ec,Vehicles,0.2717899680137634,0.3414177894592285,0.5028591156005859,Vehicles/86.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP-only | P1,1,vehicles_31133aa551cc121f,Vehicles,0.27165865898132324,,0.27165865898132324,Vehicles/114.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP-only | P1,2,vehicles_28ab1e0f44b7c35c,Vehicles,0.2703029215335846,,0.2703029215335846,Vehicles/73.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP-only | P1,3,vehicles_5fba0fade429d716,Vehicles,0.26616060733795166,,0.26616060733795166,Vehicles/111.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP-only | P1,4,vehicles_8c81071cebb9a859,Vehicles,0.26267704367637634,,0.26267704367637634,Vehicles/72.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP-only | P1,5,vehicles_4fdac597d5b48bc2,Vehicles,0.255376935005188,,0.255376935005188,Vehicles/107.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_31133aa551cc121f,Vehicles,0.27165865898132324,0.913135826587677,1.0,Vehicles/114.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_8c81071cebb9a859,Vehicles,0.26267704367637634,0.7532851696014404,0.8320894837379456,Vehicles/72.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_38d8f257327a2790,Vehicles,0.24161450564861298,0.490403413772583,0.5364341735839844,Vehicles/105.jpg,True
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_e193d5d8de278319,Vehicles,0.2484908401966095,0.4517951011657715,0.523940920829773,Vehicles/119.jpg,False
+seed_vehicles_07_en,dark sedan parked outdoors,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_69983c89a2fd56c9,Vehicles,0.23023781180381775,0.41060855984687805,0.4312315881252289,Vehicles/118.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP-only | P1,1,vehicles_28ab1e0f44b7c35c,Vehicles,0.2679467797279358,,0.2679467797279358,Vehicles/73.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP-only | P1,2,vehicles_8c2958c292e3bc8e,Vehicles,0.26010623574256897,,0.26010623574256897,Vehicles/179.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP-only | P1,3,vehicles_db70bf60a7737ddc,Vehicles,0.2507394552230835,,0.2507394552230835,Vehicles/44.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP-only | P1,4,vehicles_5b52c588b3614364,Vehicles,0.24607697129249573,,0.24607697129249573,Vehicles/171.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP-only | P1,5,vehicles_54583e7c43fc230c,Vehicles,0.2416847050189972,,0.2416847050189972,Vehicles/139.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_5fba0fade429d716,Vehicles,0.22706881165504456,0.740174412727356,0.8611359000205994,Vehicles/111.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_8c81071cebb9a859,Vehicles,0.2320292890071869,0.5208619236946106,0.6409364342689514,Vehicles/72.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_28ab1e0f44b7c35c,Vehicles,0.2679467797279358,0.33556854724884033,0.5626698136329651,Vehicles/73.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_31133aa551cc121f,Vehicles,0.22186477482318878,0.38211262226104736,0.4564358592033386,Vehicles/114.jpg,False
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_8c2958c292e3bc8e,Vehicles,0.26010623574256897,0.003191267838701606,0.17677530646324158,Vehicles/179.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP-only | P1,1,vehicles_242debda15047f7f,Vehicles,0.3101257085800171,,0.3101257085800171,Vehicles/36.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP-only | P1,2,vehicles_67a6bd489ca2477e,Vehicles,0.27853018045425415,,0.27853018045425415,Vehicles/84.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP-only | P1,3,vehicles_39f225bfdb2c9851,Vehicles,0.2736142575740814,,0.2736142575740814,Vehicles/127.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP-only | P1,4,vehicles_c56e638e50db7bbe,Vehicles,0.2645135521888733,,0.2645135521888733,Vehicles/80.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP-only | P1,5,vehicles_28ab1e0f44b7c35c,Vehicles,0.2622006833553314,,0.2622006833553314,Vehicles/73.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_fcd2050f86afaf9b,Vehicles,0.2588176727294922,0.9058233499526978,0.8800586462020874,Vehicles/85.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_797d9bae63a23ae5,Vehicles,0.2510959506034851,0.40133580565452576,0.416443407535553,Vehicles/106.jpg,True
+seed_vehicles_08_en,red sedan front view,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_67a6bd489ca2477e,Vehicles,0.27853018045425415,0.2539535164833069,0.35040727257728577,Vehicles/84.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_39f225bfdb2c9851,Vehicles,0.2736142575740814,0.15889087319374084,0.2549559772014618,Vehicles/127.jpg,False
+seed_vehicles_08_en,red sedan front view,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_242debda15047f7f,Vehicles,0.3101257085800171,0.009394396096467972,0.20827215909957886,Vehicles/36.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP-only | P1,1,vehicles_242debda15047f7f,Vehicles,0.2741146385669708,,0.2741146385669708,Vehicles/36.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP-only | P1,2,vehicles_39f225bfdb2c9851,Vehicles,0.25818780064582825,,0.25818780064582825,Vehicles/127.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP-only | P1,3,vehicles_b2a94dba9dc1c084,Vehicles,0.2514244318008423,,0.2514244318008423,Vehicles/131.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP-only | P1,4,vehicles_4661cc358943ce43,Vehicles,0.24816270172595978,,0.24816270172595978,Vehicles/58.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP-only | P1,5,material_3679b8012d412543,Material,0.2466796636581421,,0.2466796636581421,Meterial/79.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_fcd2050f86afaf9b,Vehicles,0.22409619390964508,0.6380463242530823,0.8186958432197571,Vehicles/85.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_242debda15047f7f,Vehicles,0.2741146385669708,0.015335820615291595,0.21921078860759735,Vehicles/36.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_797d9bae63a23ae5,Vehicles,0.24203161895275116,0.09955772757530212,0.20852011442184448,Vehicles/106.jpg,True
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_39f225bfdb2c9851,Vehicles,0.25818780064582825,0.05189348757266998,0.20731808245182037,Vehicles/127.jpg,False
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_67a6bd489ca2477e,Vehicles,0.23691315948963165,0.08188609778881073,0.16780930757522583,Vehicles/84.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP-only | P1,1,vehicles_4fdac597d5b48bc2,Vehicles,0.24834994971752167,,0.24834994971752167,Vehicles/107.jpg,True
+seed_vehicles_09_en,black SUV beside building,en,CLIP-only | P1,2,vehicles_5366a51f80f292f7,Vehicles,0.2379683405160904,,0.2379683405160904,Vehicles/123.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP-only | P1,3,vehicles_638599b15d1c19ec,Vehicles,0.237836554646492,,0.237836554646492,Vehicles/86.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP-only | P1,4,vehicles_39f225bfdb2c9851,Vehicles,0.2370905727148056,,0.2370905727148056,Vehicles/127.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP-only | P1,5,vehicles_886a50f411de7b34,Vehicles,0.23447272181510925,,0.23447272181510925,Vehicles/88.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_4fdac597d5b48bc2,Vehicles,0.24834994971752167,0.9840323328971863,1.0,Vehicles/107.jpg,True
+seed_vehicles_09_en,black SUV beside building,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_886a50f411de7b34,Vehicles,0.23447272181510925,0.9722834825515747,0.9426710605621338,Vehicles/88.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_5366a51f80f292f7,Vehicles,0.2379683405160904,0.95735764503479,0.9425712823867798,Vehicles/123.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_5fba0fade429d716,Vehicles,0.21810509264469147,0.12743529677391052,0.19946175813674927,Vehicles/111.jpg,False
+seed_vehicles_09_en,black SUV beside building,en,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_31133aa551cc121f,Vehicles,0.2084575742483139,0.15993772447109222,0.19267114996910095,Vehicles/114.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP-only | P1,1,vehicles_5366a51f80f292f7,Vehicles,0.228084996342659,,0.228084996342659,Vehicles/123.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP-only | P1,2,vehicles_4fdac597d5b48bc2,Vehicles,0.22696658968925476,,0.22696658968925476,Vehicles/107.jpg,True
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP-only | P1,3,vehicles_a254cfa8fcfb70fb,Vehicles,0.21719595789909363,,0.21719595789909363,Vehicles/115.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP-only | P1,4,vehicles_886a50f411de7b34,Vehicles,0.21411095559597015,,0.21411095559597015,Vehicles/88.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP-only | P1,5,landscape_d0951c124a34cd3e,Landscape,0.20917047560214996,,0.20917047560214996,Landscape/169.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_4fdac597d5b48bc2,Vehicles,0.22696658968925476,0.9551938772201538,0.9957614541053772,Vehicles/107.jpg,True
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_5366a51f80f292f7,Vehicles,0.228084996342659,0.8274101614952087,0.8929752707481384,Vehicles/123.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_886a50f411de7b34,Vehicles,0.21411095559597015,0.8222604990005493,0.8357030153274536,Vehicles/88.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,vehicles_2c428705aa80ccdc,Vehicles,0.2004006803035736,0.8189540505409241,0.7809741497039795,Vehicles/110.jpg,False
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,vehicles_5fba0fade429d716,Vehicles,0.20070762932300568,0.363646924495697,0.4007968604564667,Vehicles/111.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP-only | P1,1,fruit_df82deff8f8c6f67,Fruit,0.2724621891975403,,0.2724621891975403,Fruit/82.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP-only | P1,2,fruit_ab20375fe32dfc3d,Fruit,0.27187579870224,,0.27187579870224,Fruit/112.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP-only | P1,3,fruit_adb79ff1ff8de48a,Fruit,0.2704518437385559,,0.2704518437385559,Fruit/117.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP-only | P1,4,fruit_6e0a6a90a3f24783,Fruit,0.268808513879776,,0.268808513879776,Fruit/126.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP-only | P1,5,fruit_2010dfd502d36843,Fruit,0.26851189136505127,,0.26851189136505127,Fruit/86.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),1,vehicles_b8a48ea5355be43b,Vehicles,0.26361531019210815,0.4764045476913452,0.9476490020751953,Vehicles/195.jpg,True
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),2,vehicles_f95022a5b2922971,Vehicles,0.24399977922439575,0.15662017464637756,0.2945939004421234,Vehicles/201.jpg,True
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),3,vehicles_70448746f65cd8b0,Vehicles,0.26058536767959595,0.07349652051925659,0.2536686360836029,Vehicles/174.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),4,fruit_adb79ff1ff8de48a,Fruit,0.2704518437385559,0.028328312560915947,0.23622539639472961,Fruit/117.jpg,False
+user_46a7fe192560,tàu hỏa màu cam,vi,CLIP+BLIP | VAL-best-weight (+ HN when supplied),5,fruit_df82deff8f8c6f67,Fruit,0.2724621891975403,0.01016965787857771,0.21761749684810638,Fruit/82.jpg,False

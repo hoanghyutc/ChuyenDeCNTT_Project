@@ -1,0 +1,7 @@
+{
+  "index_type": "IndexFlatIP",
+  "dimension": 512,
+  "ntotal": 2007,
+  "embedding_manifest_sha256": "72fef7c1ab29c5fc5d28efa6494dcde944827a0e6f61b90613fcb79f50191b72",
+  "ids_sha256": "f59f9a4dab2b59e8b610f32b9f73f3df374270cbeeae0c822b2a557e78ea894c"
+}

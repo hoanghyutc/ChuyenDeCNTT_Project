@@ -1,0 +1,17 @@
+﻿query_id,query_text,config,recall@1,hit@1,recall@5,hit@5,precision@5,mrr@10,latency_ms,search_scope
+user_46a7fe192560,tàu hỏa màu cam,CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,18.386,
+user_46a7fe192560,tàu hỏa màu cam,Multilingual CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,12.252,
+user_46a7fe192560,tàu hỏa màu cam,CLIP + BLIP,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,296.658,
+user_46a7fe192560,tàu hỏa màu cam,CLIP + BLIP + Hard-negative,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,1046.363,
+user_d0293b3e96ee,tàu hỏa màu cam,CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,15.931,Toàn bộ dataset
+user_d0293b3e96ee,tàu hỏa màu cam,Multilingual CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,11.125,Toàn bộ dataset
+user_d0293b3e96ee,tàu hỏa màu cam,CLIP + BLIP,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,21.326,Toàn bộ dataset
+user_d0293b3e96ee,tàu hỏa màu cam,CLIP + BLIP + Hard-negative,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,4258.273,Toàn bộ dataset
+user_92e5a9a53d47,tàu hỏa màu cam,CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,12.909,Toàn bộ dataset
+user_92e5a9a53d47,tàu hỏa màu cam,Multilingual CLIP-only,0.0,0.0,0.0,0.0,0.0,0.0,10.807,Toàn bộ dataset
+user_92e5a9a53d47,tàu hỏa màu cam,CLIP + BLIP,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,18.612,Toàn bộ dataset
+user_92e5a9a53d47,tàu hỏa màu cam,CLIP + BLIP + Hard-negative,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,34.33,Toàn bộ dataset
+user_158b7536c553,tàu hỏa màu cam,CLIP-only,0.3333333333333333,1.0,0.3333333333333333,1.0,0.2,1.0,14.684,Chỉ category đã chọn
+user_158b7536c553,tàu hỏa màu cam,Multilingual CLIP-only,0.0,0.0,0.3333333333333333,1.0,0.2,0.3333333333333333,12.794,Chỉ category đã chọn
+user_158b7536c553,tàu hỏa màu cam,CLIP + BLIP,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,340.284,Chỉ category đã chọn
+user_158b7536c553,tàu hỏa màu cam,CLIP + BLIP + Hard-negative,0.3333333333333333,1.0,0.6666666666666666,1.0,0.4,1.0,3038.572,Chỉ category đã chọn

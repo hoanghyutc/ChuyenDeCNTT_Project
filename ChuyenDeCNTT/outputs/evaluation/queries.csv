@@ -1,0 +1,222 @@
+﻿query_id,query_text,language,split,category,relevant_categories,relevant_image_ids,query_type,hard_negative_texts,notes
+clothing_en,clothes and garments worn by people,en,val,Clothing,Clothing,,category_level,,Ground truth from folder category
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,Clothing,,category_level,,Ground truth from folder category
+flower_en,flowers with visible petals and blossoms,en,val,Flower,Flower,,category_level,,Ground truth from folder category
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,Flower,,category_level,,Ground truth from folder category
+food_en,prepared food and dishes served for eating,en,test,Food,Food,,category_level,,Ground truth from folder category
+food_vi,các món ăn đã được chế biến để thưởng thức,vi,test,Food,Food,,category_level,,Ground truth from folder category
+fruit_en,fresh fruits such as apples bananas and oranges,en,test,Fruit,Fruit,,category_level,,Ground truth from folder category
+fruit_vi,các loại trái cây tươi như táo chuối và cam,vi,test,Fruit,Fruit,,category_level,,Ground truth from folder category
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,Furniture,,category_level,,Ground truth from folder category
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,Furniture,,category_level,,Ground truth from folder category
+landscape_en,natural landscapes with mountains rivers forests or fields,en,test,Landscape,Landscape,,category_level,,Ground truth from folder category
+landscape_vi,phong cảnh thiên nhiên có núi sông rừng hoặc cánh đồng,vi,test,Landscape,Landscape,,category_level,,Ground truth from folder category
+material_en,different materials and surface textures,en,val,Material,Material,,category_level,,Ground truth from folder category
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,Material,,category_level,,Ground truth from folder category
+sport_en,sports activities and sporting equipment,en,test,Sport,Sport,,category_level,,Ground truth from folder category
+sport_vi,các hoạt động thể thao và dụng cụ thể thao,vi,test,Sport,Sport,,category_level,,Ground truth from folder category
+techdevice_en,electronic technology devices and gadgets,en,test,TechDevice,TechDevice,,category_level,,Ground truth from folder category
+techdevice_vi,các thiết bị công nghệ điện tử và đồ dùng kỹ thuật số,vi,test,TechDevice,TechDevice,,category_level,,Ground truth from folder category
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,Vehicles,,category_level,,Ground truth from folder category
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,Vehicles,,category_level,,Ground truth from folder category
+seed_clothing_00_en,leopard print trousers,en,val,Manual,,clothing_7bb78c814c21ce39,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,,clothing_7bb78c814c21ce39,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_01_en,light gray shorts,en,val,Manual,,clothing_34e31dbf9b7c2ab7,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,,clothing_34e31dbf9b7c2ab7,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,,clothing_32a8fb0ecae221f5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,,clothing_32a8fb0ecae221f5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,,clothing_84c9bd20f7a95320,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,,clothing_84c9bd20f7a95320,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,,clothing_308a83f52f1fd46e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,,clothing_308a83f52f1fd46e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_05_en,plain black shorts,en,val,Manual,,clothing_e57eaa9d22ce61e4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,,clothing_e57eaa9d22ce61e4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_06_en,long black trousers,en,test,Manual,,clothing_deaa5ff365b218fe,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_06_vi,quần dài màu đen,vi,test,Manual,,clothing_deaa5ff365b218fe,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_07_en,dark shorts with drawstring,en,test,Manual,,clothing_f93dbbf53bb5e532,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,test,Manual,,clothing_f93dbbf53bb5e532,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_08_en,black short sleeve shirt,en,test,Manual,,clothing_881e567e86fdab79,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,test,Manual,,clothing_881e567e86fdab79,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_09_en,black long sleeve sweater,en,test,Manual,,clothing_483be45b121812af,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_clothing_09_vi,áo len đen tay dài,vi,test,Manual,,clothing_483be45b121812af,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,,flower_e59b8b8fd79c316f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,,flower_e59b8b8fd79c316f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,,flower_0b27567d9d501993,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,,flower_0b27567d9d501993,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,,flower_3dfd9bcd4517b1a5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,,flower_3dfd9bcd4517b1a5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,,flower_cb14de80b5ee1d4d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,,flower_cb14de80b5ee1d4d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,,flower_aaf26a7439dea8be,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,,flower_aaf26a7439dea8be,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,,flower_c2adbfa2d99f26a8,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,,flower_c2adbfa2d99f26a8,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_06_en,red roses in a garden,en,test,Manual,,flower_37a254fe8d85246d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,test,Manual,,flower_37a254fe8d85246d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_07_en,yellow flowers beside a path,en,test,Manual,,flower_eeaa2a3f9bc9b2f1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_07_vi,hoa vàng bên lối đi,vi,test,Manual,,flower_eeaa2a3f9bc9b2f1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_08_en,single red rose against green foliage,en,test,Manual,,flower_bbee8a4536c1a8da,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,test,Manual,,flower_bbee8a4536c1a8da,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_09_en,sunflower field under blue sky,en,test,Manual,,flower_e8493fee5c6c5092,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,test,Manual,,flower_e8493fee5c6c5092,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,,food_8351f0cce2c8907a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,,food_8351f0cce2c8907a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,,food_11b4b6edcc95b6a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,,food_11b4b6edcc95b6a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_02_en,filled baguette sandwich,en,val,Manual,,food_991dd66af3e35502,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,,food_991dd66af3e35502,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_03_en,sliced white bread,en,val,Manual,,food_5bb7fe8e28cc7d31,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,,food_5bb7fe8e28cc7d31,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_04_en,sandwich held in a hand,en,val,Manual,,food_11272cf8488952ef,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,,food_11272cf8488952ef,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_05_en,two golden bread rolls,en,val,Manual,,food_564391b89ce3c9cf,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,,food_564391b89ce3c9cf,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_06_en,single bread roll on white background,en,test,Manual,,food_cda5bde2e66206a1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,test,Manual,,food_cda5bde2e66206a1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_07_en,long thin baguette,en,test,Manual,,food_5cc902b9e20cc8dc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,test,Manual,,food_5cc902b9e20cc8dc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_08_en,sandwich with vegetables and meat,en,test,Manual,,food_c4b0320284b44967,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,test,Manual,,food_c4b0320284b44967,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_09_en,filled sandwich on white background,en,test,Manual,,food_52a12955566a12df,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,test,Manual,,food_52a12955566a12df,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,,fruit_60ea62a3079d4187,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,,fruit_60ea62a3079d4187,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_01_en,red apples on a tree,en,val,Manual,,fruit_1dec1050a15bc1ef,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,,fruit_1dec1050a15bc1ef,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,,fruit_4bb690abff2dc170,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,,fruit_4bb690abff2dc170,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,,fruit_cf77429c5048beb0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,,fruit_cf77429c5048beb0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,,fruit_4aa69c6e2e14423e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,,fruit_4aa69c6e2e14423e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,,fruit_4498b9fa5367389f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,,fruit_4498b9fa5367389f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_06_en,orange wedge on transparent pattern,en,test,Manual,,fruit_9c12553102cbdfcd,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_06_vi,miếng cam trên nền caro,vi,test,Manual,,fruit_9c12553102cbdfcd,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_07_en,orange juice beside oranges,en,test,Manual,,fruit_88410caf17d6b4a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,test,Manual,,fruit_88410caf17d6b4a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_08_en,green oranges with cut halves,en,test,Manual,,fruit_85fcab7f78dbe23d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,test,Manual,,fruit_85fcab7f78dbe23d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_09_en,two grapefruit halves,en,test,Manual,,fruit_0a385695d4b99769,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,test,Manual,,fruit_0a385695d4b99769,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,,furniture_99690dd8f43d14bf,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,,furniture_99690dd8f43d14bf,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,,furniture_500f87eeaeead29e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,,furniture_500f87eeaeead29e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,,furniture_2d64e6c1074d90c9,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,,furniture_2d64e6c1074d90c9,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,,furniture_75f3ce41bf56fcb1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,,furniture_75f3ce41bf56fcb1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,,furniture_fbce5512a65df9dc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,,furniture_fbce5512a65df9dc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,,furniture_a5634b16b63d0cda,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,,furniture_a5634b16b63d0cda,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_06_en,rows of wooden classroom desks,en,test,Manual,,furniture_8bb7a0ce917437a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,test,Manual,,furniture_8bb7a0ce917437a4,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_07_en,small table with folding chairs,en,test,Manual,,furniture_92b380bb26ff7ebc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,test,Manual,,furniture_92b380bb26ff7ebc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_08_en,gray sofa with coffee table,en,test,Manual,,furniture_7b5fc8e68361b3d6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_08_vi,sofa xám với bàn trà,vi,test,Manual,,furniture_7b5fc8e68361b3d6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_09_en,beige sectional sofa,en,test,Manual,,furniture_89757642202960a1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_furniture_09_vi,sofa góc màu be,vi,test,Manual,,furniture_89757642202960a1,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_00_en,beach at sunset,en,val,Manual,,landscape_84f6402c8ac8b1cb,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,,landscape_84f6402c8ac8b1cb,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,,landscape_a97431377b9ba264,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,,landscape_a97431377b9ba264,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,,landscape_13438b8e8fd0a134,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,,landscape_13438b8e8fd0a134,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_03_en,misty dark forest,en,val,Manual,,landscape_e8a9f7b78cf3dbfc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,,landscape_e8a9f7b78cf3dbfc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,,landscape_030723017a570444,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,,landscape_030723017a570444,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_05_en,path through tall trees,en,val,Manual,,landscape_f2b514800c1e4657,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,,landscape_f2b514800c1e4657,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_06_en,sunlit road through trees,en,test,Manual,,landscape_9f9ea1e01c995757,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,test,Manual,,landscape_9f9ea1e01c995757,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_07_en,misty green hills,en,test,Manual,,landscape_7adfa6e526d36bd2,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_07_vi,đồi xanh trong sương,vi,test,Manual,,landscape_7adfa6e526d36bd2,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_08_en,road under arching trees,en,test,Manual,,landscape_9caca688d010a938,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_08_vi,đường dưới vòm cây,vi,test,Manual,,landscape_9caca688d010a938,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_09_en,green forest tunnel,en,test,Manual,,landscape_b04312947e8966ed,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_landscape_09_vi,đường hầm cây xanh,vi,test,Manual,,landscape_b04312947e8966ed,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_00_en,folded colorful fabric,en,val,Manual,,material_22485da4528275c6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,,material_22485da4528275c6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_01_en,bright multicolored fabric,en,val,Manual,,material_4d671c9808277ddc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,,material_4d671c9808277ddc,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_02_en,rough tree bark texture,en,val,Manual,,material_cdf3b5d3ff077c9a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,,material_cdf3b5d3ff077c9a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_03_en,gray stone with holes,en,val,Manual,,material_64b5bc71e9ee75c3,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,,material_64b5bc71e9ee75c3,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_04_en,pile of gray stones,en,val,Manual,,material_9f42771e2970021b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,,material_9f42771e2970021b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_05_en,layered rock texture,en,val,Manual,,material_4fb2b2909db93259,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,,material_4fb2b2909db93259,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_06_en,rounded gray pebbles,en,test,Manual,,material_af41633da94d959c,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_06_vi,sỏi tròn màu xám,vi,test,Manual,,material_af41633da94d959c,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_07_en,small angular stones,en,test,Manual,,material_4c9f9aaeceea0b56,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_07_vi,đá nhỏ góc cạnh,vi,test,Manual,,material_4c9f9aaeceea0b56,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_08_en,turquoise decorative pebbles,en,test,Manual,,material_0fabba302a1ea7e3,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,test,Manual,,material_0fabba302a1ea7e3,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_09_en,pale yellow pebbles,en,test,Manual,,material_a16351b3b18d0c52,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_material_09_vi,sỏi màu vàng nhạt,vi,test,Manual,,material_a16351b3b18d0c52,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,,sport_8a12810b1b0e508f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,,sport_8a12810b1b0e508f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,,sport_4e518eeed9a2d00e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,,sport_4e518eeed9a2d00e,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_02_en,indoor volleyball players,en,val,Manual,,sport_a6bc72abe6796505,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,,sport_a6bc72abe6796505,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,,sport_d08c4b3817c46637,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,,sport_d08c4b3817c46637,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,,sport_7202cc663db83332,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,,sport_7202cc663db83332,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_05_en,volleyball match in arena,en,val,Manual,,sport_0f960bc78354e029,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,,sport_0f960bc78354e029,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_06_en,volleyball players near net,en,test,Manual,,sport_4bb7bc62974b08f6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,test,Manual,,sport_4bb7bc62974b08f6,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_07_en,volleyball match with blue court,en,test,Manual,,sport_632c97d8f6789d58,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,test,Manual,,sport_632c97d8f6789d58,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_08_en,volleyball team in yellow uniforms,en,test,Manual,,sport_3b4d44d8e77aa8aa,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,test,Manual,,sport_3b4d44d8e77aa8aa,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_09_en,table tennis player in red shirt,en,test,Manual,,sport_ee007c99c4b2aa20,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,test,Manual,,sport_ee007c99c4b2aa20,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,,techdevice_b697fc9d7c564d91,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,,techdevice_b697fc9d7c564d91,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,,techdevice_1e96e1425925d0a0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,,techdevice_1e96e1425925d0a0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,,techdevice_6fd03da234704a5b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,,techdevice_6fd03da234704a5b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,,techdevice_95195025b4d6ba93,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,,techdevice_95195025b4d6ba93,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,,techdevice_6ad4bd6fe8d47946,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,,techdevice_6ad4bd6fe8d47946,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,,techdevice_ed95c06f36996f2a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,,techdevice_ed95c06f36996f2a,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_06_en,silver laptop beside monitor,en,test,Manual,,techdevice_51642b87186d1f5b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,test,Manual,,techdevice_51642b87186d1f5b,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_07_en,laptop and monitor with blue screens,en,test,Manual,,techdevice_ed4e27f74ceda263,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,test,Manual,,techdevice_ed4e27f74ceda263,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_08_en,Acer laptop with green screen,en,test,Manual,,techdevice_05cf3df9dad3604d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,test,Manual,,techdevice_05cf3df9dad3604d,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_09_en,black gaming laptop,en,test,Manual,,techdevice_c5f8df043eb49ba7,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,test,Manual,,techdevice_c5f8df043eb49ba7,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,,vehicles_a55eb3084002bd56,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,,vehicles_a55eb3084002bd56,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,,vehicles_a894f30b1185a306,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,,vehicles_a894f30b1185a306,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,,vehicles_b9a0fb47eadd01aa,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,,vehicles_b9a0fb47eadd01aa,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,,vehicles_f30adbe5110c8815,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,,vehicles_f30adbe5110c8815,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,,vehicles_82951c43419e9a83,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,,vehicles_82951c43419e9a83,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,,vehicles_da8f1f85ba124be0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,,vehicles_da8f1f85ba124be0,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_06_en,black SUV,en,test,Manual,,vehicles_18151e29b99f4e9f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_06_vi,ô tô SUV đen,vi,test,Manual,,vehicles_18151e29b99f4e9f,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_07_en,dark sedan parked outdoors,en,test,Manual,,vehicles_38d8f257327a2790,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,test,Manual,,vehicles_38d8f257327a2790,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_08_en,red sedan front view,en,test,Manual,,vehicles_797d9bae63a23ae5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,test,Manual,,vehicles_797d9bae63a23ae5,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_09_en,black SUV beside building,en,test,Manual,,vehicles_4fdac597d5b48bc2,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,test,Manual,,vehicles_4fdac597d5b48bc2,known_positive,,Visually inspected anchor; incomplete relevance labels; known-positive evaluation only.
+user_46a7fe192560,tàu hỏa màu cam,vi,test,Vehicles,Vehicles,vehicles_f95022a5b2922971;vehicles_b8a48ea5355be43b;vehicles_b0463e421231f069,manual_verified,"tàu hỏa màu xanh, xe buýt màu xanh",User-authored query with verified ground truth

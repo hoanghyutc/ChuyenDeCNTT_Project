@@ -1,0 +1,9 @@
+{
+  "model_id": "openai/clip-vit-base-patch32",
+  "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "dataset_fingerprint": "f3f3345a51cf83cb322de4dcd52ed026c660ce699b2477750173e3d6bf2e0713",
+  "dimension": 512,
+  "count": 2007,
+  "normalization": "L2",
+  "dtype": "float32"
+}

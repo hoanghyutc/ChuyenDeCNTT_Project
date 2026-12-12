@@ -1,0 +1,401 @@
+﻿query_id,query_text,language,split,label,kind,notes
+seed_clothing_00_en,leopard print trousers,en,val,1,ID,Verified anchor clothing_7bb78c814c21ce39
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,1,ID,Verified anchor clothing_7bb78c814c21ce39
+seed_clothing_01_en,light gray shorts,en,val,1,ID,Verified anchor clothing_34e31dbf9b7c2ab7
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,1,ID,Verified anchor clothing_34e31dbf9b7c2ab7
+seed_clothing_02_en,navy jacket with zipper,en,val,1,ID,Verified anchor clothing_32a8fb0ecae221f5
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,1,ID,Verified anchor clothing_32a8fb0ecae221f5
+seed_clothing_03_en,red jacket with zipper,en,val,1,ID,Verified anchor clothing_84c9bd20f7a95320
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,1,ID,Verified anchor clothing_84c9bd20f7a95320
+seed_clothing_04_en,black shorts with white dots,en,val,1,ID,Verified anchor clothing_308a83f52f1fd46e
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,1,ID,Verified anchor clothing_308a83f52f1fd46e
+seed_clothing_05_en,plain black shorts,en,val,1,ID,Verified anchor clothing_e57eaa9d22ce61e4
+seed_clothing_05_vi,quần short đen trơn,vi,val,1,ID,Verified anchor clothing_e57eaa9d22ce61e4
+seed_clothing_06_en,long black trousers,en,test,1,ID,Verified anchor clothing_deaa5ff365b218fe
+seed_clothing_06_vi,quần dài màu đen,vi,test,1,ID,Verified anchor clothing_deaa5ff365b218fe
+seed_clothing_07_en,dark shorts with drawstring,en,test,1,ID,Verified anchor clothing_f93dbbf53bb5e532
+seed_clothing_07_vi,quần short tối màu có dây rút,vi,test,1,ID,Verified anchor clothing_f93dbbf53bb5e532
+seed_clothing_08_en,black short sleeve shirt,en,test,1,ID,Verified anchor clothing_881e567e86fdab79
+seed_clothing_08_vi,áo sơ mi đen tay ngắn,vi,test,1,ID,Verified anchor clothing_881e567e86fdab79
+seed_clothing_09_en,black long sleeve sweater,en,test,1,ID,Verified anchor clothing_483be45b121812af
+seed_clothing_09_vi,áo len đen tay dài,vi,test,1,ID,Verified anchor clothing_483be45b121812af
+seed_flower_00_en,bouquet of pink roses,en,val,1,ID,Verified anchor flower_e59b8b8fd79c316f
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,1,ID,Verified anchor flower_e59b8b8fd79c316f
+seed_flower_01_en,bouquet of pale roses,en,val,1,ID,Verified anchor flower_0b27567d9d501993
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,1,ID,Verified anchor flower_0b27567d9d501993
+seed_flower_02_en,bouquet of sunflowers,en,val,1,ID,Verified anchor flower_3dfd9bcd4517b1a5
+seed_flower_02_vi,bó hoa hướng dương,vi,val,1,ID,Verified anchor flower_3dfd9bcd4517b1a5
+seed_flower_03_en,pink flowers with greeting text,en,val,1,ID,Verified anchor flower_cb14de80b5ee1d4d
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,1,ID,Verified anchor flower_cb14de80b5ee1d4d
+seed_flower_04_en,sunflowers against blue sky,en,val,1,ID,Verified anchor flower_aaf26a7439dea8be
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,1,ID,Verified anchor flower_aaf26a7439dea8be
+seed_flower_05_en,flowers in a mountain landscape,en,val,1,ID,Verified anchor flower_c2adbfa2d99f26a8
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,1,ID,Verified anchor flower_c2adbfa2d99f26a8
+seed_flower_06_en,red roses in a garden,en,test,1,ID,Verified anchor flower_37a254fe8d85246d
+seed_flower_06_vi,hoa hồng đỏ trong vườn,vi,test,1,ID,Verified anchor flower_37a254fe8d85246d
+seed_flower_07_en,yellow flowers beside a path,en,test,1,ID,Verified anchor flower_eeaa2a3f9bc9b2f1
+seed_flower_07_vi,hoa vàng bên lối đi,vi,test,1,ID,Verified anchor flower_eeaa2a3f9bc9b2f1
+seed_flower_08_en,single red rose against green foliage,en,test,1,ID,Verified anchor flower_bbee8a4536c1a8da
+seed_flower_08_vi,một bông hồng đỏ trên nền lá xanh,vi,test,1,ID,Verified anchor flower_bbee8a4536c1a8da
+seed_flower_09_en,sunflower field under blue sky,en,test,1,ID,Verified anchor flower_e8493fee5c6c5092
+seed_flower_09_vi,cánh đồng hướng dương dưới trời xanh,vi,test,1,ID,Verified anchor flower_e8493fee5c6c5092
+seed_food_00_en,bowl of noodle soup with meat,en,val,1,ID,Verified anchor food_8351f0cce2c8907a
+seed_food_00_vi,tô phở có thịt,vi,val,1,ID,Verified anchor food_8351f0cce2c8907a
+seed_food_01_en,noodle soup with chopsticks,en,val,1,ID,Verified anchor food_11b4b6edcc95b6a4
+seed_food_01_vi,tô phở có đũa,vi,val,1,ID,Verified anchor food_11b4b6edcc95b6a4
+seed_food_02_en,filled baguette sandwich,en,val,1,ID,Verified anchor food_991dd66af3e35502
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,1,ID,Verified anchor food_991dd66af3e35502
+seed_food_03_en,sliced white bread,en,val,1,ID,Verified anchor food_5bb7fe8e28cc7d31
+seed_food_03_vi,bánh mì lát trắng,vi,val,1,ID,Verified anchor food_5bb7fe8e28cc7d31
+seed_food_04_en,sandwich held in a hand,en,val,1,ID,Verified anchor food_11272cf8488952ef
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,1,ID,Verified anchor food_11272cf8488952ef
+seed_food_05_en,two golden bread rolls,en,val,1,ID,Verified anchor food_564391b89ce3c9cf
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,1,ID,Verified anchor food_564391b89ce3c9cf
+seed_food_06_en,single bread roll on white background,en,test,1,ID,Verified anchor food_cda5bde2e66206a1
+seed_food_06_vi,một ổ bánh mì trên nền trắng,vi,test,1,ID,Verified anchor food_cda5bde2e66206a1
+seed_food_07_en,long thin baguette,en,test,1,ID,Verified anchor food_5cc902b9e20cc8dc
+seed_food_07_vi,ổ bánh mì dài mảnh,vi,test,1,ID,Verified anchor food_5cc902b9e20cc8dc
+seed_food_08_en,sandwich with vegetables and meat,en,test,1,ID,Verified anchor food_c4b0320284b44967
+seed_food_08_vi,bánh mì kẹp rau và thịt,vi,test,1,ID,Verified anchor food_c4b0320284b44967
+seed_food_09_en,filled sandwich on white background,en,test,1,ID,Verified anchor food_52a12955566a12df
+seed_food_09_vi,bánh mì kẹp trên nền trắng,vi,test,1,ID,Verified anchor food_52a12955566a12df
+seed_fruit_00_en,red apples with green leaves,en,val,1,ID,Verified anchor fruit_60ea62a3079d4187
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,1,ID,Verified anchor fruit_60ea62a3079d4187
+seed_fruit_01_en,red apples on a tree,en,val,1,ID,Verified anchor fruit_1dec1050a15bc1ef
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,1,ID,Verified anchor fruit_1dec1050a15bc1ef
+seed_fruit_02_en,red illuminated CAM sign,en,val,1,ID,Verified anchor fruit_4bb690abff2dc170
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,1,ID,Verified anchor fruit_4bb690abff2dc170
+seed_fruit_03_en,whole and cut orange on white background,en,val,1,ID,Verified anchor fruit_cf77429c5048beb0
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,1,ID,Verified anchor fruit_cf77429c5048beb0
+seed_fruit_04_en,glass of orange juice being poured,en,val,1,ID,Verified anchor fruit_4aa69c6e2e14423e
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,1,ID,Verified anchor fruit_4aa69c6e2e14423e
+seed_fruit_05_en,oranges in a black bowl,en,val,1,ID,Verified anchor fruit_4498b9fa5367389f
+seed_fruit_05_vi,cam trong bát đen,vi,val,1,ID,Verified anchor fruit_4498b9fa5367389f
+seed_fruit_06_en,orange wedge on transparent pattern,en,test,1,ID,Verified anchor fruit_9c12553102cbdfcd
+seed_fruit_06_vi,miếng cam trên nền caro,vi,test,1,ID,Verified anchor fruit_9c12553102cbdfcd
+seed_fruit_07_en,orange juice beside oranges,en,test,1,ID,Verified anchor fruit_88410caf17d6b4a4
+seed_fruit_07_vi,nước cam bên cạnh quả cam,vi,test,1,ID,Verified anchor fruit_88410caf17d6b4a4
+seed_fruit_08_en,green oranges with cut halves,en,test,1,ID,Verified anchor fruit_85fcab7f78dbe23d
+seed_fruit_08_vi,cam vỏ xanh có quả cắt đôi,vi,test,1,ID,Verified anchor fruit_85fcab7f78dbe23d
+seed_fruit_09_en,two grapefruit halves,en,test,1,ID,Verified anchor fruit_0a385695d4b99769
+seed_fruit_09_vi,hai nửa quả bưởi ruột đỏ,vi,test,1,ID,Verified anchor fruit_0a385695d4b99769
+seed_furniture_00_en,wooden bed with headboard,en,val,1,ID,Verified anchor furniture_99690dd8f43d14bf
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,1,ID,Verified anchor furniture_99690dd8f43d14bf
+seed_furniture_01_en,gray sectional sofa,en,val,1,ID,Verified anchor furniture_500f87eeaeead29e
+seed_furniture_01_vi,sofa góc màu xám,vi,val,1,ID,Verified anchor furniture_500f87eeaeead29e
+seed_furniture_02_en,wooden living room furniture set,en,val,1,ID,Verified anchor furniture_2d64e6c1074d90c9
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,1,ID,Verified anchor furniture_2d64e6c1074d90c9
+seed_furniture_03_en,round table with two beige chairs,en,val,1,ID,Verified anchor furniture_75f3ce41bf56fcb1
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,1,ID,Verified anchor furniture_75f3ce41bf56fcb1
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,1,ID,Verified anchor furniture_fbce5512a65df9dc
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,1,ID,Verified anchor furniture_fbce5512a65df9dc
+seed_furniture_05_en,wooden corner seating set,en,val,1,ID,Verified anchor furniture_a5634b16b63d0cda
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,1,ID,Verified anchor furniture_a5634b16b63d0cda
+seed_furniture_06_en,rows of wooden classroom desks,en,test,1,ID,Verified anchor furniture_8bb7a0ce917437a4
+seed_furniture_06_vi,các dãy bàn học bằng gỗ,vi,test,1,ID,Verified anchor furniture_8bb7a0ce917437a4
+seed_furniture_07_en,small table with folding chairs,en,test,1,ID,Verified anchor furniture_92b380bb26ff7ebc
+seed_furniture_07_vi,bàn nhỏ với ghế gấp,vi,test,1,ID,Verified anchor furniture_92b380bb26ff7ebc
+seed_furniture_08_en,gray sofa with coffee table,en,test,1,ID,Verified anchor furniture_7b5fc8e68361b3d6
+seed_furniture_08_vi,sofa xám với bàn trà,vi,test,1,ID,Verified anchor furniture_7b5fc8e68361b3d6
+seed_furniture_09_en,beige sectional sofa,en,test,1,ID,Verified anchor furniture_89757642202960a1
+seed_furniture_09_vi,sofa góc màu be,vi,test,1,ID,Verified anchor furniture_89757642202960a1
+seed_landscape_00_en,beach at sunset,en,val,1,ID,Verified anchor landscape_84f6402c8ac8b1cb
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,1,ID,Verified anchor landscape_84f6402c8ac8b1cb
+seed_landscape_01_en,desert with sparse trees,en,val,1,ID,Verified anchor landscape_a97431377b9ba264
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,1,ID,Verified anchor landscape_a97431377b9ba264
+seed_landscape_02_en,sunlight in green forest,en,val,1,ID,Verified anchor landscape_13438b8e8fd0a134
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,1,ID,Verified anchor landscape_13438b8e8fd0a134
+seed_landscape_03_en,misty dark forest,en,val,1,ID,Verified anchor landscape_e8a9f7b78cf3dbfc
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,1,ID,Verified anchor landscape_e8a9f7b78cf3dbfc
+seed_landscape_04_en,dense forest vegetation,en,val,1,ID,Verified anchor landscape_030723017a570444
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,1,ID,Verified anchor landscape_030723017a570444
+seed_landscape_05_en,path through tall trees,en,val,1,ID,Verified anchor landscape_f2b514800c1e4657
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,1,ID,Verified anchor landscape_f2b514800c1e4657
+seed_landscape_06_en,sunlit road through trees,en,test,1,ID,Verified anchor landscape_9f9ea1e01c995757
+seed_landscape_06_vi,đường xuyên qua cây có nắng,vi,test,1,ID,Verified anchor landscape_9f9ea1e01c995757
+seed_landscape_07_en,misty green hills,en,test,1,ID,Verified anchor landscape_7adfa6e526d36bd2
+seed_landscape_07_vi,đồi xanh trong sương,vi,test,1,ID,Verified anchor landscape_7adfa6e526d36bd2
+seed_landscape_08_en,road under arching trees,en,test,1,ID,Verified anchor landscape_9caca688d010a938
+seed_landscape_08_vi,đường dưới vòm cây,vi,test,1,ID,Verified anchor landscape_9caca688d010a938
+seed_landscape_09_en,green forest tunnel,en,test,1,ID,Verified anchor landscape_b04312947e8966ed
+seed_landscape_09_vi,đường hầm cây xanh,vi,test,1,ID,Verified anchor landscape_b04312947e8966ed
+seed_material_00_en,folded colorful fabric,en,val,1,ID,Verified anchor material_22485da4528275c6
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,1,ID,Verified anchor material_22485da4528275c6
+seed_material_01_en,bright multicolored fabric,en,val,1,ID,Verified anchor material_4d671c9808277ddc
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,1,ID,Verified anchor material_4d671c9808277ddc
+seed_material_02_en,rough tree bark texture,en,val,1,ID,Verified anchor material_cdf3b5d3ff077c9a
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,1,ID,Verified anchor material_cdf3b5d3ff077c9a
+seed_material_03_en,gray stone with holes,en,val,1,ID,Verified anchor material_64b5bc71e9ee75c3
+seed_material_03_vi,đá xám có lỗ,vi,val,1,ID,Verified anchor material_64b5bc71e9ee75c3
+seed_material_04_en,pile of gray stones,en,val,1,ID,Verified anchor material_9f42771e2970021b
+seed_material_04_vi,đống đá màu xám,vi,val,1,ID,Verified anchor material_9f42771e2970021b
+seed_material_05_en,layered rock texture,en,val,1,ID,Verified anchor material_4fb2b2909db93259
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,1,ID,Verified anchor material_4fb2b2909db93259
+seed_material_06_en,rounded gray pebbles,en,test,1,ID,Verified anchor material_af41633da94d959c
+seed_material_06_vi,sỏi tròn màu xám,vi,test,1,ID,Verified anchor material_af41633da94d959c
+seed_material_07_en,small angular stones,en,test,1,ID,Verified anchor material_4c9f9aaeceea0b56
+seed_material_07_vi,đá nhỏ góc cạnh,vi,test,1,ID,Verified anchor material_4c9f9aaeceea0b56
+seed_material_08_en,turquoise decorative pebbles,en,test,1,ID,Verified anchor material_0fabba302a1ea7e3
+seed_material_08_vi,sỏi trang trí xanh ngọc,vi,test,1,ID,Verified anchor material_0fabba302a1ea7e3
+seed_material_09_en,pale yellow pebbles,en,test,1,ID,Verified anchor material_a16351b3b18d0c52
+seed_material_09_vi,sỏi màu vàng nhạt,vi,test,1,ID,Verified anchor material_a16351b3b18d0c52
+seed_sport_00_en,baseball player wearing white cap,en,val,1,ID,Verified anchor sport_8a12810b1b0e508f
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,1,ID,Verified anchor sport_8a12810b1b0e508f
+seed_sport_01_en,baseball player on pitching mound,en,val,1,ID,Verified anchor sport_4e518eeed9a2d00e
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,1,ID,Verified anchor sport_4e518eeed9a2d00e
+seed_sport_02_en,indoor volleyball players,en,val,1,ID,Verified anchor sport_a6bc72abe6796505
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,1,ID,Verified anchor sport_a6bc72abe6796505
+seed_sport_03_en,volleyball players jumping at net,en,val,1,ID,Verified anchor sport_d08c4b3817c46637
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,1,ID,Verified anchor sport_d08c4b3817c46637
+seed_sport_04_en,volleyball team in white uniforms,en,val,1,ID,Verified anchor sport_7202cc663db83332
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,1,ID,Verified anchor sport_7202cc663db83332
+seed_sport_05_en,volleyball match in arena,en,val,1,ID,Verified anchor sport_0f960bc78354e029
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,1,ID,Verified anchor sport_0f960bc78354e029
+seed_sport_06_en,volleyball players near net,en,test,1,ID,Verified anchor sport_4bb7bc62974b08f6
+seed_sport_06_vi,cầu thủ bóng chuyền gần lưới,vi,test,1,ID,Verified anchor sport_4bb7bc62974b08f6
+seed_sport_07_en,volleyball match with blue court,en,test,1,ID,Verified anchor sport_632c97d8f6789d58
+seed_sport_07_vi,trận bóng chuyền trên sân xanh,vi,test,1,ID,Verified anchor sport_632c97d8f6789d58
+seed_sport_08_en,volleyball team in yellow uniforms,en,test,1,ID,Verified anchor sport_3b4d44d8e77aa8aa
+seed_sport_08_vi,đội bóng chuyền mặc áo vàng,vi,test,1,ID,Verified anchor sport_3b4d44d8e77aa8aa
+seed_sport_09_en,table tennis player in red shirt,en,test,1,ID,Verified anchor sport_ee007c99c4b2aa20
+seed_sport_09_vi,vận động viên bóng bàn mặc áo đỏ,vi,test,1,ID,Verified anchor sport_ee007c99c4b2aa20
+seed_techdevice_00_en,red smartphone advertisement,en,val,1,ID,Verified anchor techdevice_b697fc9d7c564d91
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,1,ID,Verified anchor techdevice_b697fc9d7c564d91
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,1,ID,Verified anchor techdevice_1e96e1425925d0a0
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,1,ID,Verified anchor techdevice_1e96e1425925d0a0
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,1,ID,Verified anchor techdevice_6fd03da234704a5b
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,1,ID,Verified anchor techdevice_6fd03da234704a5b
+seed_techdevice_03_en,desktop monitor and laptop,en,val,1,ID,Verified anchor techdevice_95195025b4d6ba93
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,1,ID,Verified anchor techdevice_95195025b4d6ba93
+seed_techdevice_04_en,black desktop computer tower,en,val,1,ID,Verified anchor techdevice_6ad4bd6fe8d47946
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,1,ID,Verified anchor techdevice_6ad4bd6fe8d47946
+seed_techdevice_05_en,Dell laptop advertisement,en,val,1,ID,Verified anchor techdevice_ed95c06f36996f2a
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,1,ID,Verified anchor techdevice_ed95c06f36996f2a
+seed_techdevice_06_en,silver laptop beside monitor,en,test,1,ID,Verified anchor techdevice_51642b87186d1f5b
+seed_techdevice_06_vi,laptop bạc bên màn hình,vi,test,1,ID,Verified anchor techdevice_51642b87186d1f5b
+seed_techdevice_07_en,laptop and monitor with blue screens,en,test,1,ID,Verified anchor techdevice_ed4e27f74ceda263
+seed_techdevice_07_vi,laptop và màn hình có nền xanh,vi,test,1,ID,Verified anchor techdevice_ed4e27f74ceda263
+seed_techdevice_08_en,Acer laptop with green screen,en,test,1,ID,Verified anchor techdevice_05cf3df9dad3604d
+seed_techdevice_08_vi,laptop Acer có màn hình xanh lá,vi,test,1,ID,Verified anchor techdevice_05cf3df9dad3604d
+seed_techdevice_09_en,black gaming laptop,en,test,1,ID,Verified anchor techdevice_c5f8df043eb49ba7
+seed_techdevice_09_vi,laptop chơi game màu đen,vi,test,1,ID,Verified anchor techdevice_c5f8df043eb49ba7
+seed_vehicles_00_en,person riding bicycle,en,val,1,ID,Verified anchor vehicles_a55eb3084002bd56
+seed_vehicles_00_vi,người đi xe đạp,vi,val,1,ID,Verified anchor vehicles_a55eb3084002bd56
+seed_vehicles_01_en,cyclist on city street,en,val,1,ID,Verified anchor vehicles_a894f30b1185a306
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,1,ID,Verified anchor vehicles_a894f30b1185a306
+seed_vehicles_02_en,white sedan outdoors,en,val,1,ID,Verified anchor vehicles_b9a0fb47eadd01aa
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,1,ID,Verified anchor vehicles_b9a0fb47eadd01aa
+seed_vehicles_03_en,silver sedan outdoors,en,val,1,ID,Verified anchor vehicles_f30adbe5110c8815
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,1,ID,Verified anchor vehicles_f30adbe5110c8815
+seed_vehicles_04_en,white sedan beside building,en,val,1,ID,Verified anchor vehicles_82951c43419e9a83
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,1,ID,Verified anchor vehicles_82951c43419e9a83
+seed_vehicles_05_en,gray sedan on road,en,val,1,ID,Verified anchor vehicles_da8f1f85ba124be0
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,1,ID,Verified anchor vehicles_da8f1f85ba124be0
+seed_vehicles_06_en,black SUV,en,test,1,ID,Verified anchor vehicles_18151e29b99f4e9f
+seed_vehicles_06_vi,ô tô SUV đen,vi,test,1,ID,Verified anchor vehicles_18151e29b99f4e9f
+seed_vehicles_07_en,dark sedan parked outdoors,en,test,1,ID,Verified anchor vehicles_38d8f257327a2790
+seed_vehicles_07_vi,ô tô sedan tối màu đỗ ngoài trời,vi,test,1,ID,Verified anchor vehicles_38d8f257327a2790
+seed_vehicles_08_en,red sedan front view,en,test,1,ID,Verified anchor vehicles_797d9bae63a23ae5
+seed_vehicles_08_vi,ô tô sedan đỏ nhìn từ trước,vi,test,1,ID,Verified anchor vehicles_797d9bae63a23ae5
+seed_vehicles_09_en,black SUV beside building,en,test,1,ID,Verified anchor vehicles_4fdac597d5b48bc2
+seed_vehicles_09_vi,SUV đen bên tòa nhà,vi,test,1,ID,Verified anchor vehicles_4fdac597d5b48bc2
+easy_ood_000_en,lung X-ray,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_000_vi,ảnh X-quang phổi,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_001_en,brain MRI,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_001_vi,ảnh MRI não,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_002_en,blood cells under microscope,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_002_vi,tế bào máu dưới kính hiển vi,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_003_en,DNA sequencing gel,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_003_vi,gel giải trình tự DNA,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_004_en,human skeleton diagram,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_004_vi,sơ đồ bộ xương người,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_005_en,dental panoramic radiograph,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_005_vi,ảnh X-quang toàn cảnh răng,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_006_en,electrocardiogram tracing,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_006_vi,đường điện tâm đồ,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_007_en,histology slide of liver,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_007_vi,tiêu bản mô gan,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_008_en,periodic table of elements,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_008_vi,bảng tuần hoàn nguyên tố,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_009_en,quadratic equation on blackboard,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_009_vi,phương trình bậc hai trên bảng,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_010_en,chemical reaction mechanism,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_010_vi,cơ chế phản ứng hóa học,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_011_en,binary truth table,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_011_vi,bảng chân trị nhị phân,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_012_en,sheet music notation,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_012_vi,bản ký âm nhạc,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_013_en,chess notation score sheet,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_013_vi,phiếu ghi nước cờ vua,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_014_en,court judgment document,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_014_vi,văn bản bản án,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_015_en,passport visa stamp,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_015_vi,dấu thị thực hộ chiếu,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_016_en,bank account statement,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_016_vi,sao kê tài khoản ngân hàng,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_017_en,tax declaration form,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_017_vi,tờ khai thuế,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_018_en,fingerprint scan,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_018_vi,ảnh quét dấu vân tay,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_019_en,ancient cuneiform tablet,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_019_vi,bảng chữ hình nêm cổ,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_020_en,map of tectonic plates,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_020_vi,bản đồ mảng kiến tạo,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_021_en,diagram of lunar phases,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_021_vi,sơ đồ pha mặt trăng,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_022_en,spectrogram of speech,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_022_vi,phổ âm lời nói,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_023_en,weather radar reflectivity map,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_023_vi,bản đồ phản hồi radar thời tiết,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_024_en,satellite orbital trajectory diagram,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_024_vi,sơ đồ quỹ đạo vệ tinh,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_025_en,cross section of human kidney,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_025_vi,mặt cắt thận người,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_026_en,electron microscope virus image,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_026_vi,ảnh virus qua kính hiển vi điện tử,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_027_en,barcode inventory label,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_027_vi,nhãn mã vạch kho hàng,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_028_en,spreadsheet of payroll figures,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_028_vi,bảng tính số liệu lương,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_029_en,printed legal contract,en,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_029_vi,hợp đồng pháp lý in giấy,vi,val,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_030_en,subway route schematic,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_030_vi,sơ đồ tuyến tàu điện ngầm,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_031_en,architectural floor plan blueprint,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_031_vi,bản vẽ mặt bằng kiến trúc,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_032_en,geological stratigraphy chart,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_032_vi,biểu đồ địa tầng,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_033_en,family genealogy chart,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_033_vi,sơ đồ gia phả,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_034_en,network packet capture log,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_034_vi,nhật ký gói tin mạng,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_035_en,software source code listing,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_035_vi,bản in mã nguồn phần mềm,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_036_en,logic circuit schematic,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_036_vi,sơ đồ mạch logic,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_037_en,Braille alphabet chart,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_037_vi,bảng chữ nổi Braille,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_038_en,sign language alphabet diagram,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_038_vi,sơ đồ bảng chữ cái ngôn ngữ ký hiệu,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_039_en,microscopic pollen cross section,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_039_vi,mặt cắt hạt phấn dưới kính hiển vi,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_040_en,ultrasound of fetal heart,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_040_vi,ảnh siêu âm tim thai,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_041_en,PET scan of brain,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_041_vi,ảnh PET não,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_042_en,chromosome karyotype chart,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_042_vi,bảng bộ nhiễm sắc thể,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_043_en,handwritten calculus proof,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_043_vi,chứng minh giải tích viết tay,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_044_en,astronomical star catalog table,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_044_vi,bảng danh mục sao thiên văn,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_045_en,ocean salinity contour map,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_045_vi,bản đồ đường đồng mức độ mặn,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_046_en,seismic waveform recording,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_046_vi,bản ghi sóng địa chấn,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_047_en,printed voting ballot,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_047_vi,phiếu bầu in giấy,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_048_en,library catalog index card,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_048_vi,thẻ mục lục thư viện,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_049_en,court stenography transcript,en,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+easy_ood_049_vi,bản tốc ký phiên tòa,vi,test,0,easy_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_000_en,a bicycle with square wheels,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_000_vi,xe đạp có bánh hình vuông,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_001_en,a car with triangular wheels,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_001_vi,ô tô có bánh hình tam giác,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_002_en,a bus with wings made of glass,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_002_vi,xe buýt có cánh bằng kính,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_003_en,a motorcycle made of ice,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_003_vi,xe máy làm bằng băng,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_004_en,a truck with twelve steering wheels,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_004_vi,xe tải có mười hai vô lăng,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_005_en,a sofa made of oranges,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_005_vi,sofa làm từ quả cam,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_006_en,a chair with six transparent legs,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_006_vi,ghế có sáu chân trong suốt,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_007_en,a table made of spaghetti,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_007_vi,bàn làm từ mì spaghetti,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_008_en,a bed shaped like a giant strawberry,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_008_vi,giường hình quả dâu khổng lồ,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_009_en,a wardrobe made of bread,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_009_vi,tủ quần áo làm bằng bánh mì,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_010_en,a blue banana with polka dots,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_010_vi,chuối xanh dương có chấm bi,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_011_en,a square watermelon with purple flesh,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_011_vi,dưa hấu vuông ruột tím,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_012_en,an apple with metallic spikes,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_012_vi,táo có gai kim loại,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_013_en,a transparent orange with gears inside,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_013_vi,cam trong suốt có bánh răng bên trong,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_014_en,a pineapple made of glass,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_014_vi,dứa làm bằng kính,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_015_en,a rose with checkerboard petals,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_015_vi,hoa hồng có cánh caro,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_016_en,a sunflower with silver metal petals,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_016_vi,hoa hướng dương có cánh kim loại bạc,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_017_en,a tulip growing from a computer keyboard,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_017_vi,hoa tulip mọc từ bàn phím,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_018_en,a flower with square petals,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_018_vi,hoa có cánh hình vuông,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_019_en,a bouquet of glowing circuit boards,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_019_vi,bó hoa làm từ bảng mạch phát sáng,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_020_en,a laptop with a triangular screen,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_020_vi,laptop có màn hình tam giác,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_021_en,a phone made of wood with no electronics,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_021_vi,điện thoại làm bằng gỗ không có linh kiện,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_022_en,a keyboard made of strawberries,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_022_vi,bàn phím làm từ dâu tây,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_023_en,a monitor shaped like a hexagon,en,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_023_vi,màn hình hình lục giác,vi,val,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_024_en,a mouse with three scroll wheels,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_024_vi,chuột máy tính có ba con lăn,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_025_en,a shirt made of stone slabs,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_025_vi,áo sơ mi làm từ phiến đá,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_026_en,trousers with five legs,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_026_vi,quần dài có năm ống,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_027_en,a jacket made of orange slices,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_027_vi,áo khoác làm từ lát cam,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_028_en,a hat made of circuit boards,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_028_vi,mũ làm từ bảng mạch,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_029_en,shorts made of glass,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_029_vi,quần short làm bằng kính,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_030_en,a volleyball shaped like a cube,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_030_vi,bóng chuyền hình lập phương,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_031_en,a tennis racket made of bread,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_031_vi,vợt tennis làm từ bánh mì,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_032_en,a baseball bat made of flowers,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_032_vi,gậy bóng chày làm từ hoa,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_033_en,a basketball with triangular panels and wings,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_033_vi,bóng rổ có cánh và múi tam giác,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_034_en,a football goal made of ice cream,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_034_vi,khung thành làm từ kem,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_035_en,a sandwich filled with computer chips,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_035_vi,bánh mì kẹp chip máy tính,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_036_en,a bowl of soup with metal bolts,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_036_vi,tô súp có bu lông kim loại,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_037_en,a pizza topped with glass marbles,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_037_vi,pizza phủ bi thủy tinh,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_038_en,a loaf of bread shaped like a laptop,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_038_vi,ổ bánh mì hình laptop,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_039_en,a cake made of granite,en,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+hard_ood_039_vi,bánh kem làm từ đá granite,vi,test,0,hard_ood,Proposed negative; absence not exhaustively human verified.
+nonsense_000_en,qzxv 0 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_000_vi,ưzxq 0 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_001_en,qzxv 1 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_001_vi,ưzxq 1 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_002_en,qzxv 2 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_002_vi,ưzxq 2 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_003_en,qzxv 3 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_003_vi,ưzxq 3 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_004_en,qzxv 4 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_004_vi,ưzxq 4 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_005_en,qzxv 5 ptlk,en,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_005_vi,ưzxq 5 kptv,vi,val,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_006_en,qzxv 6 ptlk,en,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_006_vi,ưzxq 6 kptv,vi,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_007_en,qzxv 7 ptlk,en,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_007_vi,ưzxq 7 kptv,vi,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_008_en,qzxv 8 ptlk,en,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_008_vi,ưzxq 8 kptv,vi,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_009_en,qzxv 9 ptlk,en,test,0,nonsense,Proposed negative; absence not exhaustively human verified.
+nonsense_009_vi,ưzxq 9 kptv,vi,test,0,nonsense,Proposed negative; absence not exhaustively human verified.

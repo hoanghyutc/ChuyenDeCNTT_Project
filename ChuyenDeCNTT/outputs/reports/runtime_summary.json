@@ -1,0 +1,78 @@
+{
+  "created_at_utc": "2026-12-10T07:22:25.581213+00:00",
+  "project_dir": "/content/drive/MyDrive/ChuyenDeCNTT",
+  "data_dir": "/content/drive/MyDrive/ChuyenDeCNTT/data",
+  "dataset_stats": {
+    "dataset_root": "/content/drive/MyDrive/ChuyenDeCNTT/data",
+    "scanned_image_files_in_mapped_folders": 2007,
+    "readable_images": 2007,
+    "invalid_images": 0,
+    "category_count": 10,
+    "categories": [
+      "Clothing",
+      "Flower",
+      "Food",
+      "Fruit",
+      "Furniture",
+      "Landscape",
+      "Material",
+      "Sport",
+      "TechDevice",
+      "Vehicles"
+    ],
+    "folder_counts": {
+      "Clothing": 168,
+      "Flower": 200,
+      "Food": 260,
+      "Fruit": 237,
+      "Furniture": 204,
+      "Landscape": 260,
+      "Meterial": 129,
+      "Sports": 144,
+      "Techdevices": 200,
+      "Vehicles": 205
+    },
+    "exact_duplicate_extra_files": 16,
+    "exact_duplicate_groups": 16,
+    "non_rgb_original_images": 1,
+    "small_images_kept": 1,
+    "unmapped_folders": [],
+    "invalid_files": []
+  },
+  "device": "cuda:0",
+  "gpu_name": "Tesla T4",
+  "models": {
+    "clip": {
+      "model_id": "openai/clip-vit-base-patch32",
+      "loaded": true,
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "blip_itm": {
+      "model_id": "Salesforce/blip-itm-base-coco",
+      "loaded": true,
+      "revision": "bed8ad38cb2d04a5a4bdf2d071b3c3c0a4aa724c"
+    },
+    "translation": {
+      "model_id": "Helsinki-NLP/opus-mt-vi-en",
+      "loaded": true,
+      "revision": "c8d2853e77f5fae31124d993e0b35176b1c8914e"
+    },
+    "multilingual_text": {
+      "model_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+      "loaded": true,
+      "revision": "58edf8cada9e398793dca955574a48cbb7f18be2"
+    }
+  },
+  "selected_weight_on_val": "CLIP+BLIP | P1 | 0.2/0.8",
+  "test_query_count": 91,
+  "test_metric_rows": 910,
+  "faiss_ntotal": 2007,
+  "faiss_dimension": 512,
+  "faiss_index_bytes": 4110381,
+  "embedding_bytes": 4110464,
+  "blip_cache_rows": 30228,
+  "multilingual_text_model": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+  "user_query_file": "/content/drive/MyDrive/ChuyenDeCNTT/outputs/evaluation/manual_queries.csv",
+  "user_query_evaluation_file": "/content/drive/MyDrive/ChuyenDeCNTT/outputs/evaluation/user_query_evaluations.csv",
+  "blip_cache_drive_path": "/content/drive/MyDrive/ChuyenDeCNTT/artifacts/cache/blip_itm_scores.sqlite"
+}

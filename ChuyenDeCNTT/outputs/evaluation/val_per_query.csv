@@ -1,0 +1,651 @@
+﻿query_id,query_text,language,split,category,query_type,config,candidate_recall@50,text_encoder,hard_negative_enabled,recall@1,hit@1,recall@5,hit@5,precision@5,mrr@10,latency_ms,top1_image_id,top1_category
+clothing_en,clothes and garments worn by people,en,val,Clothing,category_level,CLIP-only | P1,0.16071428571428573,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,27.378,material_92ce266ecdb20176,Material
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,category_level,CLIP-only | P1,0.125,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,117.813,material_92ce266ecdb20176,Material
+flower_en,flowers with visible petals and blossoms,en,val,Flower,category_level,CLIP-only | P1,0.235,clip,False,0.005,1.0,0.02,1.0,0.8,1.0,22.973,flower_ea76948545d5bd04,Flower
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,category_level,CLIP-only | P1,0.235,clip,False,0.005,1.0,0.025,1.0,1.0,1.0,133.886,flower_d9049390e40855a9,Flower
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,category_level,CLIP-only | P1,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,15.346,furniture_a292617ff5ab4257,Furniture
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,category_level,CLIP-only | P1,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,100.65,furniture_4397ef3b1fd642a4,Furniture
+material_en,different materials and surface textures,en,val,Material,category_level,CLIP-only | P1,0.2713178294573643,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,14.995,material_cdf3b5d3ff077c9a,Material
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,category_level,CLIP-only | P1,0.2248062015503876,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,113.874,material_4c9f9aaeceea0b56,Material
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,category_level,CLIP-only | P1,0.23414634146341465,clip,False,0.004878048780487805,1.0,0.01951219512195122,1.0,0.8,1.0,16.323,vehicles_9f4c337220e8e9ea,Vehicles
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,category_level,CLIP-only | P1,0.18536585365853658,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,48.147,vehicles_96802430381c7c4c,Vehicles
+seed_clothing_00_en,leopard print trousers,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.857,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,9.841,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_01_en,light gray shorts,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,10.467,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,10.261,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,14.304,clothing_9bddd5956b5cb0ed,Clothing
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.498,clothing_9bddd5956b5cb0ed,Clothing
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,9.787,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,9.327,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.211,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,9.811,clothing_dc41ec029c7e726f,Clothing
+seed_clothing_05_en,plain black shorts,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,9.907,clothing_e57eaa9d22ce61e4,Clothing
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,11.13,clothing_e57eaa9d22ce61e4,Clothing
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,12.494,flower_29b77a190671bc33,Flower
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,14.173,flower_12bf00519fedbaf5,Flower
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,9.745,flower_0b27567d9d501993,Flower
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.83,flower_8fc91cce580d764d,Flower
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.789,flower_a06e39d050b82a48,Flower
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.651,flower_e8493fee5c6c5092,Flower
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.724,flower_29b77a190671bc33,Flower
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.038,flower_e59c6ab70b7652b3,Flower
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.642,flower_bedd7df207943f22,Flower
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.884,flower_e8493fee5c6c5092,Flower
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,10.777,landscape_e45a14d394f4cd9f,Landscape
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.905,landscape_374c3f548765bfaf,Landscape
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,9.506,food_9499709366e14a50,Food
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.395,food_b072bccdc28414f2,Food
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.057,food_11b4b6edcc95b6a4,Food
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.747,fruit_5e6e4277d3ed3a82,Fruit
+seed_food_02_en,filled baguette sandwich,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.203,food_6126bd2d918635bd,Food
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,10.343,material_b94e05e445003f60,Material
+seed_food_03_en,sliced white bread,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.506,food_b05b0d23109b3017,Food
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,10.615,food_b05b0d23109b3017,Food
+seed_food_04_en,sandwich held in a hand,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,15.912,food_c5391d7da0398f52,Food
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.614,food_1eb8657458c5b309,Food
+seed_food_05_en,two golden bread rolls,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.85,food_b20147a050a49032,Food
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.939,food_b05b0d23109b3017,Food
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.247,fruit_db2e2003619402e3,Fruit
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.431,fruit_2a56f40f1200bac1,Fruit
+seed_fruit_01_en,red apples on a tree,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.107,fruit_5b5fea55218fb25e,Fruit
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.383,fruit_5b5fea55218fb25e,Fruit
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.044,fruit_4bb690abff2dc170,Fruit
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,15.219,furniture_8ea9a6049a42072e,Furniture
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.486,fruit_52d44d1a2b726065,Fruit
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,11.54,fruit_52d44d1a2b726065,Fruit
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,10.883,fruit_4aed870ac045fcfa,Fruit
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.481,fruit_4aed870ac045fcfa,Fruit
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.491,fruit_df82deff8f8c6f67,Fruit
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,11.003,fruit_52d44d1a2b726065,Fruit
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.516,furniture_e9674105d530b5ad,Furniture
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,13.551,furniture_44db6d33bfc9e36e,Furniture
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,24.415,furniture_90807c2d94eba639,Furniture
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.931,furniture_90807c2d94eba639,Furniture
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,11.128,furniture_73859b09083b7fb7,Furniture
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.048,furniture_3d2cef62dbf048b8,Furniture
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,9.238,furniture_0b9dd5e3de0300b0,Furniture
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,9.387,furniture_0b9dd5e3de0300b0,Furniture
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,9.738,furniture_fbce5512a65df9dc,Furniture
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.113,furniture_518abbfcd68ffe3d,Furniture
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,14.428,furniture_f4004b9d6b169bf5,Furniture
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.04,furniture_96715ddcea8f77a2,Furniture
+seed_landscape_00_en,beach at sunset,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.028,landscape_9b007711ca91529a,Landscape
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.075,landscape_9b007711ca91529a,Landscape
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.133,landscape_b1e81fc471421e98,Landscape
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.114,landscape_a97431377b9ba264,Landscape
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.17,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,9.83,landscape_6a03bd27f149b2eb,Landscape
+seed_landscape_03_en,misty dark forest,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.302,landscape_4929ff61a884d175,Landscape
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,9.901,landscape_3e264118abd5c454,Landscape
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.604,landscape_afc2be28d893fdee,Landscape
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,13.081,landscape_afc2be28d893fdee,Landscape
+seed_landscape_05_en,path through tall trees,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,10.425,landscape_6d6a837d1bbd9012,Landscape
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.265,landscape_69ee1dd7e3055275,Landscape
+seed_material_00_en,folded colorful fabric,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.174,material_bfdb9701b55293cf,Material
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.728,material_22485da4528275c6,Material
+seed_material_01_en,bright multicolored fabric,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.843,material_22485da4528275c6,Material
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.86,material_22485da4528275c6,Material
+seed_material_02_en,rough tree bark texture,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,11.987,material_cdf3b5d3ff077c9a,Material
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,14.229,material_cdf3b5d3ff077c9a,Material
+seed_material_03_en,gray stone with holes,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,11.185,material_64b5bc71e9ee75c3,Material
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.893,material_376d1a6f6c07e1f7,Material
+seed_material_04_en,pile of gray stones,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,10.759,material_9f42771e2970021b,Material
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,10.412,material_551cc863caffce52,Material
+seed_material_05_en,layered rock texture,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,11.29,material_cdf3b5d3ff077c9a,Material
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.622,material_cdf3b5d3ff077c9a,Material
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.447,sport_8497e9c5f39e2fea,Sport
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.794,sport_8497e9c5f39e2fea,Sport
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,15.574,sport_ca59c191175f1fe8,Sport
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,10.929,sport_7a67b18e7674cf9b,Sport
+seed_sport_02_en,indoor volleyball players,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.433,sport_98d2a25ab26877bf,Sport
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,11.465,sport_777d4d3813166562,Sport
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,11.859,sport_d08c4b3817c46637,Sport
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,11.03,sport_2f20d7643991bb2d,Sport
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,11.968,sport_98d2a25ab26877bf,Sport
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.761,sport_4f3e5177dc2baffc,Sport
+seed_sport_05_en,volleyball match in arena,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.43,sport_4bb7bc62974b08f6,Sport
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,14.397,sport_ecd3ff73ca4e41cc,Sport
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.546,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.025,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.012,techdevice_d77b3235184e00d4,TechDevice
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,12.195,techdevice_1e96e1425925d0a0,TechDevice
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.877,techdevice_063913f2c487c5c7,TechDevice
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.291,techdevice_a6f48773ce2cc882,TechDevice
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.951,techdevice_2897ff2e30eb2afb,TechDevice
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.599,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.231,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,9.976,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.843,techdevice_a6f48773ce2cc882,TechDevice
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,10.813,techdevice_be78ae2346f7344e,TechDevice
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,10.927,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,10.537,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.112,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.328,vehicles_57c567ad7b6ed1e4,Vehicles
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,9.927,vehicles_241ded6efe3d0652,Vehicles
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,13.735,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,11.137,vehicles_369fef72682b8ceb,Vehicles
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,12.534,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,known_positive,CLIP-only | P1,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,10.24,vehicles_241ded6efe3d0652,Vehicles
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,13.672,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,14.414,vehicles_28ab1e0f44b7c35c,Vehicles
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,known_positive,CLIP-only | P1,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,10.503,vehicles_28ab1e0f44b7c35c,Vehicles
+clothing_en,clothes and garments worn by people,en,val,Clothing,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.16071428571428573,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,33.459,material_3d4626ac33045ce7,Material
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.125,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,17.021,material_92ce266ecdb20176,Material
+flower_en,flowers with visible petals and blossoms,en,val,Flower,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.235,clip,False,0.005,1.0,0.02,1.0,0.8,1.0,16.478,flower_aa964ea1b66eff66,Flower
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.235,clip,False,0.005,1.0,0.025,1.0,1.0,1.0,15.906,flower_d9049390e40855a9,Flower
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,26.26,furniture_a292617ff5ab4257,Furniture
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,16.623,furniture_4397ef3b1fd642a4,Furniture
+material_en,different materials and surface textures,en,val,Material,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.2713178294573643,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,15.757,material_cdf3b5d3ff077c9a,Material
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.2248062015503876,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,16.368,material_4c9f9aaeceea0b56,Material
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.23414634146341465,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,17.021,vehicles_9f4c337220e8e9ea,Vehicles
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.8/0.2,0.18536585365853658,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,16.681,vehicles_96802430381c7c4c,Vehicles
+seed_clothing_00_en,leopard print trousers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,28.141,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,24.169,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_01_en,light gray shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.195,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.08,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.751,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.526,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.634,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,17.219,clothing_bf01f53cc23a2f37,Clothing
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.15,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.687,clothing_dc41ec029c7e726f,Clothing
+seed_clothing_05_en,plain black shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.912,clothing_e57eaa9d22ce61e4,Clothing
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,21.948,clothing_e57eaa9d22ce61e4,Clothing
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,16.086,flower_29b77a190671bc33,Flower
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.2,flower_12bf00519fedbaf5,Flower
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.067,flower_0b27567d9d501993,Flower
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.021,flower_8fc91cce580d764d,Flower
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.356,flower_a06e39d050b82a48,Flower
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.961,flower_e8493fee5c6c5092,Flower
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.171,flower_cb14de80b5ee1d4d,Flower
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.81,flower_db8025abc8596426,Flower
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,17.401,flower_bedd7df207943f22,Flower
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,15.88,flower_e8493fee5c6c5092,Flower
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.438,landscape_e45a14d394f4cd9f,Landscape
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,19.09,landscape_374c3f548765bfaf,Landscape
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.081,food_5ef394e1d1256256,Food
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.213,food_b072bccdc28414f2,Food
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.115,food_11b4b6edcc95b6a4,Food
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.967,fruit_5e6e4277d3ed3a82,Fruit
+seed_food_02_en,filled baguette sandwich,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.931,food_6126bd2d918635bd,Food
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.544,material_b94e05e445003f60,Material
+seed_food_03_en,sliced white bread,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.194,food_b05b0d23109b3017,Food
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.529,food_b05b0d23109b3017,Food
+seed_food_04_en,sandwich held in a hand,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,15.718,food_c5391d7da0398f52,Food
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.782,food_c5391d7da0398f52,Food
+seed_food_05_en,two golden bread rolls,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.175,food_b20147a050a49032,Food
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,20.397,food_5207c854500f4a43,Food
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.715,fruit_2a56f40f1200bac1,Fruit
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.335,fruit_60ea62a3079d4187,Fruit
+seed_fruit_01_en,red apples on a tree,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.309,fruit_9f162b1f87303aa4,Fruit
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.855,fruit_5b5fea55218fb25e,Fruit
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.959,fruit_4bb690abff2dc170,Fruit
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,19.897,furniture_8ea9a6049a42072e,Furniture
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.815,fruit_52d44d1a2b726065,Fruit
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.586,fruit_52d44d1a2b726065,Fruit
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.155,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.387,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.845,fruit_4498b9fa5367389f,Fruit
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,25.607,fruit_52d44d1a2b726065,Fruit
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.176,furniture_e9674105d530b5ad,Furniture
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.884,furniture_e9674105d530b5ad,Furniture
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,15.833,furniture_90807c2d94eba639,Furniture
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.51,furniture_90807c2d94eba639,Furniture
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.228,furniture_73859b09083b7fb7,Furniture
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,20.946,furniture_3d2cef62dbf048b8,Furniture
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.367,furniture_7e02a22f887e8bb4,Furniture
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,15.56,furniture_7e02a22f887e8bb4,Furniture
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.926,furniture_fbce5512a65df9dc,Furniture
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,15.52,furniture_518abbfcd68ffe3d,Furniture
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,22.208,furniture_f4004b9d6b169bf5,Furniture
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,27.887,furniture_96715ddcea8f77a2,Furniture
+seed_landscape_00_en,beach at sunset,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.922,landscape_9b007711ca91529a,Landscape
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.371,landscape_9b007711ca91529a,Landscape
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.635,landscape_b1e81fc471421e98,Landscape
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.453,landscape_a97431377b9ba264,Landscape
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.614,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,22.088,landscape_6a03bd27f149b2eb,Landscape
+seed_landscape_03_en,misty dark forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,19.546,landscape_4929ff61a884d175,Landscape
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,20.13,landscape_3e264118abd5c454,Landscape
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.231,landscape_afc2be28d893fdee,Landscape
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.347,landscape_afc2be28d893fdee,Landscape
+seed_landscape_05_en,path through tall trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.817,landscape_6d6a837d1bbd9012,Landscape
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,21.618,landscape_69ee1dd7e3055275,Landscape
+seed_material_00_en,folded colorful fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.976,material_bfdb9701b55293cf,Material
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.654,material_22485da4528275c6,Material
+seed_material_01_en,bright multicolored fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,16.639,material_22485da4528275c6,Material
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,16.369,material_22485da4528275c6,Material
+seed_material_02_en,rough tree bark texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.342,material_cdf3b5d3ff077c9a,Material
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.194,material_cdf3b5d3ff077c9a,Material
+seed_material_03_en,gray stone with holes,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.414,material_64b5bc71e9ee75c3,Material
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.332,material_376d1a6f6c07e1f7,Material
+seed_material_04_en,pile of gray stones,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.723,material_9f42771e2970021b,Material
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,17.164,material_551cc863caffce52,Material
+seed_material_05_en,layered rock texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.114,material_cdf3b5d3ff077c9a,Material
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,21.618,material_cdf3b5d3ff077c9a,Material
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.537,sport_8497e9c5f39e2fea,Sport
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.308,sport_8497e9c5f39e2fea,Sport
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.881,sport_66b466b857c3f783,Sport
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,17.219,sport_435ac21895b5c48a,Sport
+seed_sport_02_en,indoor volleyball players,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.99,sport_98d2a25ab26877bf,Sport
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,21.093,sport_777d4d3813166562,Sport
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.775,sport_d08c4b3817c46637,Sport
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.267,sport_08fc107983be9f0b,Sport
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,16.824,sport_dc54dc4ca036b45e,Sport
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.061,sport_4f3e5177dc2baffc,Sport
+seed_sport_05_en,volleyball match in arena,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.403,sport_4bb7bc62974b08f6,Sport
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.372,sport_ecd3ff73ca4e41cc,Sport
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.883,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.791,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.019,techdevice_d77b3235184e00d4,TechDevice
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.265,techdevice_1e96e1425925d0a0,TechDevice
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.87,techdevice_063913f2c487c5c7,TechDevice
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,21.044,techdevice_a6f48773ce2cc882,TechDevice
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.182,techdevice_2897ff2e30eb2afb,TechDevice
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.881,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.72,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,17.681,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.235,techdevice_5d49c05a36034186,TechDevice
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,21.899,techdevice_be78ae2346f7344e,TechDevice
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,20.89,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.834,vehicles_a55eb3084002bd56,Vehicles
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,16.216,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.341,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.279,vehicles_241ded6efe3d0652,Vehicles
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.277,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,17.177,vehicles_bb9779ca1650cf26,Vehicles
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.909,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,28.685,vehicles_241ded6efe3d0652,Vehicles
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.538,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,16.995,vehicles_28ab1e0f44b7c35c,Vehicles
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.8/0.2,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,24.484,vehicles_69983c89a2fd56c9,Vehicles
+clothing_en,clothes and garments worn by people,en,val,Clothing,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.16071428571428573,clip,False,0.0,0.0,0.011904761904761904,1.0,0.4,0.5,31.999,material_3d4626ac33045ce7,Material
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.125,clip,False,0.0,0.0,0.011904761904761904,1.0,0.4,0.5,15.806,material_7a30b0f64783b45b,Material
+flower_en,flowers with visible petals and blossoms,en,val,Flower,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.235,clip,False,0.005,1.0,0.025,1.0,1.0,1.0,15.587,flower_aa964ea1b66eff66,Flower
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.235,clip,False,0.005,1.0,0.02,1.0,0.8,1.0,16.574,flower_d4b4b4a7d549c97d,Flower
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,16.092,furniture_3579776b068dec3b,Furniture
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,20.692,furniture_3579776b068dec3b,Furniture
+material_en,different materials and surface textures,en,val,Material,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.2713178294573643,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,15.945,material_cdf3b5d3ff077c9a,Material
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.2248062015503876,clip,False,0.0,0.0,0.007751937984496124,1.0,0.2,0.3333333333333333,16.345,furniture_d33f7668689d15a8,Furniture
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.23414634146341465,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,15.411,vehicles_96802430381c7c4c,Vehicles
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.5/0.5,0.18536585365853658,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,15.693,vehicles_96802430381c7c4c,Vehicles
+seed_clothing_00_en,leopard print trousers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.15,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.675,clothing_7bb78c814c21ce39,Clothing
+seed_clothing_01_en,light gray shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,17.363,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.414,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.008,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.992,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.44,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,23.088,clothing_bf01f53cc23a2f37,Clothing
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.134,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.328,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_05_en,plain black shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.386,clothing_e57eaa9d22ce61e4,Clothing
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.499,clothing_e57eaa9d22ce61e4,Clothing
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,16.054,flower_29b77a190671bc33,Flower
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.903,flower_33c3d39184095128,Flower
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.994,flower_0b27567d9d501993,Flower
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,17.26,flower_8fc91cce580d764d,Flower
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.552,flower_a06e39d050b82a48,Flower
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.061,flower_e8493fee5c6c5092,Flower
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.149,flower_cb14de80b5ee1d4d,Flower
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.324,flower_db8025abc8596426,Flower
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,15.904,flower_bedd7df207943f22,Flower
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.654,flower_e8493fee5c6c5092,Flower
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,15.816,landscape_e45a14d394f4cd9f,Landscape
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.765,landscape_374c3f548765bfaf,Landscape
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.292,food_5ef394e1d1256256,Food
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.198,food_425016f870c16fc1,Food
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.803,food_11b4b6edcc95b6a4,Food
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.405,fruit_d8216cdb9e6b0705,Fruit
+seed_food_02_en,filled baguette sandwich,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.374,food_fb72dd5150860742,Food
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.324,food_c673daad0691c501,Food
+seed_food_03_en,sliced white bread,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.427,food_b05b0d23109b3017,Food
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.983,food_b05b0d23109b3017,Food
+seed_food_04_en,sandwich held in a hand,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,20.781,food_c5391d7da0398f52,Food
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,15.878,food_c5391d7da0398f52,Food
+seed_food_05_en,two golden bread rolls,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.878,food_97b6f26d562ee693,Food
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.981,food_564391b89ce3c9cf,Food
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.566,fruit_60ea62a3079d4187,Fruit
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,28.388,fruit_60ea62a3079d4187,Fruit
+seed_fruit_01_en,red apples on a tree,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,17.784,fruit_9f162b1f87303aa4,Fruit
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,17.124,fruit_a7504492ed5851c8,Fruit
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,18.127,fruit_4bb690abff2dc170,Fruit
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,25.689,vehicles_20994ea4b3113300,Vehicles
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,21.94,fruit_52d44d1a2b726065,Fruit
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,23.76,fruit_e58bef7665de3e02,Fruit
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.937,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.644,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.888,fruit_4498b9fa5367389f,Fruit
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.892,fruit_4498b9fa5367389f,Fruit
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.005,furniture_e9674105d530b5ad,Furniture
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.945,furniture_0f2ec22d6b30577e,Furniture
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.839,furniture_f2d999c0f43a0c8a,Furniture
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.22,furniture_6a6a6db311e714e0,Furniture
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.902,furniture_73859b09083b7fb7,Furniture
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.274,furniture_2d64e6c1074d90c9,Furniture
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.892,furniture_75f3ce41bf56fcb1,Furniture
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,18.397,furniture_75f3ce41bf56fcb1,Furniture
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.707,furniture_fbce5512a65df9dc,Furniture
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,17.551,furniture_518abbfcd68ffe3d,Furniture
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.413,furniture_3d2cef62dbf048b8,Furniture
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.15,furniture_de8e0f695dbd855d,Furniture
+seed_landscape_00_en,beach at sunset,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.068,landscape_2ac1c131b3d9811d,Landscape
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,20.266,landscape_2ac1c131b3d9811d,Landscape
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.199,landscape_a97431377b9ba264,Landscape
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.272,landscape_a97431377b9ba264,Landscape
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,19.063,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.007,landscape_6a03bd27f149b2eb,Landscape
+seed_landscape_03_en,misty dark forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.428,landscape_4929ff61a884d175,Landscape
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,20.841,landscape_3e264118abd5c454,Landscape
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.446,landscape_c8f34333ed633444,Landscape
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.808,landscape_5085d3c742e1a0b3,Landscape
+seed_landscape_05_en,path through tall trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.252,landscape_6d6a837d1bbd9012,Landscape
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.783,landscape_69ee1dd7e3055275,Landscape
+seed_material_00_en,folded colorful fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.744,material_bfdb9701b55293cf,Material
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,22.387,material_22485da4528275c6,Material
+seed_material_01_en,bright multicolored fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.27,material_22485da4528275c6,Material
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,18.284,material_22485da4528275c6,Material
+seed_material_02_en,rough tree bark texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,24.171,material_cdf3b5d3ff077c9a,Material
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.164,material_cdf3b5d3ff077c9a,Material
+seed_material_03_en,gray stone with holes,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.234,material_64b5bc71e9ee75c3,Material
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,21.253,material_376d1a6f6c07e1f7,Material
+seed_material_04_en,pile of gray stones,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.766,material_9f42771e2970021b,Material
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.436,material_551cc863caffce52,Material
+seed_material_05_en,layered rock texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.959,material_cdf3b5d3ff077c9a,Material
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.08,landscape_c5964d37a92309dc,Landscape
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.091,sport_8fc9954eddd92e1a,Sport
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,19.604,sport_8497e9c5f39e2fea,Sport
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,18.39,sport_435ac21895b5c48a,Sport
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,20.355,sport_435ac21895b5c48a,Sport
+seed_sport_02_en,indoor volleyball players,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,16.813,sport_98d2a25ab26877bf,Sport
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.007,sport_8497e9c5f39e2fea,Sport
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.52,sport_d08c4b3817c46637,Sport
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.21,sport_27362147a694bde4,Sport
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.001,sport_e49554034e360eb8,Sport
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.1,sport_9de340ba462bb3bf,Sport
+seed_sport_05_en,volleyball match in arena,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.451,sport_4bb7bc62974b08f6,Sport
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.509,sport_b92a6f10ea5e43ff,Sport
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.707,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,21.075,techdevice_878c193563e96e4e,TechDevice
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,20.879,techdevice_d77b3235184e00d4,TechDevice
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,24.731,techdevice_1e96e1425925d0a0,TechDevice
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.307,techdevice_063913f2c487c5c7,TechDevice
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.528,techdevice_3955f7badc64856b,TechDevice
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.982,techdevice_ed4e27f74ceda263,TechDevice
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,22.223,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.042,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.613,techdevice_5474ec468601e061,TechDevice
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.354,techdevice_5d49c05a36034186,TechDevice
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.166,techdevice_be78ae2346f7344e,TechDevice
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.181,vehicles_1eeb858481d4f9d6,Vehicles
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,21.927,vehicles_a55eb3084002bd56,Vehicles
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,15.995,vehicles_d3d690450f412396,Vehicles
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.928,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.057,vehicles_bb9779ca1650cf26,Vehicles
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.099,vehicles_a0d8f83c20bf8c34,Vehicles
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,15.742,vehicles_bb9779ca1650cf26,Vehicles
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,20.292,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.915,vehicles_369fef72682b8ceb,Vehicles
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.854,vehicles_369fef72682b8ceb,Vehicles
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.765,vehicles_aa3a0ad4a1bdf001,Vehicles
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.5/0.5,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.242,vehicles_69983c89a2fd56c9,Vehicles
+clothing_en,clothes and garments worn by people,en,val,Clothing,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.16071428571428573,clip,False,0.005952380952380952,1.0,0.02976190476190476,1.0,1.0,1.0,27.958,clothing_73b80dd2b7f5d339,Clothing
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.125,clip,False,0.005952380952380952,1.0,0.023809523809523808,1.0,0.8,1.0,15.549,clothing_199bd7fcf3436c5d,Clothing
+flower_en,flowers with visible petals and blossoms,en,val,Flower,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.235,clip,False,0.005,1.0,0.025,1.0,1.0,1.0,15.709,flower_0c8cc53e62b22fae,Flower
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.235,clip,False,0.0,0.0,0.015,1.0,0.6,0.5,15.811,fruit_1f9032408539a90e,Fruit
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,16.506,furniture_3579776b068dec3b,Furniture
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.24509803921568626,clip,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,19.826,furniture_73859b09083b7fb7,Furniture
+material_en,different materials and surface textures,en,val,Material,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.2713178294573643,clip,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,16.27,material_49283455dc4aa0c1,Material
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.2248062015503876,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,16.154,furniture_3d2cef62dbf048b8,Furniture
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.23414634146341465,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,15.265,vehicles_96802430381c7c4c,Vehicles
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,category_level,CLIP+BLIP | P1 | 0.2/0.8,0.18536585365853658,clip,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,16.095,vehicles_2974258a260867f1,Vehicles
+seed_clothing_00_en,leopard print trousers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.019,clothing_42383a4ab2cccfc5,Clothing
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,19.593,clothing_7bb78c814c21ce39,Clothing
+seed_clothing_01_en,light gray shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.057,clothing_34e31dbf9b7c2ab7,Clothing
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.525,clothing_34e31dbf9b7c2ab7,Clothing
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.785,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.071,clothing_32a8fb0ecae221f5,Clothing
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.174,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,24.837,clothing_bf01f53cc23a2f37,Clothing
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,18.056,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.522,clothing_308a83f52f1fd46e,Clothing
+seed_clothing_05_en,plain black shorts,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.341,clothing_e57eaa9d22ce61e4,Clothing
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,18.134,clothing_e57eaa9d22ce61e4,Clothing
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,15.829,flower_29b77a190671bc33,Flower
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.459,flower_33c3d39184095128,Flower
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.8,flower_0b27567d9d501993,Flower
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,17.534,flower_8fc91cce580d764d,Flower
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,17.625,flower_a06e39d050b82a48,Flower
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.235,flower_722a30a3f210f1ab,Flower
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.75,flower_cb14de80b5ee1d4d,Flower
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.737,flower_db8025abc8596426,Flower
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.298,flower_bedd7df207943f22,Flower
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,15.922,flower_bedd7df207943f22,Flower
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.239,landscape_374c3f548765bfaf,Landscape
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,15.854,landscape_374c3f548765bfaf,Landscape
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,15.455,food_5ef394e1d1256256,Food
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,31.544,food_425016f870c16fc1,Food
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.567,food_11b4b6edcc95b6a4,Food
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.603,fruit_d8216cdb9e6b0705,Fruit
+seed_food_02_en,filled baguette sandwich,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.839,food_fb72dd5150860742,Food
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.061,food_c673daad0691c501,Food
+seed_food_03_en,sliced white bread,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.763,food_b05b0d23109b3017,Food
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,21.547,food_f5020a84f7c16e27,Food
+seed_food_04_en,sandwich held in a hand,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,15.732,food_c5391d7da0398f52,Food
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.125,16.648,food_c5391d7da0398f52,Food
+seed_food_05_en,two golden bread rolls,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.489,food_97b6f26d562ee693,Food
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.519,food_564391b89ce3c9cf,Food
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.334,fruit_60ea62a3079d4187,Fruit
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.547,fruit_60ea62a3079d4187,Fruit
+seed_fruit_01_en,red apples on a tree,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.199,fruit_a7504492ed5851c8,Fruit
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,15.785,fruit_a7504492ed5851c8,Fruit
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.575,fruit_4bb690abff2dc170,Fruit
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.194,vehicles_20994ea4b3113300,Vehicles
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,25.696,fruit_52d44d1a2b726065,Fruit
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,22.635,fruit_e58bef7665de3e02,Fruit
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,15.868,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.16,fruit_4aa69c6e2e14423e,Fruit
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.986,fruit_4498b9fa5367389f,Fruit
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.466,fruit_4498b9fa5367389f,Fruit
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,16.367,furniture_6ec43e50fa997e58,Furniture
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,21.491,furniture_0f2ec22d6b30577e,Furniture
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.495,furniture_f2d999c0f43a0c8a,Furniture
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,17.654,furniture_6a6a6db311e714e0,Furniture
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,26.18,furniture_ab183b7e04346cb9,Furniture
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.936,furniture_940a0ce71c4363b4,Furniture
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.43,furniture_75f3ce41bf56fcb1,Furniture
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,19.476,furniture_75f3ce41bf56fcb1,Furniture
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.58,furniture_fbce5512a65df9dc,Furniture
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,16.212,furniture_518abbfcd68ffe3d,Furniture
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.303,furniture_3d2cef62dbf048b8,Furniture
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.012,furniture_aeebd31e6562d500,Furniture
+seed_landscape_00_en,beach at sunset,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,17.408,landscape_2ac1c131b3d9811d,Landscape
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,26.003,landscape_2ac1c131b3d9811d,Landscape
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.135,landscape_a97431377b9ba264,Landscape
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.145,landscape_a97431377b9ba264,Landscape
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,17.015,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,16.43,landscape_6a03bd27f149b2eb,Landscape
+seed_landscape_03_en,misty dark forest,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,16.201,landscape_4929ff61a884d175,Landscape
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,20.847,landscape_3e264118abd5c454,Landscape
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.407,landscape_c8f34333ed633444,Landscape
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.624,landscape_5085d3c742e1a0b3,Landscape
+seed_landscape_05_en,path through tall trees,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,16.757,landscape_6d6a837d1bbd9012,Landscape
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.644,landscape_69ee1dd7e3055275,Landscape
+seed_material_00_en,folded colorful fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.811,material_bfdb9701b55293cf,Material
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,19.975,material_22485da4528275c6,Material
+seed_material_01_en,bright multicolored fabric,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,16.301,material_bfdb9701b55293cf,Material
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,17.373,material_bfdb9701b55293cf,Material
+seed_material_02_en,rough tree bark texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.031,material_cdf3b5d3ff077c9a,Material
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.069,material_cdf3b5d3ff077c9a,Material
+seed_material_03_en,gray stone with holes,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.251,material_64b5bc71e9ee75c3,Material
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,23.863,material_64b5bc71e9ee75c3,Material
+seed_material_04_en,pile of gray stones,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,17.342,material_9f42771e2970021b,Material
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,19.525,material_551cc863caffce52,Material
+seed_material_05_en,layered rock texture,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,25.999,material_cdf3b5d3ff077c9a,Material
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,17.413,landscape_c5964d37a92309dc,Landscape
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.016,sport_8fc9954eddd92e1a,Sport
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.96,sport_66b466b857c3f783,Sport
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.442,sport_435ac21895b5c48a,Sport
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,16.285,sport_435ac21895b5c48a,Sport
+seed_sport_02_en,indoor volleyball players,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.264,sport_a6bc72abe6796505,Sport
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.364,sport_05b77ff76eb7fc1e,Sport
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,16.867,sport_d08c4b3817c46637,Sport
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,20.938,sport_27362147a694bde4,Sport
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.967,sport_e49554034e360eb8,Sport
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,16.5,sport_9de340ba462bb3bf,Sport
+seed_sport_05_en,volleyball match in arena,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.1,16.346,sport_4bb7bc62974b08f6,Sport
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,15.446,sport_b92a6f10ea5e43ff,Sport
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,16.272,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,21.458,techdevice_878c193563e96e4e,TechDevice
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,15.75,techdevice_d77b3235184e00d4,TechDevice
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,29.736,techdevice_1e96e1425925d0a0,TechDevice
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,30.041,techdevice_0e4239758d317e34,TechDevice
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,24.22,techdevice_3955f7badc64856b,TechDevice
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,24.897,techdevice_ed4e27f74ceda263,TechDevice
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,31.702,techdevice_ed4e27f74ceda263,TechDevice
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,28.347,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,26.993,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,25.707,techdevice_ed95c06f36996f2a,TechDevice
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,20.874,techdevice_ed95c06f36996f2a,TechDevice
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,22.684,vehicles_1eeb858481d4f9d6,Vehicles
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,1.0,1.0,1.0,1.0,0.2,1.0,25.204,vehicles_a55eb3084002bd56,Vehicles
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,22.193,vehicles_782541bef7415205,Vehicles
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.732,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.165,vehicles_bb9779ca1650cf26,Vehicles
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.21,vehicles_bb9779ca1650cf26,Vehicles
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,24.437,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.2,19.086,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,0.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,18.668,vehicles_369fef72682b8ceb,Vehicles
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.5,23.978,vehicles_369fef72682b8ceb,Vehicles
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,0.0,0.0,0.0,0.0,19.326,vehicles_aa3a0ad4a1bdf001,Vehicles
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,known_positive,CLIP+BLIP | P1 | 0.2/0.8,1.0,clip,False,0.0,0.0,1.0,1.0,0.2,0.25,25.401,vehicles_aa3a0ad4a1bdf001,Vehicles
+clothing_en,clothes and garments worn by people,en,val,Clothing,category_level,Multilingual CLIP-only | P1,0.2261904761904762,multilingual,False,0.0,0.0,0.005952380952380952,1.0,0.2,0.25,21.08,material_92ce266ecdb20176,Material
+clothing_vi,quần áo và trang phục được con người mặc,vi,val,Clothing,category_level,Multilingual CLIP-only | P1,0.18452380952380953,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,16.483,material_3d4626ac33045ce7,Material
+flower_en,flowers with visible petals and blossoms,en,val,Flower,category_level,Multilingual CLIP-only | P1,0.23,multilingual,False,0.005,1.0,0.025,1.0,1.0,1.0,11.069,flower_ea76948545d5bd04,Flower
+flower_vi,những bông hoa có cánh hoa và phần nhụy,vi,val,Flower,category_level,Multilingual CLIP-only | P1,0.23,multilingual,False,0.005,1.0,0.015,1.0,0.6,1.0,11.622,flower_d4b4b4a7d549c97d,Flower
+furniture_en,furniture items such as chairs tables and sofas,en,val,Furniture,category_level,Multilingual CLIP-only | P1,0.24509803921568626,multilingual,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,11.811,furniture_1e3f47e5f152ed41,Furniture
+furniture_vi,đồ nội thất như ghế bàn và sofa,vi,val,Furniture,category_level,Multilingual CLIP-only | P1,0.24509803921568626,multilingual,False,0.004901960784313725,1.0,0.024509803921568627,1.0,1.0,1.0,11.555,furniture_34a7428365c92851,Furniture
+material_en,different materials and surface textures,en,val,Material,category_level,Multilingual CLIP-only | P1,0.34108527131782945,multilingual,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,16.634,material_cdf3b5d3ff077c9a,Material
+material_vi,các loại vật liệu và bề mặt có kết cấu khác nhau,vi,val,Material,category_level,Multilingual CLIP-only | P1,0.34108527131782945,multilingual,False,0.007751937984496124,1.0,0.03875968992248062,1.0,1.0,1.0,11.782,material_9404d9f11239a4d2,Material
+vehicles_en,vehicles and means of transportation,en,val,Vehicles,category_level,Multilingual CLIP-only | P1,0.23414634146341465,multilingual,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,11.301,vehicles_9f4c337220e8e9ea,Vehicles
+vehicles_vi,các loại phương tiện giao thông,vi,val,Vehicles,category_level,Multilingual CLIP-only | P1,0.23414634146341465,multilingual,False,0.004878048780487805,1.0,0.024390243902439025,1.0,1.0,1.0,13.325,vehicles_9f4c337220e8e9ea,Vehicles
+seed_clothing_00_en,leopard print trousers,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.749,clothing_7bb78c814c21ce39,Clothing
+seed_clothing_00_vi,quần dài họa tiết da báo,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.351,material_3d4626ac33045ce7,Material
+seed_clothing_01_en,light gray shorts,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,14.572,clothing_55fe04dacfc35d40,Clothing
+seed_clothing_01_vi,quần short màu xám nhạt,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,10.518,clothing_4f138a5319bb0538,Clothing
+seed_clothing_02_en,navy jacket with zipper,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,20.745,clothing_9bddd5956b5cb0ed,Clothing
+seed_clothing_02_vi,áo khoác xanh đậm có khóa kéo,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,13.499,material_fa05db41df805b17,Material
+seed_clothing_03_en,red jacket with zipper,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,15.443,clothing_d4e41ed9d0742529,Clothing
+seed_clothing_03_vi,áo khoác đỏ có khóa kéo,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,16.505,clothing_84c9bd20f7a95320,Clothing
+seed_clothing_04_en,black shorts with white dots,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,16.814,clothing_dc41ec029c7e726f,Clothing
+seed_clothing_04_vi,quần short đen chấm trắng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,14.781,clothing_db08db997ffa16e3,Clothing
+seed_clothing_05_en,plain black shorts,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,12.079,clothing_e57eaa9d22ce61e4,Clothing
+seed_clothing_05_vi,quần short đen trơn,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,21.443,clothing_de48de6fd2e33043,Clothing
+seed_flower_00_en,bouquet of pink roses,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1,11.763,flower_e5d573dd46a54970,Flower
+seed_flower_00_vi,bó hoa hồng màu hồng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.763,flower_471fb5d97f7cec82,Flower
+seed_flower_01_en,bouquet of pale roses,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,11.437,flower_8fc91cce580d764d,Flower
+seed_flower_01_vi,bó hoa hồng màu nhạt,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.284,flower_471fb5d97f7cec82,Flower
+seed_flower_02_en,bouquet of sunflowers,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.031,flower_37021e0c5cc7cf58,Flower
+seed_flower_02_vi,bó hoa hướng dương,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.434,flower_d9049390e40855a9,Flower
+seed_flower_03_en,pink flowers with greeting text,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,10.845,flower_29b77a190671bc33,Flower
+seed_flower_03_vi,hoa hồng nhạt kèm chữ chúc mừng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,18.026,flower_0694ea72d7d811ff,Flower
+seed_flower_04_en,sunflowers against blue sky,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.822,flower_bedd7df207943f22,Flower
+seed_flower_04_vi,hoa hướng dương trên nền trời xanh,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.156,flower_667e6c053c0f697b,Flower
+seed_flower_05_en,flowers in a mountain landscape,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.868,flower_c2adbfa2d99f26a8,Flower
+seed_flower_05_vi,hoa trong phong cảnh núi,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,11.637,flower_0185aaf03762f411,Flower
+seed_food_00_en,bowl of noodle soup with meat,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,14.032,food_2932936e752d4e42,Food
+seed_food_00_vi,tô phở có thịt,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.132,food_2f2ca7cd68526ee4,Food
+seed_food_01_en,noodle soup with chopsticks,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,11.635,food_2c6282f33b914949,Food
+seed_food_01_vi,tô phở có đũa,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,19.134,landscape_7d02f3e9a1fbecc0,Landscape
+seed_food_02_en,filled baguette sandwich,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,12.108,food_52a12955566a12df,Food
+seed_food_02_vi,bánh mì kẹp nhân,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.174,food_b05b0d23109b3017,Food
+seed_food_03_en,sliced white bread,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,12.293,food_b05b0d23109b3017,Food
+seed_food_03_vi,bánh mì lát trắng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.566,food_b05b0d23109b3017,Food
+seed_food_04_en,sandwich held in a hand,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,11.734,food_c5391d7da0398f52,Food
+seed_food_04_vi,bánh mì kẹp cầm trên tay,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,10.854,food_b05b0d23109b3017,Food
+seed_food_05_en,two golden bread rolls,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.581,food_b20147a050a49032,Food
+seed_food_05_vi,hai ổ bánh mì vàng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,18.613,food_b05b0d23109b3017,Food
+seed_fruit_00_en,red apples with green leaves,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.84,fruit_35c9fcb9bf5eb739,Fruit
+seed_fruit_00_vi,táo đỏ có lá xanh,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.504,fruit_35c9fcb9bf5eb739,Fruit
+seed_fruit_01_en,red apples on a tree,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.493,fruit_35c9fcb9bf5eb739,Fruit
+seed_fruit_01_vi,táo đỏ trên cây,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.179,fruit_35c9fcb9bf5eb739,Fruit
+seed_fruit_02_en,red illuminated CAM sign,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.167,fruit_4bb690abff2dc170,Fruit
+seed_fruit_02_vi,biển chữ CAM phát sáng đỏ,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.396,fruit_4bb690abff2dc170,Fruit
+seed_fruit_03_en,whole and cut orange on white background,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.241,fruit_ab20375fe32dfc3d,Fruit
+seed_fruit_03_vi,cam nguyên quả và cam cắt trên nền trắng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,17.528,fruit_52d44d1a2b726065,Fruit
+seed_fruit_04_en,glass of orange juice being poured,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.2,11.362,fruit_4aed870ac045fcfa,Fruit
+seed_fruit_04_vi,ly nước cam đang được rót,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.919,fruit_52d44d1a2b726065,Fruit
+seed_fruit_05_en,oranges in a black bowl,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.797,fruit_df82deff8f8c6f67,Fruit
+seed_fruit_05_vi,cam trong bát đen,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.163,fruit_52d44d1a2b726065,Fruit
+seed_furniture_00_en,wooden bed with headboard,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.339,furniture_e9ea0b450005cc26,Furniture
+seed_furniture_00_vi,giường gỗ có đầu giường,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,10.85,furniture_e9674105d530b5ad,Furniture
+seed_furniture_01_en,gray sectional sofa,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.448,furniture_90807c2d94eba639,Furniture
+seed_furniture_01_vi,sofa góc màu xám,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,19.261,furniture_34a7428365c92851,Furniture
+seed_furniture_02_en,wooden living room furniture set,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.487,furniture_4397ef3b1fd642a4,Furniture
+seed_furniture_02_vi,bộ bàn ghế gỗ phòng khách,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.2,12.186,furniture_98e6349c03054cad,Furniture
+seed_furniture_03_en,round table with two beige chairs,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,12.37,furniture_a292617ff5ab4257,Furniture
+seed_furniture_03_vi,bàn tròn với hai ghế màu be,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.125,12.666,furniture_620738c48c5ea619,Furniture
+seed_furniture_04_en,ornate dark wooden dining chairs,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,14.359,furniture_fbce5512a65df9dc,Furniture
+seed_furniture_04_vi,ghế ăn gỗ tối màu chạm khắc,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,10.026,furniture_9a08b6c5d2205ce7,Furniture
+seed_furniture_05_en,wooden corner seating set,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.542,furniture_3d2cef62dbf048b8,Furniture
+seed_furniture_05_vi,bộ ghế góc bằng gỗ,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,16.876,material_561c12501c5c6930,Material
+seed_landscape_00_en,beach at sunset,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,15.351,landscape_9b007711ca91529a,Landscape
+seed_landscape_00_vi,bãi biển lúc hoàng hôn,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.864,landscape_e749e608159b5708,Landscape
+seed_landscape_01_en,desert with sparse trees,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,13.175,landscape_b1e81fc471421e98,Landscape
+seed_landscape_01_vi,sa mạc có cây thưa,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,15.352,landscape_b1e81fc471421e98,Landscape
+seed_landscape_02_en,sunlight in green forest,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,11.807,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_02_vi,ánh nắng trong rừng xanh,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,14.673,landscape_ecf6eeae2f9f20b8,Landscape
+seed_landscape_03_en,misty dark forest,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,11.722,landscape_b9ea2bb45f3522b9,Landscape
+seed_landscape_03_vi,rừng tối có sương mù,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,15.787,landscape_3e264118abd5c454,Landscape
+seed_landscape_04_en,dense forest vegetation,en,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.067,landscape_afc2be28d893fdee,Landscape
+seed_landscape_04_vi,thảm thực vật rừng rậm,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.2,landscape_d955ecbe435d2af8,Landscape
+seed_landscape_05_en,path through tall trees,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,15.014,landscape_f2b514800c1e4657,Landscape
+seed_landscape_05_vi,lối đi giữa hàng cây cao,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,15.047,landscape_e8a9f7b78cf3dbfc,Landscape
+seed_material_00_en,folded colorful fabric,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,11.264,material_bfdb9701b55293cf,Material
+seed_material_00_vi,vải nhiều màu gấp nếp,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.705,material_30ce63747123d18b,Material
+seed_material_01_en,bright multicolored fabric,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,14.72,material_bfdb9701b55293cf,Material
+seed_material_01_vi,vải nhiều màu rực rỡ,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,14.898,material_b7e910460dc71ff9,Material
+seed_material_02_en,rough tree bark texture,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,11.613,material_561c12501c5c6930,Material
+seed_material_02_vi,kết cấu vỏ cây thô ráp,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,10.999,material_561c12501c5c6930,Material
+seed_material_03_en,gray stone with holes,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,13.359,material_64b5bc71e9ee75c3,Material
+seed_material_03_vi,đá xám có lỗ,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,11.88,material_9f42771e2970021b,Material
+seed_material_04_en,pile of gray stones,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,12.914,material_9f42771e2970021b,Material
+seed_material_04_vi,đống đá màu xám,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.985,material_9f42771e2970021b,Material
+seed_material_05_en,layered rock texture,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,11.061,material_cdf3b5d3ff077c9a,Material
+seed_material_05_vi,kết cấu đá phân lớp,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,13.216,material_9f42771e2970021b,Material
+seed_sport_00_en,baseball player wearing white cap,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,11.505,sport_8497e9c5f39e2fea,Sport
+seed_sport_00_vi,cầu thủ bóng chày đội mũ trắng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1,14.35,sport_7a67b18e7674cf9b,Sport
+seed_sport_01_en,baseball player on pitching mound,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,14.238,sport_8497e9c5f39e2fea,Sport
+seed_sport_01_vi,cầu thủ bóng chày trên gò ném,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,16.385,sport_7a67b18e7674cf9b,Sport
+seed_sport_02_en,indoor volleyball players,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,18.344,sport_c680f51331d44ae9,Sport
+seed_sport_02_vi,vận động viên bóng chuyền trong nhà,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,20.485,sport_5d68bc10fbde2ec4,Sport
+seed_sport_03_en,volleyball players jumping at net,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,11.933,sport_4bb7bc62974b08f6,Sport
+seed_sport_03_vi,vận động viên bóng chuyền bật nhảy bên lưới,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.2,15.268,sport_98d2a25ab26877bf,Sport
+seed_sport_04_en,volleyball team in white uniforms,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.83,sport_98d2a25ab26877bf,Sport
+seed_sport_04_vi,đội bóng chuyền mặc áo trắng,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,12.768,clothing_528a20933fba4ea1,Clothing
+seed_sport_05_en,volleyball match in arena,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.585,sport_98d2a25ab26877bf,Sport
+seed_sport_05_vi,trận bóng chuyền trong nhà thi đấu,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,14.069,sport_98d2a25ab26877bf,Sport
+seed_techdevice_00_en,red smartphone advertisement,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,11.781,fruit_ece0b6c5d479bb74,Fruit
+seed_techdevice_00_vi,quảng cáo điện thoại màu đỏ,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.3333333333333333,12.335,techdevice_32df737630b0eb9e,TechDevice
+seed_techdevice_01_en,light blue smartphone with three cameras,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,12.546,techdevice_1e96e1425925d0a0,TechDevice
+seed_techdevice_01_vi,điện thoại xanh nhạt có ba camera,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,17.002,techdevice_eef25f0e43803650,TechDevice
+seed_techdevice_02_en,laptop with blue abstract wallpaper,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.313,techdevice_28493c36e1053957,TechDevice
+seed_techdevice_02_vi,laptop có hình nền trừu tượng xanh,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.795,techdevice_28493c36e1053957,TechDevice
+seed_techdevice_03_en,desktop monitor and laptop,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,13.049,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_03_vi,màn hình máy tính và laptop,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.698,techdevice_27e0abc053e167d4,TechDevice
+seed_techdevice_04_en,black desktop computer tower,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,11.795,techdevice_6ad4bd6fe8d47946,TechDevice
+seed_techdevice_04_vi,thùng máy tính để bàn màu đen,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,11.166,techdevice_5474ec468601e061,TechDevice
+seed_techdevice_05_en,Dell laptop advertisement,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.5,10.937,techdevice_be78ae2346f7344e,TechDevice
+seed_techdevice_05_vi,quảng cáo laptop Dell,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,14.525,techdevice_ed95c06f36996f2a,TechDevice
+seed_vehicles_00_en,person riding bicycle,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,1.0,1.0,0.2,0.25,14.182,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_00_vi,người đi xe đạp,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,1.0,1.0,1.0,1.0,0.2,1.0,12.038,vehicles_a55eb3084002bd56,Vehicles
+seed_vehicles_01_en,cyclist on city street,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1,10.944,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_01_vi,người đi xe đạp trên phố,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,13.229,vehicles_8300985ebaa9cc03,Vehicles
+seed_vehicles_02_en,white sedan outdoors,en,val,Manual,known_positive,Multilingual CLIP-only | P1,0.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,13.836,vehicles_3388310e52d696aa,Vehicles
+seed_vehicles_02_vi,ô tô sedan trắng ngoài trời,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.129,vehicles_b2b949e94075f633,Vehicles
+seed_vehicles_03_en,silver sedan outdoors,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.049,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_03_vi,ô tô sedan bạc ngoài trời,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,13.511,vehicles_e193d5d8de278319,Vehicles
+seed_vehicles_04_en,white sedan beside building,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,10.992,vehicles_8c2958c292e3bc8e,Vehicles
+seed_vehicles_04_vi,ô tô sedan trắng bên tòa nhà,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.1111111111111111,11.318,vehicles_b2a94dba9dc1c084,Vehicles
+seed_vehicles_05_en,gray sedan on road,en,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,11.596,material_9970782119c19901,Material
+seed_vehicles_05_vi,ô tô sedan xám trên đường,vi,val,Manual,known_positive,Multilingual CLIP-only | P1,1.0,multilingual,False,0.0,0.0,0.0,0.0,0.0,0.0,15.761,vehicles_28ab1e0f44b7c35c,Vehicles

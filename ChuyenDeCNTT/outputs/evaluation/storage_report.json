@@ -1,0 +1,15 @@
+{
+  "image_count_in_index": 2007,
+  "embedding_dimension": 512,
+  "faiss_index_file_bytes": 4110381,
+  "faiss_index_file_mib": 3.9199647903442383,
+  "embedding_file_bytes": 4110464,
+  "embedding_file_mib": 3.9200439453125,
+  "flat_vector_memory_estimate_mib": 3.919921875,
+  "metadata_rows": 2007,
+  "blip_cache_rows": 30228,
+  "process_rss_mib": 3099.50390625,
+  "device": "cuda:0",
+  "gpu_name": "Tesla T4",
+  "gpu_peak_allocated_mib": 1585.22705078125
+}
